@@ -5,7 +5,6 @@
   <DepsCian.RimTunes.Common.Cancel>Annuler</DepsCian.RimTunes.Common.Cancel>
   <DepsCian.RimTunes.Common.Close>Fermer</DepsCian.RimTunes.Common.Close>
   <DepsCian.RimTunes.Common.Confirm>Confirmer</DepsCian.RimTunes.Common.Confirm>
-  <DepsCian.RimTunes.Common.Create>Créer</DepsCian.RimTunes.Common.Create>
   <DepsCian.RimTunes.Common.Delete>Supprimer</DepsCian.RimTunes.Common.Delete>
   <DepsCian.RimTunes.Common.Error>Erreur</DepsCian.RimTunes.Common.Error>
   <DepsCian.RimTunes.Common.Ok>OK</DepsCian.RimTunes.Common.Ok>
@@ -14,29 +13,70 @@
   <DepsCian.RimTunes.Common.Rename>Renommer</DepsCian.RimTunes.Common.Rename>
   <DepsCian.RimTunes.Common.Save>Enregistrer</DepsCian.RimTunes.Common.Save>
   <DepsCian.RimTunes.Common.Search>Rechercher</DepsCian.RimTunes.Common.Search>
+  <DepsCian.RimTunes.Common.SearchFestive>Joyeux Noël !</DepsCian.RimTunes.Common.SearchFestive>
   <DepsCian.RimTunes.Common.Settings>Paramètres</DepsCian.RimTunes.Common.Settings>
   <DepsCian.RimTunes.Common.URL>Lien</DepsCian.RimTunes.Common.URL>
   <DepsCian.RimTunes.Common.Unknown>Inconnu</DepsCian.RimTunes.Common.Unknown>
   <DepsCian.RimTunes.Common.VersionLabel>v{version}</DepsCian.RimTunes.Common.VersionLabel>
+  <DepsCian.RimTunes.Confirm.Apply>Appliquer</DepsCian.RimTunes.Confirm.Apply>
+  <DepsCian.RimTunes.Confirm.AssignAnyway>Assigner quand même</DepsCian.RimTunes.Confirm.AssignAnyway>
+  <DepsCian.RimTunes.Confirm.CannotBeUndone>Cette action est irréversible.</DepsCian.RimTunes.Confirm.CannotBeUndone>
+  <DepsCian.RimTunes.Confirm.Enable>Activer</DepsCian.RimTunes.Confirm.Enable>
+  <DepsCian.RimTunes.Confirm.Hotkeys.AssignedNote>Déjà assignée à {action}. Une seule action peut y répondre.</DepsCian.RimTunes.Confirm.Hotkeys.AssignedNote>
+  <DepsCian.RimTunes.Confirm.Hotkeys.ConflictTitle>Conflit de raccourci</DepsCian.RimTunes.Confirm.Hotkeys.ConflictTitle>
+  <DepsCian.RimTunes.Confirm.Library.RemoveMessage>Leurs fichiers audio et leurs entrées de playlist seront supprimés.</DepsCian.RimTunes.Confirm.Library.RemoveMessage>
+  <DepsCian.RimTunes.Confirm.Merge>Fusionner</DepsCian.RimTunes.Confirm.Merge>
+  <DepsCian.RimTunes.Confirm.Playback.NormalizationMessage>Cette fonctionnalité peut affecter les performances. À utiliser avec précaution.</DepsCian.RimTunes.Confirm.Playback.NormalizationMessage>
+  <DepsCian.RimTunes.Confirm.Playlists.DeleteMessage>La playlist sera supprimée. Ses chansons restent dans votre bibliothèque.</DepsCian.RimTunes.Confirm.Playlists.DeleteMessage>
+  <DepsCian.RimTunes.Confirm.Playlists.MergeMessage>La playlist source sera supprimée une fois ses chansons ajoutées à la cible.</DepsCian.RimTunes.Confirm.Playlists.MergeMessage>
+  <DepsCian.RimTunes.Confirm.Playlists.MergeSubject>{source} dans {target}</DepsCian.RimTunes.Confirm.Playlists.MergeSubject>
+  <DepsCian.RimTunes.Confirm.RemoveAll>Tout retirer</DepsCian.RimTunes.Confirm.RemoveAll>
+  <DepsCian.RimTunes.Confirm.Reset>Réinitialiser</DepsCian.RimTunes.Confirm.Reset>
+  <DepsCian.RimTunes.Confirm.Settings.ResetDetail>Vos chansons et vos playlists ne sont pas affectées.</DepsCian.RimTunes.Confirm.Settings.ResetDetail>
+  <DepsCian.RimTunes.Confirm.Settings.ResetMessage>Tous les paramètres de RimTunes reprendront leur valeur par défaut.</DepsCian.RimTunes.Confirm.Settings.ResetMessage>
+  <DepsCian.RimTunes.Confirm.Songs.DeleteStoredDataMessage>L'audio stocké et les entrées de playlist seront supprimés.</DepsCian.RimTunes.Confirm.Songs.DeleteStoredDataMessage>
+  <DepsCian.RimTunes.Confirm.Songs.DeleteTitle>Supprimer {count} {count:chanson|chansons} ?</DepsCian.RimTunes.Confirm.Songs.DeleteTitle>
+  <DepsCian.RimTunes.Confirm.Tags.ApplyPresetDetail>Leurs étiquettes actuelles exigées, interdites et temporelles seront remplacées. Cette action est irréversible.</DepsCian.RimTunes.Confirm.Tags.ApplyPresetDetail>
+  <DepsCian.RimTunes.Confirm.Tags.ApplyPresetMessage>Appliquer le préréglage {preset} à ces chansons ?</DepsCian.RimTunes.Confirm.Tags.ApplyPresetMessage>
+  <DepsCian.RimTunes.Confirm.Tags.ApplyPresetTitle>Appliquer un préréglage d'étiquettes</DepsCian.RimTunes.Confirm.Tags.ApplyPresetTitle>
+  <DepsCian.RimTunes.Confirm.Tags.DeletePresetMessage>Le préréglage enregistré sera supprimé. Les chansons conservent leurs étiquettes.</DepsCian.RimTunes.Confirm.Tags.DeletePresetMessage>
+  <DepsCian.RimTunes.Confirm.Tags.DeletePresetTitle>Supprimer le préréglage</DepsCian.RimTunes.Confirm.Tags.DeletePresetTitle>
+  <DepsCian.RimTunes.Confirm.Tags.DeleteTimeTagMessage>Les règles de cette chanson qui utilisent cette étiquette temporelle seront aussi supprimées.</DepsCian.RimTunes.Confirm.Tags.DeleteTimeTagMessage>
+  <DepsCian.RimTunes.Confirm.Tags.DeleteTimeTagTitle>Supprimer l'étiquette temporelle</DepsCian.RimTunes.Confirm.Tags.DeleteTimeTagTitle>
+  <DepsCian.RimTunes.Confirm.Tags.ResetMessage>Toutes les étiquettes exigées et interdites de cette chanson seront effacées.</DepsCian.RimTunes.Confirm.Tags.ResetMessage>
+  <DepsCian.RimTunes.Confirm.Tags.ResetTitle>Réinitialiser toutes les étiquettes</DepsCian.RimTunes.Confirm.Tags.ResetTitle>
   <DepsCian.RimTunes.Dialogs.ColorPicker.Subtitle>Choisissez une couleur pour cet élément</DepsCian.RimTunes.Dialogs.ColorPicker.Subtitle>
   <DepsCian.RimTunes.Dialogs.ColorPicker.Title>Sélecteur de couleur</DepsCian.RimTunes.Dialogs.ColorPicker.Title>
-  <DepsCian.RimTunes.Dialogs.CreateTimeTag.Subtitle>Jouer uniquement pendant cette partie de la chanson</DepsCian.RimTunes.Dialogs.CreateTimeTag.Subtitle>
   <DepsCian.RimTunes.Dialogs.CreateTimeTag.TagExistsError>Une étiquette temporelle pour cette plage exacte existe déjà</DepsCian.RimTunes.Dialogs.CreateTimeTag.TagExistsError>
   <DepsCian.RimTunes.Dialogs.CreateTimeTag.TimeRangeLabel>Plage horaire : {min} - {max}</DepsCian.RimTunes.Dialogs.CreateTimeTag.TimeRangeLabel>
-  <DepsCian.RimTunes.Dialogs.IconPicker.Subtitle>Choisissez une icône pour cette liste de lecture</DepsCian.RimTunes.Dialogs.IconPicker.Subtitle>
-  <DepsCian.RimTunes.Dialogs.IconPicker.Title>Sélectionner une icône</DepsCian.RimTunes.Dialogs.IconPicker.Title>
+  <DepsCian.RimTunes.Dialogs.TagEditor.ActiveCategory>Actives</DepsCian.RimTunes.Dialogs.TagEditor.ActiveCategory>
+  <DepsCian.RimTunes.Dialogs.TagEditor.CombatOverride>Les conditions liées aux ennemis font de cette chanson une chanson de combat : Tense reste exigé, et Peaceful ou Ambient ne peuvent pas être exigés.</DepsCian.RimTunes.Dialogs.TagEditor.CombatOverride>
   <DepsCian.RimTunes.Dialogs.TagEditor.ContextMenu.Default>Par défaut</DepsCian.RimTunes.Dialogs.TagEditor.ContextMenu.Default>
-  <DepsCian.RimTunes.Dialogs.TagEditor.ContextMenu.Delete>Supprimer</DepsCian.RimTunes.Dialogs.TagEditor.ContextMenu.Delete>
   <DepsCian.RimTunes.Dialogs.TagEditor.ContextMenu.Forbid>Interdire</DepsCian.RimTunes.Dialogs.TagEditor.ContextMenu.Forbid>
   <DepsCian.RimTunes.Dialogs.TagEditor.ContextMenu.Require>Exiger</DepsCian.RimTunes.Dialogs.TagEditor.ContextMenu.Require>
+  <DepsCian.RimTunes.Dialogs.TagEditor.Filter.All>Toutes</DepsCian.RimTunes.Dialogs.TagEditor.Filter.All>
+  <DepsCian.RimTunes.Dialogs.TagEditor.Filter.Forbidden>Interdites</DepsCian.RimTunes.Dialogs.TagEditor.Filter.Forbidden>
+  <DepsCian.RimTunes.Dialogs.TagEditor.Filter.Required>Exigées</DepsCian.RimTunes.Dialogs.TagEditor.Filter.Required>
+  <DepsCian.RimTunes.Dialogs.TagEditor.MatchCount>Correspondances : {count}</DepsCian.RimTunes.Dialogs.TagEditor.MatchCount>
   <DepsCian.RimTunes.Dialogs.TagEditor.NoTagsMatch>Aucune étiquette ne correspond à votre recherche</DepsCian.RimTunes.Dialogs.TagEditor.NoTagsMatch>
-  <DepsCian.RimTunes.Dialogs.TagEditor.RightClickForOptions>Clic droit pour les options</DepsCian.RimTunes.Dialogs.TagEditor.RightClickForOptions>
+  <DepsCian.RimTunes.Dialogs.TagEditor.NoTimeTags>Aucune étiquette temporelle pour l'instant. Créez-en une avec le curseur de plage ci-dessous.</DepsCian.RimTunes.Dialogs.TagEditor.NoTimeTags>
+  <DepsCian.RimTunes.Dialogs.TagEditor.NothingSetYet>Rien d'exigé ni d'interdit pour l'instant. Choisissez une catégorie pour ajouter des conditions.</DepsCian.RimTunes.Dialogs.TagEditor.NothingSetYet>
+  <DepsCian.RimTunes.Dialogs.TagEditor.Presets>Préréglages</DepsCian.RimTunes.Dialogs.TagEditor.Presets>
+  <DepsCian.RimTunes.Dialogs.TagEditor.Presets.DeleteEntry>Supprimer un préréglage...</DepsCian.RimTunes.Dialogs.TagEditor.Presets.DeleteEntry>
+  <DepsCian.RimTunes.Dialogs.TagEditor.Presets.Deleted>Préréglage {name} supprimé</DepsCian.RimTunes.Dialogs.TagEditor.Presets.Deleted>
+  <DepsCian.RimTunes.Dialogs.TagEditor.Presets.NameInvalid>Entrez un nom de préréglage valide</DepsCian.RimTunes.Dialogs.TagEditor.Presets.NameInvalid>
+  <DepsCian.RimTunes.Dialogs.TagEditor.Presets.NameTaken>Un préréglage nommé {name} existe déjà</DepsCian.RimTunes.Dialogs.TagEditor.Presets.NameTaken>
+  <DepsCian.RimTunes.Dialogs.TagEditor.Presets.SaveEntry>Enregistrer les règles actuelles comme préréglage...</DepsCian.RimTunes.Dialogs.TagEditor.Presets.SaveEntry>
+  <DepsCian.RimTunes.Dialogs.TagEditor.Presets.SavePrompt>Nommez cet ensemble de règles d'étiquettes</DepsCian.RimTunes.Dialogs.TagEditor.Presets.SavePrompt>
+  <DepsCian.RimTunes.Dialogs.TagEditor.Presets.SaveTitle>Enregistrer le préréglage</DepsCian.RimTunes.Dialogs.TagEditor.Presets.SaveTitle>
+  <DepsCian.RimTunes.Dialogs.TagEditor.Presets.Saved>Préréglage {name} enregistré</DepsCian.RimTunes.Dialogs.TagEditor.Presets.Saved>
+  <DepsCian.RimTunes.Dialogs.TagEditor.Presets.UpdateFailed>Impossible de mettre à jour les préréglages enregistrés</DepsCian.RimTunes.Dialogs.TagEditor.Presets.UpdateFailed>
+  <DepsCian.RimTunes.Dialogs.TagEditor.ResetAll>Tout réinitialiser</DepsCian.RimTunes.Dialogs.TagEditor.ResetAll>
   <DepsCian.RimTunes.Dialogs.TagEditor.SearchPlaceholder>Rechercher...</DepsCian.RimTunes.Dialogs.TagEditor.SearchPlaceholder>
   <DepsCian.RimTunes.Dialogs.TagEditor.TimeTagDescription>Joue entre {range}</DepsCian.RimTunes.Dialogs.TagEditor.TimeTagDescription>
   <DepsCian.RimTunes.Dialogs.TagEditor.Title>Modifier les étiquettes</DepsCian.RimTunes.Dialogs.TagEditor.Title>
-  <DepsCian.RimTunes.Dialogs.TagEditor.Tooltip>{label}
-
-{description}</DepsCian.RimTunes.Dialogs.TagEditor.Tooltip>
+  <DepsCian.RimTunes.Dialogs.TagEditor.UnavailableCategory>Indisponibles</DepsCian.RimTunes.Dialogs.TagEditor.UnavailableCategory>
+  <DepsCian.RimTunes.Dialogs.TagEditor.UnavailableDescription>Indisponible : cette étiquette provient d'un contenu non chargé. La règle enregistrée est conservée.</DepsCian.RimTunes.Dialogs.TagEditor.UnavailableDescription>
   <DepsCian.RimTunes.MusicBrowser.AddSongs>Ajouter {count} {count:chanson|chansons}</DepsCian.RimTunes.MusicBrowser.AddSongs>
   <DepsCian.RimTunes.MusicBrowser.Clear>Effacer</DepsCian.RimTunes.MusicBrowser.Clear>
   <DepsCian.RimTunes.MusicBrowser.Footer.Empty>Sélectionnez des chansons depuis n'importe quelle source pour les ajouter</DepsCian.RimTunes.MusicBrowser.Footer.Empty>
@@ -55,7 +95,7 @@
   <DepsCian.RimTunes.MusicBrowser.Library.SelectSongs>Choisissez des chansons dans la bibliothèque à ajouter</DepsCian.RimTunes.MusicBrowser.Library.SelectSongs>
   <DepsCian.RimTunes.MusicBrowser.Local.AlreadyImported>Déjà dans votre bibliothèque</DepsCian.RimTunes.MusicBrowser.Local.AlreadyImported>
   <DepsCian.RimTunes.MusicBrowser.Local.ChooseFiles>Parcourir…</DepsCian.RimTunes.MusicBrowser.Local.ChooseFiles>
-  <DepsCian.RimTunes.MusicBrowser.Local.Description>Sélectionnez des fichiers audio avec le sélecteur de fichiers de votre système — ils seront copiés dans votre bibliothèque RimTunes</DepsCian.RimTunes.MusicBrowser.Local.Description>
+  <DepsCian.RimTunes.MusicBrowser.Local.Description>Sélectionnez des fichiers audio avec le sélecteur de fichiers de votre système ; ils seront copiés dans votre bibliothèque RimTunes</DepsCian.RimTunes.MusicBrowser.Local.Description>
   <DepsCian.RimTunes.MusicBrowser.Local.NoFilesStaged>Aucun fichier sélectionné pour l'instant</DepsCian.RimTunes.MusicBrowser.Local.NoFilesStaged>
   <DepsCian.RimTunes.MusicBrowser.Local.NoFilesStaged.Description>Utilisez le bouton Parcourir pour sélectionner des fichiers audio depuis votre ordinateur</DepsCian.RimTunes.MusicBrowser.Local.NoFilesStaged.Description>
   <DepsCian.RimTunes.MusicBrowser.Local.Picker.AllFiles>Tous les fichiers</DepsCian.RimTunes.MusicBrowser.Local.Picker.AllFiles>
@@ -65,15 +105,15 @@
   <DepsCian.RimTunes.MusicBrowser.Local.Section.Pick>Sélectionner des fichiers</DepsCian.RimTunes.MusicBrowser.Local.Section.Pick>
   <DepsCian.RimTunes.MusicBrowser.Local.Section.Staged>À ajouter</DepsCian.RimTunes.MusicBrowser.Local.Section.Staged>
   <DepsCian.RimTunes.MusicBrowser.Local.SelectFiles>Choisir les fichiers audio à ajouter</DepsCian.RimTunes.MusicBrowser.Local.SelectFiles>
-  <DepsCian.RimTunes.MusicBrowser.Local.SkippedUnsupported>Ignoré {count} {count:fichier|fichiers} non pris en charge</DepsCian.RimTunes.MusicBrowser.Local.SkippedUnsupported>
+  <DepsCian.RimTunes.MusicBrowser.Local.SkippedUnsupported>{count} {count:fichier non pris en charge ignoré|fichiers non pris en charge ignorés}</DepsCian.RimTunes.MusicBrowser.Local.SkippedUnsupported>
   <DepsCian.RimTunes.MusicBrowser.Local.Title>Ajouter de la musique depuis le disque</DepsCian.RimTunes.MusicBrowser.Local.Title>
   <DepsCian.RimTunes.MusicBrowser.Local.WillBeAdded>Sera ajouté</DepsCian.RimTunes.MusicBrowser.Local.WillBeAdded>
   <DepsCian.RimTunes.MusicBrowser.Online.AlreadyStaged>Ce lien est déjà sélectionné</DepsCian.RimTunes.MusicBrowser.Online.AlreadyStaged>
-  <DepsCian.RimTunes.MusicBrowser.Online.Description>Collez un lien direct vers un fichier audio — il sera téléchargé dans votre bibliothèque RimTunes</DepsCian.RimTunes.MusicBrowser.Online.Description>
+  <DepsCian.RimTunes.MusicBrowser.Online.Description>Collez un lien direct vers un fichier audio ; il sera téléchargé dans votre bibliothèque RimTunes</DepsCian.RimTunes.MusicBrowser.Online.Description>
   <DepsCian.RimTunes.MusicBrowser.Online.EmptyUrl>Lien vide</DepsCian.RimTunes.MusicBrowser.Online.EmptyUrl>
   <DepsCian.RimTunes.MusicBrowser.Online.FileRequirements>Formats pris en charge : MP3, WAV, OGG</DepsCian.RimTunes.MusicBrowser.Online.FileRequirements>
   <DepsCian.RimTunes.MusicBrowser.Online.InvalidUrl>Lien invalide</DepsCian.RimTunes.MusicBrowser.Online.InvalidUrl>
-  <DepsCian.RimTunes.MusicBrowser.Online.LinkRequirements.Description>Seuls les liens directs vers des fichiers audio sont pris en charge — pas de pages de streaming ou de partage</DepsCian.RimTunes.MusicBrowser.Online.LinkRequirements.Description>
+  <DepsCian.RimTunes.MusicBrowser.Online.LinkRequirements.Description>Seuls les liens directs vers des fichiers audio sont pris en charge (pas de pages de streaming ou de partage)</DepsCian.RimTunes.MusicBrowser.Online.LinkRequirements.Description>
   <DepsCian.RimTunes.MusicBrowser.Online.NoLinksStaged>Aucun lien ajouté pour l'instant</DepsCian.RimTunes.MusicBrowser.Online.NoLinksStaged>
   <DepsCian.RimTunes.MusicBrowser.Online.NoLinksStaged.Description>Collez un lien audio direct ci-dessus pour l'ajouter</DepsCian.RimTunes.MusicBrowser.Online.NoLinksStaged.Description>
   <DepsCian.RimTunes.MusicBrowser.Online.Section.Paste>Ajouter un lien</DepsCian.RimTunes.MusicBrowser.Online.Section.Paste>
@@ -85,12 +125,12 @@
   <DepsCian.RimTunes.MusicBrowser.Tabs.Library>Depuis la bibliothèque</DepsCian.RimTunes.MusicBrowser.Tabs.Library>
   <DepsCian.RimTunes.MusicBrowser.Tabs.Local>Depuis le disque</DepsCian.RimTunes.MusicBrowser.Tabs.Local>
   <DepsCian.RimTunes.MusicBrowser.Tabs.Online>Depuis une URL</DepsCian.RimTunes.MusicBrowser.Tabs.Online>
-  <DepsCian.RimTunes.MusicBrowser.Title>Ajouter de la musique à la liste de lecture</DepsCian.RimTunes.MusicBrowser.Title>
+  <DepsCian.RimTunes.MusicBrowser.Title>Ajouter de la musique à la playlist</DepsCian.RimTunes.MusicBrowser.Title>
   <DepsCian.RimTunes.MusicOverlay.DynamicMusicModeDms>DMS</DepsCian.RimTunes.MusicOverlay.DynamicMusicModeDms>
   <DepsCian.RimTunes.MusicOverlay.DynamicMusicModeManual>Manuel</DepsCian.RimTunes.MusicOverlay.DynamicMusicModeManual>
   <DepsCian.RimTunes.MusicOverlay.NextSong>Suivant : {songName}</DepsCian.RimTunes.MusicOverlay.NextSong>
-  <DepsCian.RimTunes.MusicOverlay.RepeatManagedByDms>La répétition est gérée par Dynamic Music</DepsCian.RimTunes.MusicOverlay.RepeatManagedByDms>
-  <DepsCian.RimTunes.MusicOverlay.ShuffleManagedByDms>La lecture aléatoire est gérée par Dynamic Music</DepsCian.RimTunes.MusicOverlay.ShuffleManagedByDms>
+  <DepsCian.RimTunes.MusicOverlay.RepeatManagedByDms>La répétition est gérée par la musique dynamique</DepsCian.RimTunes.MusicOverlay.RepeatManagedByDms>
+  <DepsCian.RimTunes.MusicOverlay.ShuffleManagedByDms>La lecture aléatoire est gérée par la musique dynamique</DepsCian.RimTunes.MusicOverlay.ShuffleManagedByDms>
   <DepsCian.RimTunes.MusicOverlay.SilenceCountdownSuffix> dans {seconds}s...</DepsCian.RimTunes.MusicOverlay.SilenceCountdownSuffix>
   <DepsCian.RimTunes.MusicOverlay.SilencePause>Maintenir le minuteur de pause</DepsCian.RimTunes.MusicOverlay.SilencePause>
   <DepsCian.RimTunes.MusicOverlay.SilenceResume>Reprendre le minuteur de pause</DepsCian.RimTunes.MusicOverlay.SilenceResume>
@@ -102,12 +142,12 @@
   <DepsCian.RimTunes.Onboarding.Features.Customize.Desc>Couleurs, échelle et disposition pour correspondre à votre style</DepsCian.RimTunes.Onboarding.Features.Customize.Desc>
   <DepsCian.RimTunes.Onboarding.Features.Customize.Title>Personnalisation</DepsCian.RimTunes.Onboarding.Features.Customize.Title>
   <DepsCian.RimTunes.Onboarding.Features.Done>Commencer à jouer</DepsCian.RimTunes.Onboarding.Features.Done>
-  <DepsCian.RimTunes.Onboarding.Features.Hotkeys.Desc>Lecture/pause, suivant/précédent, basculer l'overlay</DepsCian.RimTunes.Onboarding.Features.Hotkeys.Desc>
+  <DepsCian.RimTunes.Onboarding.Features.Hotkeys.Desc>Lecture/pause, suivant/précédent, basculer la superposition</DepsCian.RimTunes.Onboarding.Features.Hotkeys.Desc>
   <DepsCian.RimTunes.Onboarding.Features.Hotkeys.Title>Raccourcis clavier</DepsCian.RimTunes.Onboarding.Features.Hotkeys.Title>
   <DepsCian.RimTunes.Onboarding.Features.Mods.Desc>Découvre automatiquement la musique d'autres mods</DepsCian.RimTunes.Onboarding.Features.Mods.Desc>
   <DepsCian.RimTunes.Onboarding.Features.Mods.Title>Intégration des mods</DepsCian.RimTunes.Onboarding.Features.Mods.Title>
   <DepsCian.RimTunes.Onboarding.Features.Overlay.Desc>Mini-lecteur avec barre de progression, toujours accessible</DepsCian.RimTunes.Onboarding.Features.Overlay.Desc>
-  <DepsCian.RimTunes.Onboarding.Features.Overlay.Title>Mini lecteur</DepsCian.RimTunes.Onboarding.Features.Overlay.Title>
+  <DepsCian.RimTunes.Onboarding.Features.Overlay.Title>Mini-lecteur</DepsCian.RimTunes.Onboarding.Features.Overlay.Title>
   <DepsCian.RimTunes.Onboarding.Features.Subtitle>Toutes les fonctionnalités disponibles dans les deux modes</DepsCian.RimTunes.Onboarding.Features.Subtitle>
   <DepsCian.RimTunes.Onboarding.Features.Tags.Desc>Étiquetez les chansons avec l'humeur, le moment de la journée et des étiquettes personnalisées</DepsCian.RimTunes.Onboarding.Features.Tags.Desc>
   <DepsCian.RimTunes.Onboarding.Features.Tags.Title>Éditeur d'étiquettes</DepsCian.RimTunes.Onboarding.Features.Tags.Title>
@@ -128,8 +168,8 @@
   <DepsCian.RimTunes.Onboarding.ModeSelect.Manual.BestFor>Idéal pour un contrôle total sur la musique</DepsCian.RimTunes.Onboarding.ModeSelect.Manual.BestFor>
   <DepsCian.RimTunes.Onboarding.ModeSelect.Manual.FeatureDirect>Contrôle manuel complet</DepsCian.RimTunes.Onboarding.ModeSelect.Manual.FeatureDirect>
   <DepsCian.RimTunes.Onboarding.ModeSelect.Manual.FeatureDirectDesc>Choisissez et jouez n'importe quelle chanson directement</DepsCian.RimTunes.Onboarding.ModeSelect.Manual.FeatureDirectDesc>
-  <DepsCian.RimTunes.Onboarding.ModeSelect.Manual.FeaturePlaylists>Listes de lecture personnalisées</DepsCian.RimTunes.Onboarding.ModeSelect.Manual.FeaturePlaylists>
-  <DepsCian.RimTunes.Onboarding.ModeSelect.Manual.FeaturePlaylistsDesc>Créez et gérez vos propres listes</DepsCian.RimTunes.Onboarding.ModeSelect.Manual.FeaturePlaylistsDesc>
+  <DepsCian.RimTunes.Onboarding.ModeSelect.Manual.FeaturePlaylists>Playlists personnalisées</DepsCian.RimTunes.Onboarding.ModeSelect.Manual.FeaturePlaylists>
+  <DepsCian.RimTunes.Onboarding.ModeSelect.Manual.FeaturePlaylistsDesc>Créez et gérez vos propres playlists</DepsCian.RimTunes.Onboarding.ModeSelect.Manual.FeaturePlaylistsDesc>
   <DepsCian.RimTunes.Onboarding.ModeSelect.Manual.FeatureSort>Trier et filtrer</DepsCian.RimTunes.Onboarding.ModeSelect.Manual.FeatureSort>
   <DepsCian.RimTunes.Onboarding.ModeSelect.Manual.FeatureSortDesc>Organisez votre bibliothèque à votre façon</DepsCian.RimTunes.Onboarding.ModeSelect.Manual.FeatureSortDesc>
   <DepsCian.RimTunes.Onboarding.ModeSelect.Manual.FeatureVolume>Normalisation du volume</DepsCian.RimTunes.Onboarding.ModeSelect.Manual.FeatureVolume>
@@ -141,35 +181,35 @@
   <DepsCian.RimTunes.Onboarding.Welcome.GetStarted>Commencer</DepsCian.RimTunes.Onboarding.Welcome.GetStarted>
   <DepsCian.RimTunes.Onboarding.Welcome.Subtitle>Gestion musicale améliorée pour RimWorld</DepsCian.RimTunes.Onboarding.Welcome.Subtitle>
   <DepsCian.RimTunes.Onboarding.Welcome.Title>Bienvenue dans RimTunes</DepsCian.RimTunes.Onboarding.Welcome.Title>
-  <DepsCian.RimTunes.Playlists.Add.Tooltip>Créer une liste de lecture</DepsCian.RimTunes.Playlists.Add.Tooltip>
+  <DepsCian.RimTunes.Playlists.Add.Tooltip>Créer une playlist</DepsCian.RimTunes.Playlists.Add.Tooltip>
   <DepsCian.RimTunes.Playlists.AddSongToPlaylist>Ajouter une chanson à la playlist</DepsCian.RimTunes.Playlists.AddSongToPlaylist>
   <DepsCian.RimTunes.Playlists.ChangeIcon>Changer l'icône</DepsCian.RimTunes.Playlists.ChangeIcon>
   <DepsCian.RimTunes.Playlists.ContextMenu.AddToPlaylist>Ajouter à la playlist</DepsCian.RimTunes.Playlists.ContextMenu.AddToPlaylist>
-  <DepsCian.RimTunes.Playlists.ContextMenu.AddToPlaylist.Complete>Ajouté "{song}" à {playlist}</DepsCian.RimTunes.Playlists.ContextMenu.AddToPlaylist.Complete>
+  <DepsCian.RimTunes.Playlists.ContextMenu.AddToPlaylist.Complete>"{song}" ajoutée à {playlist}</DepsCian.RimTunes.Playlists.ContextMenu.AddToPlaylist.Complete>
   <DepsCian.RimTunes.Playlists.ContextMenu.MergeInto>Fusionner dans...</DepsCian.RimTunes.Playlists.ContextMenu.MergeInto>
   <DepsCian.RimTunes.Playlists.ContextMenu.MoveDown>Déplacer vers le bas</DepsCian.RimTunes.Playlists.ContextMenu.MoveDown>
   <DepsCian.RimTunes.Playlists.ContextMenu.MoveUp>Déplacer vers le haut</DepsCian.RimTunes.Playlists.ContextMenu.MoveUp>
   <DepsCian.RimTunes.Playlists.ContextMenu.RemoveFromPlaylist>Retirer de la playlist</DepsCian.RimTunes.Playlists.ContextMenu.RemoveFromPlaylist>
   <DepsCian.RimTunes.Playlists.ContextMenu.RemoveFromPlaylist.Complete>Chanson retirée de la playlist</DepsCian.RimTunes.Playlists.ContextMenu.RemoveFromPlaylist.Complete>
   <DepsCian.RimTunes.Playlists.Delete>Supprimer la playlist</DepsCian.RimTunes.Playlists.Delete>
-  <DepsCian.RimTunes.Playlists.Delete.Confirm>Êtes-vous sûr de vouloir supprimer "{name}" ? Cette action est irréversible.</DepsCian.RimTunes.Playlists.Delete.Confirm>
   <DepsCian.RimTunes.Playlists.Dialogs.CreatePlaylist>Nouvelle playlist</DepsCian.RimTunes.Playlists.Dialogs.CreatePlaylist>
-  <DepsCian.RimTunes.Playlists.Dialogs.CreateSubtitle>Donnez un nom et une icône à votre playlist</DepsCian.RimTunes.Playlists.Dialogs.CreateSubtitle>
-  <DepsCian.RimTunes.Playlists.Dialogs.NamePlaceholder>Entrez le nom de la liste de lecture</DepsCian.RimTunes.Playlists.Dialogs.NamePlaceholder>
+  <DepsCian.RimTunes.Playlists.Dialogs.NamePlaceholder>Entrez le nom de la playlist</DepsCian.RimTunes.Playlists.Dialogs.NamePlaceholder>
   <DepsCian.RimTunes.Playlists.Dialogs.RemoteSongs>Mes chansons</DepsCian.RimTunes.Playlists.Dialogs.RemoteSongs>
-  <DepsCian.RimTunes.Playlists.Dialogs.RenamePlaylist>Renommer la playlist</DepsCian.RimTunes.Playlists.Dialogs.RenamePlaylist>
-  <DepsCian.RimTunes.Playlists.Dialogs.RenameSubtitle>Changer le nom ou l'icône</DepsCian.RimTunes.Playlists.Dialogs.RenameSubtitle>
   <DepsCian.RimTunes.Playlists.Dialogs.SelectIcon>Choisir une icône</DepsCian.RimTunes.Playlists.Dialogs.SelectIcon>
-  <DepsCian.RimTunes.Playlists.Empty>Aucune liste de lecture pour l'instant</DepsCian.RimTunes.Playlists.Empty>
+  <DepsCian.RimTunes.Playlists.Empty>Aucune playlist pour l'instant</DepsCian.RimTunes.Playlists.Empty>
   <DepsCian.RimTunes.Playlists.Library>Bibliothèque musicale</DepsCian.RimTunes.Playlists.Library>
   <DepsCian.RimTunes.Playlists.Merge>Fusionner les playlists</DepsCian.RimTunes.Playlists.Merge>
-  <DepsCian.RimTunes.Playlists.Merge.Confirm>Fusionner "{source}" dans "{target}" ? La playlist source sera supprimée.</DepsCian.RimTunes.Playlists.Merge.Confirm>
-  <DepsCian.RimTunes.Playlists.MergeComplete>Listes de lecture fusionnées</DepsCian.RimTunes.Playlists.MergeComplete>
-  <DepsCian.RimTunes.Playlists.ModsWithCount>Mods ({count})</DepsCian.RimTunes.Playlists.ModsWithCount>
+  <DepsCian.RimTunes.Playlists.MergeComplete>Playlists fusionnées</DepsCian.RimTunes.Playlists.MergeComplete>
+  <DepsCian.RimTunes.Playlists.Mods>Mods</DepsCian.RimTunes.Playlists.Mods>
+  <DepsCian.RimTunes.Playlists.NameEmpty>Saisissez un nom</DepsCian.RimTunes.Playlists.NameEmpty>
   <DepsCian.RimTunes.Playlists.PlaylistEmpty>La playlist est vide</DepsCian.RimTunes.Playlists.PlaylistEmpty>
   <DepsCian.RimTunes.Playlists.PlaylistEmpty.Description>Glissez des chansons ici ou utilisez le bouton Ajouter de la musique</DepsCian.RimTunes.Playlists.PlaylistEmpty.Description>
   <DepsCian.RimTunes.Playlists.PlaylistExist>Une playlist avec ce nom existe déjà</DepsCian.RimTunes.Playlists.PlaylistExist>
   <DepsCian.RimTunes.Playlists.Title>Playlists</DepsCian.RimTunes.Playlists.Title>
+  <DepsCian.RimTunes.Search.NoModsFound>Aucun mod trouvé</DepsCian.RimTunes.Search.NoModsFound>
+  <DepsCian.RimTunes.Search.NoModsMatch>Aucun mod ne correspond à '{query}'</DepsCian.RimTunes.Search.NoModsMatch>
+  <DepsCian.RimTunes.Search.NoPlaylistsFound>Aucune playlist trouvée</DepsCian.RimTunes.Search.NoPlaylistsFound>
+  <DepsCian.RimTunes.Search.NoPlaylistsMatch>Aucune playlist ne correspond à '{query}'</DepsCian.RimTunes.Search.NoPlaylistsMatch>
   <DepsCian.RimTunes.Search.NoSongsFound>Aucune chanson trouvée</DepsCian.RimTunes.Search.NoSongsFound>
   <DepsCian.RimTunes.Search.NoSongsMatch>Aucune chanson ne correspond à '{query}'</DepsCian.RimTunes.Search.NoSongsMatch>
   <DepsCian.RimTunes.Settings.About.CopyDiagnostics>Copier les informations de diagnostic</DepsCian.RimTunes.Settings.About.CopyDiagnostics>
@@ -187,6 +227,13 @@
   <DepsCian.RimTunes.Settings.Cache.SizeMB>Mo</DepsCian.RimTunes.Settings.Cache.SizeMB>
   <DepsCian.RimTunes.Settings.Cache.SizeTB>To</DepsCian.RimTunes.Settings.Cache.SizeTB>
   <DepsCian.RimTunes.Settings.Cache.ZeroSize>0 o</DepsCian.RimTunes.Settings.Cache.ZeroSize>
+  <DepsCian.RimTunes.Settings.Controls.FestiveDecor>Décorations de fête</DepsCian.RimTunes.Settings.Controls.FestiveDecor>
+  <DepsCian.RimTunes.Settings.Controls.FestiveDecor.Always>Toujours</DepsCian.RimTunes.Settings.Controls.FestiveDecor.Always>
+  <DepsCian.RimTunes.Settings.Controls.FestiveDecor.Auto>Auto (saisonnier)</DepsCian.RimTunes.Settings.Controls.FestiveDecor.Auto>
+  <DepsCian.RimTunes.Settings.Controls.FestiveDecor.Off>Désactivé</DepsCian.RimTunes.Settings.Controls.FestiveDecor.Off>
+  <DepsCian.RimTunes.Settings.Controls.FestiveDecor.Tip>Ajoute des décorations de Noël à la fenêtre RimTunes. Auto les affiche du 1er décembre au 6 janvier.</DepsCian.RimTunes.Settings.Controls.FestiveDecor.Tip>
+  <DepsCian.RimTunes.Settings.Controls.PauseGameWhenOpen>Mettre le jeu en pause tant que RimTunes est ouvert</DepsCian.RimTunes.Settings.Controls.PauseGameWhenOpen>
+  <DepsCian.RimTunes.Settings.Controls.PauseGameWhenOpen.Tip>Met le jeu en pause tant que la fenêtre RimTunes est ouverte. La vitesse de jeu précédente est rétablie à sa fermeture.</DepsCian.RimTunes.Settings.Controls.PauseGameWhenOpen.Tip>
   <DepsCian.RimTunes.Settings.Controls.WorkWithWindows>Autoriser les raccourcis clavier lorsque des fenêtres sont ouvertes</DepsCian.RimTunes.Settings.Controls.WorkWithWindows>
   <DepsCian.RimTunes.Settings.Controls.WorkWithWindows.Tip>Permet aux raccourcis clavier de RimTunes de fonctionner lorsqu'une boîte de dialogue ou un menu est ouvert. Les raccourcis ne se déclenchent toujours pas lors de la saisie dans un champ de texte.</DepsCian.RimTunes.Settings.Controls.WorkWithWindows.Tip>
   <DepsCian.RimTunes.Settings.DynamicMusic.Enable>Utiliser la musique dynamique</DepsCian.RimTunes.Settings.DynamicMusic.Enable>
@@ -195,11 +242,11 @@
   <DepsCian.RimTunes.Settings.DynamicMusic.Fallback.Tip>Lorsqu'aucune chanson dans la source sélectionnée ne correspond à la situation actuelle, permet à la musique dynamique de choisir dans votre bibliothèque complète à la place. Si désactivé, la chanson en cours continue de jouer.</DepsCian.RimTunes.Settings.DynamicMusic.Fallback.Tip>
   <DepsCian.RimTunes.Settings.DynamicMusic.GracePeriod>Délai de grâce pour changement de contexte</DepsCian.RimTunes.Settings.DynamicMusic.GracePeriod>
   <DepsCian.RimTunes.Settings.DynamicMusic.GracePeriod.Tip>Lorsque la situation du jeu change progressivement, attend ce temps avant que la musique dynamique ne passe à une autre piste.</DepsCian.RimTunes.Settings.DynamicMusic.GracePeriod.Tip>
-  <DepsCian.RimTunes.Settings.DynamicMusic.PeaceGap>Intervalle entre les chansons — situations paisibles</DepsCian.RimTunes.Settings.DynamicMusic.PeaceGap>
+  <DepsCian.RimTunes.Settings.DynamicMusic.PeaceGap>Intervalle entre les chansons : situations paisibles</DepsCian.RimTunes.Settings.DynamicMusic.PeaceGap>
   <DepsCian.RimTunes.Settings.DynamicMusic.PeaceGap.Tip>Définit la plage de silence aléatoire entre les chansons lorsque le jeu n'est pas dans une situation tendue ou de combat.</DepsCian.RimTunes.Settings.DynamicMusic.PeaceGap.Tip>
   <DepsCian.RimTunes.Settings.DynamicMusic.Source>Source des chansons</DepsCian.RimTunes.Settings.DynamicMusic.Source>
   <DepsCian.RimTunes.Settings.DynamicMusic.Source.Tip>Choisit la playlist dans laquelle la musique dynamique peut sélectionner des chansons.</DepsCian.RimTunes.Settings.DynamicMusic.Source.Tip>
-  <DepsCian.RimTunes.Settings.DynamicMusic.TenseGap>Intervalle entre les chansons — situations tendues</DepsCian.RimTunes.Settings.DynamicMusic.TenseGap>
+  <DepsCian.RimTunes.Settings.DynamicMusic.TenseGap>Intervalle entre les chansons : situations tendues</DepsCian.RimTunes.Settings.DynamicMusic.TenseGap>
   <DepsCian.RimTunes.Settings.DynamicMusic.TenseGap.Tip>Définit la plage de silence aléatoire entre les chansons lorsque le jeu est dans une situation tendue ou de combat.</DepsCian.RimTunes.Settings.DynamicMusic.TenseGap.Tip>
   <DepsCian.RimTunes.Settings.Groups.AboutSupport>À propos et support</DepsCian.RimTunes.Settings.Groups.AboutSupport>
   <DepsCian.RimTunes.Settings.Groups.Colors>Couleurs</DepsCian.RimTunes.Settings.Groups.Colors>
@@ -208,6 +255,7 @@
   <DepsCian.RimTunes.Settings.Groups.Hotkeys>Raccourcis clavier</DepsCian.RimTunes.Settings.Groups.Hotkeys>
   <DepsCian.RimTunes.Settings.Groups.ImportedMusic>Musique importée</DepsCian.RimTunes.Settings.Groups.ImportedMusic>
   <DepsCian.RimTunes.Settings.Groups.Inactivity>Pause pendant l'inactivité</DepsCian.RimTunes.Settings.Groups.Inactivity>
+  <DepsCian.RimTunes.Settings.Groups.MainWindow>Fenêtre principale</DepsCian.RimTunes.Settings.Groups.MainWindow>
   <DepsCian.RimTunes.Settings.Groups.RemoveImported>Supprimer la musique importée</DepsCian.RimTunes.Settings.Groups.RemoveImported>
   <DepsCian.RimTunes.Settings.Groups.Reset>Réinitialiser</DepsCian.RimTunes.Settings.Groups.Reset>
   <DepsCian.RimTunes.Settings.Groups.SizePosition>Taille et position</DepsCian.RimTunes.Settings.Groups.SizePosition>
@@ -219,13 +267,12 @@
   <DepsCian.RimTunes.Settings.Groups.Volume>Volume</DepsCian.RimTunes.Settings.Groups.Volume>
   <DepsCian.RimTunes.Settings.Hotkeys.AltModifier>Alt + </DepsCian.RimTunes.Settings.Hotkeys.AltModifier>
   <DepsCian.RimTunes.Settings.Hotkeys.CmdModifier>Cmd + </DepsCian.RimTunes.Settings.Hotkeys.CmdModifier>
-  <DepsCian.RimTunes.Settings.Hotkeys.Conflict.Body>Modifier les raccourcis peut remplacer les raccourcis par défaut de RimWorld par ceux de RimTunes</DepsCian.RimTunes.Settings.Hotkeys.Conflict.Body>
-  <DepsCian.RimTunes.Settings.Hotkeys.Conflict.Title>Note</DepsCian.RimTunes.Settings.Hotkeys.Conflict.Title>
   <DepsCian.RimTunes.Settings.Hotkeys.ConflictWarning>RimTunes ne vérifiera pas si ce raccourci entre en conflit avec les raccourcis de RimWorld</DepsCian.RimTunes.Settings.Hotkeys.ConflictWarning>
   <DepsCian.RimTunes.Settings.Hotkeys.CtrlModifier>Ctrl + </DepsCian.RimTunes.Settings.Hotkeys.CtrlModifier>
   <DepsCian.RimTunes.Settings.Hotkeys.Description>Cliquez sur une touche pour la réassigner. Échap annule, Retour arrière efface.</DepsCian.RimTunes.Settings.Hotkeys.Description>
-  <DepsCian.RimTunes.Settings.Hotkeys.HideOverlay>Masquer l'overlay</DepsCian.RimTunes.Settings.Hotkeys.HideOverlay>
+  <DepsCian.RimTunes.Settings.Hotkeys.HideOverlay>Masquer la superposition</DepsCian.RimTunes.Settings.Hotkeys.HideOverlay>
   <DepsCian.RimTunes.Settings.Hotkeys.Interface>Interface</DepsCian.RimTunes.Settings.Hotkeys.Interface>
+  <DepsCian.RimTunes.Settings.Hotkeys.Mute>Muet</DepsCian.RimTunes.Settings.Hotkeys.Mute>
   <DepsCian.RimTunes.Settings.Hotkeys.NextSong>Chanson suivante</DepsCian.RimTunes.Settings.Hotkeys.NextSong>
   <DepsCian.RimTunes.Settings.Hotkeys.NumPrefix>Num</DepsCian.RimTunes.Settings.Hotkeys.NumPrefix>
   <DepsCian.RimTunes.Settings.Hotkeys.OpenInterface>Ouvrir l'interface</DepsCian.RimTunes.Settings.Hotkeys.OpenInterface>
@@ -233,14 +280,17 @@
   <DepsCian.RimTunes.Settings.Hotkeys.Player>Lecteur</DepsCian.RimTunes.Settings.Hotkeys.Player>
   <DepsCian.RimTunes.Settings.Hotkeys.PressKeys>Appuyez sur n'importe quelle touche...</DepsCian.RimTunes.Settings.Hotkeys.PressKeys>
   <DepsCian.RimTunes.Settings.Hotkeys.PreviousSong>Chanson précédente</DepsCian.RimTunes.Settings.Hotkeys.PreviousSong>
+  <DepsCian.RimTunes.Settings.Hotkeys.Repeat>Répéter</DepsCian.RimTunes.Settings.Hotkeys.Repeat>
   <DepsCian.RimTunes.Settings.Hotkeys.ShiftModifier>Maj + </DepsCian.RimTunes.Settings.Hotkeys.ShiftModifier>
+  <DepsCian.RimTunes.Settings.Hotkeys.Shuffle>Lecture aléatoire</DepsCian.RimTunes.Settings.Hotkeys.Shuffle>
   <DepsCian.RimTunes.Settings.Hotkeys.Title>Raccourcis clavier</DepsCian.RimTunes.Settings.Hotkeys.Title>
+  <DepsCian.RimTunes.Settings.Hotkeys.VolumeDown>Volume -</DepsCian.RimTunes.Settings.Hotkeys.VolumeDown>
+  <DepsCian.RimTunes.Settings.Hotkeys.VolumeUp>Volume +</DepsCian.RimTunes.Settings.Hotkeys.VolumeUp>
   <DepsCian.RimTunes.Settings.Info.Author>Par DepsCian</DepsCian.RimTunes.Settings.Info.Author>
   <DepsCian.RimTunes.Settings.Info.Copy>Copier</DepsCian.RimTunes.Settings.Info.Copy>
   <DepsCian.RimTunes.Settings.Info.GitHub>GitHub</DepsCian.RimTunes.Settings.Info.GitHub>
   <DepsCian.RimTunes.Settings.Info.ReportIssue>Signaler un problème</DepsCian.RimTunes.Settings.Info.ReportIssue>
-  <DepsCian.RimTunes.Settings.Info.Reset.Complete>Les paramètres ont été réinitialisés par défaut</DepsCian.RimTunes.Settings.Info.Reset.Complete>
-  <DepsCian.RimTunes.Settings.Info.Reset.Confirm>Êtes-vous sûr de vouloir réinitialiser tous les paramètres par défaut ?</DepsCian.RimTunes.Settings.Info.Reset.Confirm>
+  <DepsCian.RimTunes.Settings.Info.Reset.Complete>Les paramètres ont été réinitialisés aux valeurs par défaut</DepsCian.RimTunes.Settings.Info.Reset.Complete>
   <DepsCian.RimTunes.Settings.Info.SuggestFeature>Suggérer une fonctionnalité</DepsCian.RimTunes.Settings.Info.SuggestFeature>
   <DepsCian.RimTunes.Settings.Info.Support>Support</DepsCian.RimTunes.Settings.Info.Support>
   <DepsCian.RimTunes.Settings.Info.Tagline>Musique améliorée pour RimWorld</DepsCian.RimTunes.Settings.Info.Tagline>
@@ -251,7 +301,6 @@
   <DepsCian.RimTunes.Settings.Library.OpenFolder>Ouvrir le dossier de musique</DepsCian.RimTunes.Settings.Library.OpenFolder>
   <DepsCian.RimTunes.Settings.Library.OpenFolder.Tip>Ouvre le dossier où RimTunes stocke les fichiers audio des chansons importées.</DepsCian.RimTunes.Settings.Library.OpenFolder.Tip>
   <DepsCian.RimTunes.Settings.Library.RemoveAll>Supprimer toutes les chansons importées</DepsCian.RimTunes.Settings.Library.RemoveAll>
-  <DepsCian.RimTunes.Settings.Library.RemoveConfirm>Êtes-vous sûr de vouloir supprimer toutes les chansons importées ? Leurs fichiers audio et entrées de playlist seront également supprimés. Cette action est irréversible.</DepsCian.RimTunes.Settings.Library.RemoveConfirm>
   <DepsCian.RimTunes.Settings.Library.RemoveDescription>Supprime toutes les chansons importées dans RimTunes, y compris leurs fichiers audio et entrées de playlist. Cette action est irréversible.</DepsCian.RimTunes.Settings.Library.RemoveDescription>
   <DepsCian.RimTunes.Settings.Library.Removed>Toutes les chansons importées ont été supprimées</DepsCian.RimTunes.Settings.Library.Removed>
   <DepsCian.RimTunes.Settings.Library.Title>Musique importée</DepsCian.RimTunes.Settings.Library.Title>
@@ -276,13 +325,13 @@
   <DepsCian.RimTunes.Settings.Playback.ContinueAutomatically>Continuer la lecture automatiquement</DepsCian.RimTunes.Settings.Playback.ContinueAutomatically>
   <DepsCian.RimTunes.Settings.Playback.ContinueAutomatically.Tip>Lorsqu'une chanson se termine, passe automatiquement à la chanson suivante disponible. Si désactivé, la lecture s'arrête à la fin de la chanson en cours jusqu'à ce que vous choisissiez une autre chanson.</DepsCian.RimTunes.Settings.Playback.ContinueAutomatically.Tip>
   <DepsCian.RimTunes.Settings.Playback.FadeOut>Fondu de sortie avant la chanson suivante</DepsCian.RimTunes.Settings.Playback.FadeOut>
-  <DepsCian.RimTunes.Settings.Playback.FadeOut.Tip>Fait progressivement disparaître la chanson en cours avant que la chanson suivante ne commence. Réglez sur 0 pour désactiver le fondu.</DepsCian.RimTunes.Settings.Playback.FadeOut.Tip>
+  <DepsCian.RimTunes.Settings.Playback.FadeOut.Tip>Baisse progressivement le volume de la chanson en cours avant que la chanson suivante ne commence. Réglez sur 0 pour désactiver le fondu.</DepsCian.RimTunes.Settings.Playback.FadeOut.Tip>
   <DepsCian.RimTunes.Settings.Playback.InactivityDelay>Inactivité avant la pause</DepsCian.RimTunes.Settings.Playback.InactivityDelay>
   <DepsCian.RimTunes.Settings.Playback.InactivityDelay.Tip>Combien de temps le jeu doit rester inactif avant que RimTunes ne mette la musique en pause.</DepsCian.RimTunes.Settings.Playback.InactivityDelay.Tip>
   <DepsCian.RimTunes.Settings.Playback.NormalizeVolume>Normaliser le volume des chansons</DepsCian.RimTunes.Settings.Playback.NormalizeVolume>
   <DepsCian.RimTunes.Settings.Playback.NormalizeVolume.Tip>Réduit les différences de volume entre les chansons afin que les pistes soient lues à un volume perçu plus constant. Cela peut affecter les performances.</DepsCian.RimTunes.Settings.Playback.NormalizeVolume.Tip>
   <DepsCian.RimTunes.Settings.Playback.PauseDuringInactivity>Mettre la musique en pause pendant l'inactivité</DepsCian.RimTunes.Settings.Playback.PauseDuringInactivity>
-  <DepsCian.RimTunes.Settings.Playback.PauseDuringInactivity.Tip>Mettre la musique en pause après que le jeu a été inactif pendant la durée configurée.</DepsCian.RimTunes.Settings.Playback.PauseDuringInactivity.Tip>
+  <DepsCian.RimTunes.Settings.Playback.PauseDuringInactivity.Tip>Met la musique en pause après que le jeu est resté inactif pendant la durée configurée.</DepsCian.RimTunes.Settings.Playback.PauseDuringInactivity.Tip>
   <DepsCian.RimTunes.Settings.Playback.RememberLoopMode>Mémoriser le mode de répétition</DepsCian.RimTunes.Settings.Playback.RememberLoopMode>
   <DepsCian.RimTunes.Settings.Playback.RememberLoopMode.Tip>Lors du chargement d'une sauvegarde, restaure le mode de répétition (désactivé, une chanson, toutes les chansons) de votre dernière session au lieu de le réinitialiser.</DepsCian.RimTunes.Settings.Playback.RememberLoopMode.Tip>
   <DepsCian.RimTunes.Settings.Playback.RememberShuffleMode>Mémoriser le mode aléatoire</DepsCian.RimTunes.Settings.Playback.RememberShuffleMode>
@@ -290,21 +339,21 @@
   <DepsCian.RimTunes.Settings.Playback.ResumeLastSong>Reprendre la dernière chanson</DepsCian.RimTunes.Settings.Playback.ResumeLastSong>
   <DepsCian.RimTunes.Settings.Playback.ResumeLastSong.Tip>Lors du chargement d'une sauvegarde, restaure la chanson et la playlist qui étaient en cours de lecture le plus récemment au lieu de choisir une nouvelle chanson.</DepsCian.RimTunes.Settings.Playback.ResumeLastSong.Tip>
   <DepsCian.RimTunes.Settings.Playback.SilenceBetweenSongs>Silence entre les chansons</DepsCian.RimTunes.Settings.Playback.SilenceBetweenSongs>
-  <DepsCian.RimTunes.Settings.Playback.SilenceBetweenSongs.Tip>Lorsque la musique dynamique est désactivée, attend ce temps entre les chansons. La musique dynamique utilise ses propres paramètres de synchronisation à la place.</DepsCian.RimTunes.Settings.Playback.SilenceBetweenSongs.Tip>
+  <DepsCian.RimTunes.Settings.Playback.SilenceBetweenSongs.Tip>Lorsque la musique dynamique est désactivée, attend ce temps entre les chansons. La musique dynamique utilise ses propres paramètres de minutage à la place.</DepsCian.RimTunes.Settings.Playback.SilenceBetweenSongs.Tip>
   <DepsCian.RimTunes.Settings.Playback.StartMusicOnLoad>Démarrer la musique lors du chargement d'une sauvegarde</DepsCian.RimTunes.Settings.Playback.StartMusicOnLoad>
-  <DepsCian.RimTunes.Settings.Playback.StartMusicOnLoad.Tip>Après avoir chargé une sauvegarde, démarrer immédiatement la chanson sélectionnée. Lorsque désactivé, RimTunes prépare la chanson mais laisse la lecture en pause jusqu'à ce que vous appuyiez sur Lecture.</DepsCian.RimTunes.Settings.Playback.StartMusicOnLoad.Tip>
+  <DepsCian.RimTunes.Settings.Playback.StartMusicOnLoad.Tip>Après avoir chargé une sauvegarde, démarre immédiatement la chanson sélectionnée. Lorsque désactivé, RimTunes prépare la chanson mais laisse la lecture en pause jusqu'à ce que vous appuyiez sur Jouer.</DepsCian.RimTunes.Settings.Playback.StartMusicOnLoad.Tip>
   <DepsCian.RimTunes.Settings.Playback.TargetLoudness>Volume cible</DepsCian.RimTunes.Settings.Playback.TargetLoudness>
   <DepsCian.RimTunes.Settings.Playback.TargetLoudness.Tip>Définit le niveau de volume que la normalisation du volume vise.</DepsCian.RimTunes.Settings.Playback.TargetLoudness.Tip>
-  <DepsCian.RimTunes.Settings.Player.NormalizationWarning>Cette fonctionnalité peut affecter les performances — utilisez avec prudence</DepsCian.RimTunes.Settings.Player.NormalizationWarning>
   <DepsCian.RimTunes.Settings.Player.ShowPlaylistSongCount>Afficher le nombre de chansons de la playlist</DepsCian.RimTunes.Settings.Player.ShowPlaylistSongCount>
   <DepsCian.RimTunes.Settings.Subtitle>Configurer RimTunes</DepsCian.RimTunes.Settings.Subtitle>
   <DepsCian.RimTunes.Settings.Tab.AboutAdvanced>À propos et avancé</DepsCian.RimTunes.Settings.Tab.AboutAdvanced>
+  <DepsCian.RimTunes.Settings.Tab.Appearance>Apparence</DepsCian.RimTunes.Settings.Tab.Appearance>
   <DepsCian.RimTunes.Settings.Tab.Controls>Contrôles</DepsCian.RimTunes.Settings.Tab.Controls>
   <DepsCian.RimTunes.Settings.Tab.DynamicMusic>Musique dynamique</DepsCian.RimTunes.Settings.Tab.DynamicMusic>
   <DepsCian.RimTunes.Settings.Tab.Library>Bibliothèque</DepsCian.RimTunes.Settings.Tab.Library>
-  <DepsCian.RimTunes.Settings.Tab.Overlay>Superposition</DepsCian.RimTunes.Settings.Tab.Overlay>
   <DepsCian.RimTunes.Settings.Tab.Playback>Lecture</DepsCian.RimTunes.Settings.Tab.Playback>
-  <DepsCian.RimTunes.Songs.AddedToPlaylist>Ajouté {count} {count:chanson|chansons} à {playlist}</DepsCian.RimTunes.Songs.AddedToPlaylist>
+  <DepsCian.RimTunes.Songs.AddedToPlaylist>{count} {count:chanson ajoutée|chansons ajoutées} à {playlist}</DepsCian.RimTunes.Songs.AddedToPlaylist>
+  <DepsCian.RimTunes.Songs.ApplyPreset>Appliquer un préréglage</DepsCian.RimTunes.Songs.ApplyPreset>
   <DepsCian.RimTunes.Songs.CancelDownload>Annuler le téléchargement</DepsCian.RimTunes.Songs.CancelDownload>
   <DepsCian.RimTunes.Songs.Columns.Duration>Durée</DepsCian.RimTunes.Songs.Columns.Duration>
   <DepsCian.RimTunes.Songs.Columns.Name>Nom</DepsCian.RimTunes.Songs.Columns.Name>
@@ -315,42 +364,76 @@
   <DepsCian.RimTunes.Songs.CopyTags>Copier les étiquettes</DepsCian.RimTunes.Songs.CopyTags>
   <DepsCian.RimTunes.Songs.Delete>Supprimer la chanson</DepsCian.RimTunes.Songs.Delete>
   <DepsCian.RimTunes.Songs.Delete.Complete>Chanson supprimée</DepsCian.RimTunes.Songs.Delete.Complete>
-  <DepsCian.RimTunes.Songs.Delete.Confirm>Êtes-vous sûr de vouloir supprimer cette chanson ? Elle sera retirée de toutes les playlists</DepsCian.RimTunes.Songs.Delete.Confirm>
-  <DepsCian.RimTunes.Songs.DeletePermanently>Supprimer définitivement {count} {count:chanson|chansons} ?</DepsCian.RimTunes.Songs.DeletePermanently>
-  <DepsCian.RimTunes.Songs.DeletedCount>Supprimé {count} {count:chanson|chansons}</DepsCian.RimTunes.Songs.DeletedCount>
+  <DepsCian.RimTunes.Songs.DeletedCount>{count} {count:chanson supprimée|chansons supprimées}</DepsCian.RimTunes.Songs.DeletedCount>
   <DepsCian.RimTunes.Songs.Deselect>Désélectionner</DepsCian.RimTunes.Songs.Deselect>
   <DepsCian.RimTunes.Songs.DownloadCancelled>Téléchargement annulé : {url}</DepsCian.RimTunes.Songs.DownloadCancelled>
   <DepsCian.RimTunes.Songs.DownloadFailed>Échec du téléchargement : {url}</DepsCian.RimTunes.Songs.DownloadFailed>
   <DepsCian.RimTunes.Songs.Downloading>Téléchargement en cours</DepsCian.RimTunes.Songs.Downloading>
-  <DepsCian.RimTunes.Songs.EditTags>Modifier les tags</DepsCian.RimTunes.Songs.EditTags>
+  <DepsCian.RimTunes.Songs.EditTags>Modifier les étiquettes</DepsCian.RimTunes.Songs.EditTags>
   <DepsCian.RimTunes.Songs.GoToSourcePlaylist>Aller à la playlist source</DepsCian.RimTunes.Songs.GoToSourcePlaylist>
   <DepsCian.RimTunes.Songs.PasteFromClipboard>Coller les chansons copiées</DepsCian.RimTunes.Songs.PasteFromClipboard>
   <DepsCian.RimTunes.Songs.PasteTags>Coller les étiquettes</DepsCian.RimTunes.Songs.PasteTags>
-  <DepsCian.RimTunes.Songs.PastedCount>Collé {count} {count:chanson|chansons}</DepsCian.RimTunes.Songs.PastedCount>
-  <DepsCian.RimTunes.Songs.PastedToPlaylist>Collé {count} chansons dans {playlist}</DepsCian.RimTunes.Songs.PastedToPlaylist>
-  <DepsCian.RimTunes.Songs.RemovedFromPlaylist>Retiré {count} {count:chanson|chansons} de la liste de lecture</DepsCian.RimTunes.Songs.RemovedFromPlaylist>
+  <DepsCian.RimTunes.Songs.PastedCount>{count} {count:chanson collée|chansons collées}</DepsCian.RimTunes.Songs.PastedCount>
+  <DepsCian.RimTunes.Songs.PastedToPlaylist>{count} {count:chanson collée|chansons collées} dans {playlist}</DepsCian.RimTunes.Songs.PastedToPlaylist>
+  <DepsCian.RimTunes.Songs.PresetApplied>Préréglage {preset} appliqué à {count} {count:chanson|chansons}</DepsCian.RimTunes.Songs.PresetApplied>
+  <DepsCian.RimTunes.Songs.RemovedFromPlaylist>{count} {count:chanson retirée|chansons retirées} de la playlist</DepsCian.RimTunes.Songs.RemovedFromPlaylist>
   <DepsCian.RimTunes.Songs.Rename>Renommer la chanson</DepsCian.RimTunes.Songs.Rename>
   <DepsCian.RimTunes.Songs.Select>Sélectionner</DepsCian.RimTunes.Songs.Select>
   <DepsCian.RimTunes.Songs.SongCount>{count} {count:chanson|chansons}</DepsCian.RimTunes.Songs.SongCount>
   <DepsCian.RimTunes.Songs.StillDownloading>Encore en téléchargement ({percent}%)</DepsCian.RimTunes.Songs.StillDownloading>
   <DepsCian.RimTunes.Songs.TagsCopied>Étiquettes copiées</DepsCian.RimTunes.Songs.TagsCopied>
   <DepsCian.RimTunes.Songs.TagsPasted>Étiquettes collées à {count} {count:chanson|chansons}</DepsCian.RimTunes.Songs.TagsPasted>
+  <DepsCian.RimTunes.Tags.Ambient>Ambiance</DepsCian.RimTunes.Tags.Ambient>
   <DepsCian.RimTunes.Tags.Ambient.Description>Joue pendant les moments calmes et quotidiens</DepsCian.RimTunes.Tags.Ambient.Description>
+  <DepsCian.RimTunes.Tags.Anomaly.CorpseAttack>Cadavre réveillé</DepsCian.RimTunes.Tags.Anomaly.CorpseAttack>
+  <DepsCian.RimTunes.Tags.Anomaly.CorpseAttack.Description>Un cadavre surnaturel réveillé est actif. Joue quel que soit le niveau de danger.</DepsCian.RimTunes.Tags.Anomaly.CorpseAttack.Description>
+  <DepsCian.RimTunes.Tags.Anomaly.Dread>Effroi</DepsCian.RimTunes.Tags.Anomaly.Dread>
+  <DepsCian.RimTunes.Tags.Anomaly.Dread.Description>Obscurité surnaturelle, voile mortel ou pluie de sang, générateur de sol, rituel psychique ou chant de haine, ou niveau du Monolithe qui vient de changer. Musique Anomaly courte et tendue.</DepsCian.RimTunes.Tags.Anomaly.Dread.Description>
+  <DepsCian.RimTunes.Tags.Anomaly.EntityThreat>Menace d'entité</DepsCian.RimTunes.Tags.Anomaly.EntityThreat>
+  <DepsCian.RimTunes.Tags.Anomaly.EntityThreat.Description>Une entité anormale hostile ou un sous-humain est présent sur la carte, ou un rituel psychique ou un chant de haine est en cours. Musique de combat Anomaly.</DepsCian.RimTunes.Tags.Anomaly.EntityThreat.Description>
+  <DepsCian.RimTunes.Tags.Anomaly.Unsettling>Ambiance troublante</DepsCian.RimTunes.Tags.Anomaly.Unsettling>
+  <DepsCian.RimTunes.Tags.Anomaly.Unsettling.Description>Voile gris, carte de poche Labyrinthe ou Sous-caverne, ou porte du gouffre, cœur de chair ou noctolithe sur la carte. La musique calme et inquiétante de l'extension Anomaly.</DepsCian.RimTunes.Tags.Anomaly.Unsettling.Description>
+  <DepsCian.RimTunes.Tags.Category.Anomaly>Anomalie</DepsCian.RimTunes.Tags.Category.Anomaly>
   <DepsCian.RimTunes.Tags.Category.Biome>Biome</DepsCian.RimTunes.Tags.Category.Biome>
+  <DepsCian.RimTunes.Tags.Category.EnemyKinds>Types d'ennemis</DepsCian.RimTunes.Tags.Category.EnemyKinds>
   <DepsCian.RimTunes.Tags.Category.Events>Événements</DepsCian.RimTunes.Tags.Category.Events>
   <DepsCian.RimTunes.Tags.Category.General>Général</DepsCian.RimTunes.Tags.Category.General>
   <DepsCian.RimTunes.Tags.Category.Royalty>Royauté</DepsCian.RimTunes.Tags.Category.Royalty>
   <DepsCian.RimTunes.Tags.Category.Seasons>Saisons</DepsCian.RimTunes.Tags.Category.Seasons>
   <DepsCian.RimTunes.Tags.Category.Time>Moment</DepsCian.RimTunes.Tags.Category.Time>
   <DepsCian.RimTunes.Tags.Category.Weather>Météo</DepsCian.RimTunes.Tags.Category.Weather>
+  <DepsCian.RimTunes.Tags.Day>Jour</DepsCian.RimTunes.Tags.Day>
   <DepsCian.RimTunes.Tags.Day.Description>Joue pendant la journée</DepsCian.RimTunes.Tags.Day.Description>
+  <DepsCian.RimTunes.Tags.Enemy.Boss>Boss</DepsCian.RimTunes.Tags.Enemy.Boss>
+  <DepsCian.RimTunes.Tags.Enemy.Boss.Description>Uniquement pendant une menace de boss active. Est prioritaire sur la musique de combat ordinaire. Exiger cette étiquette fait de la chanson une musique de combat.</DepsCian.RimTunes.Tags.Enemy.Boss.Description>
+  <DepsCian.RimTunes.Tags.Enemy.Faction.Description>Correspond aux pions hostiles de la faction {label}, selon leur faction actuelle. Il suffit qu'un seul des sélecteurs d'ennemis exigés (type, groupe, faction ou mod) soit actif ; combiné à Boss, le sélecteur doit correspondre au boss lui-même. Exiger cette étiquette fait de la chanson une musique de combat. Source : {source}. ID : {defName}</DepsCian.RimTunes.Tags.Enemy.Faction.Description>
+  <DepsCian.RimTunes.Tags.Enemy.Faction.Label>Faction : {label}</DepsCian.RimTunes.Tags.Enemy.Faction.Label>
+  <DepsCian.RimTunes.Tags.Enemy.Group.Description>Correspond à {group}, quelle que soit leur faction. Il suffit qu'un seul des sélecteurs d'ennemis exigés (type, groupe, faction ou mod) soit actif ; combiné à Boss, le sélecteur doit correspondre au boss lui-même. Exiger cette étiquette fait de la chanson une musique de combat. ID : {id}</DepsCian.RimTunes.Tags.Enemy.Group.Description>
+  <DepsCian.RimTunes.Tags.Enemy.Group.Insects>Insectes</DepsCian.RimTunes.Tags.Enemy.Group.Insects>
+  <DepsCian.RimTunes.Tags.Enemy.Group.Label>Groupe : {group}</DepsCian.RimTunes.Tags.Enemy.Group.Label>
+  <DepsCian.RimTunes.Tags.Enemy.Group.Mechanoids>Mécanoïdes</DepsCian.RimTunes.Tags.Enemy.Group.Mechanoids>
+  <DepsCian.RimTunes.Tags.Enemy.Kind.Description>Correspond à {kind}. Il suffit qu'un seul des sélecteurs d'ennemis exigés (type, groupe, faction ou mod) soit actif ; combiné à Boss, le sélecteur doit correspondre au boss lui-même. Exiger cette étiquette fait de la chanson une musique de combat. Source : {source}. ID : {defName}</DepsCian.RimTunes.Tags.Enemy.Kind.Description>
+  <DepsCian.RimTunes.Tags.Enemy.Mod.Description>Correspond aux ennemis dont le type est ajouté par le mod {name}. Il suffit qu'un seul des sélecteurs d'ennemis exigés (type, groupe, faction ou mod) soit actif ; combiné à Boss, le sélecteur doit correspondre au boss lui-même. Exiger cette étiquette fait de la chanson une musique de combat. ID du paquet : {packageId}</DepsCian.RimTunes.Tags.Enemy.Mod.Description>
+  <DepsCian.RimTunes.Tags.Enemy.Mod.Label>Mod : {name}</DepsCian.RimTunes.Tags.Enemy.Mod.Label>
+  <DepsCian.RimTunes.Tags.Fall>Automne</DepsCian.RimTunes.Tags.Fall>
   <DepsCian.RimTunes.Tags.Fall.Description>Joue pendant l'automne</DepsCian.RimTunes.Tags.Fall.Description>
+  <DepsCian.RimTunes.Tags.Map>Carte</DepsCian.RimTunes.Tags.Map>
   <DepsCian.RimTunes.Tags.Map.Description>Joue sur la carte du monde</DepsCian.RimTunes.Tags.Map.Description>
+  <DepsCian.RimTunes.Tags.Night>Nuit</DepsCian.RimTunes.Tags.Night>
   <DepsCian.RimTunes.Tags.Night.Description>Joue pendant la nuit</DepsCian.RimTunes.Tags.Night.Description>
+  <DepsCian.RimTunes.Tags.Peaceful>Paisible</DepsCian.RimTunes.Tags.Peaceful>
   <DepsCian.RimTunes.Tags.Peaceful.Description>Joue pendant les périodes de paix</DepsCian.RimTunes.Tags.Peaceful.Description>
-  <DepsCian.RimTunes.Tags.Season.Description>Joue pendant {season}</DepsCian.RimTunes.Tags.Season.Description>
+  <DepsCian.RimTunes.Tags.Presets.BossFight>Combat de boss</DepsCian.RimTunes.Tags.Presets.BossFight>
+  <DepsCian.RimTunes.Tags.Presets.Calm>Calme</DepsCian.RimTunes.Tags.Presets.Calm>
+  <DepsCian.RimTunes.Tags.Presets.CalmDay>Jour calme</DepsCian.RimTunes.Tags.Presets.CalmDay>
+  <DepsCian.RimTunes.Tags.Presets.CalmNight>Nuit calme</DepsCian.RimTunes.Tags.Presets.CalmNight>
+  <DepsCian.RimTunes.Tags.Presets.Combat>Combat</DepsCian.RimTunes.Tags.Presets.Combat>
+  <DepsCian.RimTunes.Tags.Spring>Printemps</DepsCian.RimTunes.Tags.Spring>
   <DepsCian.RimTunes.Tags.Spring.Description>Joue pendant le printemps</DepsCian.RimTunes.Tags.Spring.Description>
+  <DepsCian.RimTunes.Tags.Summer>Été</DepsCian.RimTunes.Tags.Summer>
   <DepsCian.RimTunes.Tags.Summer.Description>Joue pendant l'été</DepsCian.RimTunes.Tags.Summer.Description>
+  <DepsCian.RimTunes.Tags.Tense>Tendu</DepsCian.RimTunes.Tags.Tense>
   <DepsCian.RimTunes.Tags.Tense.Description>Joue pendant les situations tendues comme le combat</DepsCian.RimTunes.Tags.Tense.Description>
+  <DepsCian.RimTunes.Tags.Winter>Hiver</DepsCian.RimTunes.Tags.Winter>
   <DepsCian.RimTunes.Tags.Winter.Description>Joue pendant l'hiver</DepsCian.RimTunes.Tags.Winter.Description>
 </LanguageData>

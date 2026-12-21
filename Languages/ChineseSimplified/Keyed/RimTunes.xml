@@ -5,7 +5,6 @@
   <DepsCian.RimTunes.Common.Cancel>取消</DepsCian.RimTunes.Common.Cancel>
   <DepsCian.RimTunes.Common.Close>关闭</DepsCian.RimTunes.Common.Close>
   <DepsCian.RimTunes.Common.Confirm>确认</DepsCian.RimTunes.Common.Confirm>
-  <DepsCian.RimTunes.Common.Create>创建</DepsCian.RimTunes.Common.Create>
   <DepsCian.RimTunes.Common.Delete>删除</DepsCian.RimTunes.Common.Delete>
   <DepsCian.RimTunes.Common.Error>错误</DepsCian.RimTunes.Common.Error>
   <DepsCian.RimTunes.Common.Ok>确定</DepsCian.RimTunes.Common.Ok>
@@ -14,35 +13,76 @@
   <DepsCian.RimTunes.Common.Rename>重命名</DepsCian.RimTunes.Common.Rename>
   <DepsCian.RimTunes.Common.Save>保存</DepsCian.RimTunes.Common.Save>
   <DepsCian.RimTunes.Common.Search>搜索</DepsCian.RimTunes.Common.Search>
+  <DepsCian.RimTunes.Common.SearchFestive>圣诞快乐！</DepsCian.RimTunes.Common.SearchFestive>
   <DepsCian.RimTunes.Common.Settings>设置</DepsCian.RimTunes.Common.Settings>
   <DepsCian.RimTunes.Common.URL>链接</DepsCian.RimTunes.Common.URL>
   <DepsCian.RimTunes.Common.Unknown>未知</DepsCian.RimTunes.Common.Unknown>
   <DepsCian.RimTunes.Common.VersionLabel>v{version}</DepsCian.RimTunes.Common.VersionLabel>
+  <DepsCian.RimTunes.Confirm.Apply>应用</DepsCian.RimTunes.Confirm.Apply>
+  <DepsCian.RimTunes.Confirm.AssignAnyway>仍然分配</DepsCian.RimTunes.Confirm.AssignAnyway>
+  <DepsCian.RimTunes.Confirm.CannotBeUndone>此操作无法撤销。</DepsCian.RimTunes.Confirm.CannotBeUndone>
+  <DepsCian.RimTunes.Confirm.Enable>启用</DepsCian.RimTunes.Confirm.Enable>
+  <DepsCian.RimTunes.Confirm.Hotkeys.AssignedNote>已分配给 {action}。每个快捷键最多只能触发一个操作。</DepsCian.RimTunes.Confirm.Hotkeys.AssignedNote>
+  <DepsCian.RimTunes.Confirm.Hotkeys.ConflictTitle>快捷键冲突</DepsCian.RimTunes.Confirm.Hotkeys.ConflictTitle>
+  <DepsCian.RimTunes.Confirm.Library.RemoveMessage>它们的音频文件和播放列表条目将被删除。</DepsCian.RimTunes.Confirm.Library.RemoveMessage>
+  <DepsCian.RimTunes.Confirm.Merge>合并</DepsCian.RimTunes.Confirm.Merge>
+  <DepsCian.RimTunes.Confirm.Playback.NormalizationMessage>此功能可能影响性能，请谨慎使用。</DepsCian.RimTunes.Confirm.Playback.NormalizationMessage>
+  <DepsCian.RimTunes.Confirm.Playlists.DeleteMessage>该播放列表将被移除，其中的歌曲仍保留在你的音乐库中。</DepsCian.RimTunes.Confirm.Playlists.DeleteMessage>
+  <DepsCian.RimTunes.Confirm.Playlists.MergeMessage>歌曲添加到目标播放列表后，源播放列表将被移除。</DepsCian.RimTunes.Confirm.Playlists.MergeMessage>
+  <DepsCian.RimTunes.Confirm.Playlists.MergeSubject>将 {source} 合并到 {target}</DepsCian.RimTunes.Confirm.Playlists.MergeSubject>
+  <DepsCian.RimTunes.Confirm.RemoveAll>全部移除</DepsCian.RimTunes.Confirm.RemoveAll>
+  <DepsCian.RimTunes.Confirm.Reset>重置</DepsCian.RimTunes.Confirm.Reset>
+  <DepsCian.RimTunes.Confirm.Settings.ResetDetail>你的歌曲和播放列表不会受到影响。</DepsCian.RimTunes.Confirm.Settings.ResetDetail>
+  <DepsCian.RimTunes.Confirm.Settings.ResetMessage>所有 RimTunes 设置都将恢复为默认值。</DepsCian.RimTunes.Confirm.Settings.ResetMessage>
+  <DepsCian.RimTunes.Confirm.Songs.DeleteStoredDataMessage>已存储的音频和播放列表条目将被删除。</DepsCian.RimTunes.Confirm.Songs.DeleteStoredDataMessage>
+  <DepsCian.RimTunes.Confirm.Songs.DeleteTitle>删除 {count} {count:首歌曲}？</DepsCian.RimTunes.Confirm.Songs.DeleteTitle>
+  <DepsCian.RimTunes.Confirm.Tags.ApplyPresetDetail>这些歌曲当前的必需标签、禁止标签和时间标签将被替换。此操作无法撤销。</DepsCian.RimTunes.Confirm.Tags.ApplyPresetDetail>
+  <DepsCian.RimTunes.Confirm.Tags.ApplyPresetMessage>要将预设 {preset} 应用到这些歌曲吗？</DepsCian.RimTunes.Confirm.Tags.ApplyPresetMessage>
+  <DepsCian.RimTunes.Confirm.Tags.ApplyPresetTitle>应用标签预设</DepsCian.RimTunes.Confirm.Tags.ApplyPresetTitle>
+  <DepsCian.RimTunes.Confirm.Tags.DeletePresetMessage>已保存的预设将被移除，歌曲会保留其标签。</DepsCian.RimTunes.Confirm.Tags.DeletePresetMessage>
+  <DepsCian.RimTunes.Confirm.Tags.DeletePresetTitle>删除预设</DepsCian.RimTunes.Confirm.Tags.DeletePresetTitle>
+  <DepsCian.RimTunes.Confirm.Tags.DeleteTimeTagMessage>这首歌曲上使用此时间标签的规则也会被移除。</DepsCian.RimTunes.Confirm.Tags.DeleteTimeTagMessage>
+  <DepsCian.RimTunes.Confirm.Tags.DeleteTimeTagTitle>删除时间标签</DepsCian.RimTunes.Confirm.Tags.DeleteTimeTagTitle>
+  <DepsCian.RimTunes.Confirm.Tags.ResetMessage>清除这首歌曲的所有必需标签和禁止标签。</DepsCian.RimTunes.Confirm.Tags.ResetMessage>
+  <DepsCian.RimTunes.Confirm.Tags.ResetTitle>重置所有标签</DepsCian.RimTunes.Confirm.Tags.ResetTitle>
   <DepsCian.RimTunes.Dialogs.ColorPicker.Subtitle>为此项目选择颜色</DepsCian.RimTunes.Dialogs.ColorPicker.Subtitle>
   <DepsCian.RimTunes.Dialogs.ColorPicker.Title>颜色选择器</DepsCian.RimTunes.Dialogs.ColorPicker.Title>
-  <DepsCian.RimTunes.Dialogs.CreateTimeTag.Subtitle>仅在歌曲的此部分播放</DepsCian.RimTunes.Dialogs.CreateTimeTag.Subtitle>
-  <DepsCian.RimTunes.Dialogs.CreateTimeTag.TagExistsError>此精确范围的时间标签已存在</DepsCian.RimTunes.Dialogs.CreateTimeTag.TagExistsError>
+  <DepsCian.RimTunes.Dialogs.CreateTimeTag.TagExistsError>已存在范围完全相同的时间标签</DepsCian.RimTunes.Dialogs.CreateTimeTag.TagExistsError>
   <DepsCian.RimTunes.Dialogs.CreateTimeTag.TimeRangeLabel>时间范围：{min} - {max}</DepsCian.RimTunes.Dialogs.CreateTimeTag.TimeRangeLabel>
-  <DepsCian.RimTunes.Dialogs.IconPicker.Subtitle>为此播放列表选择一个图标</DepsCian.RimTunes.Dialogs.IconPicker.Subtitle>
-  <DepsCian.RimTunes.Dialogs.IconPicker.Title>选择图标</DepsCian.RimTunes.Dialogs.IconPicker.Title>
+  <DepsCian.RimTunes.Dialogs.TagEditor.ActiveCategory>已启用</DepsCian.RimTunes.Dialogs.TagEditor.ActiveCategory>
+  <DepsCian.RimTunes.Dialogs.TagEditor.CombatOverride>敌对情况使这首歌成为战斗歌曲，因此 Tense 标签保持必需，且不能要求 Peaceful 或 Ambient。</DepsCian.RimTunes.Dialogs.TagEditor.CombatOverride>
   <DepsCian.RimTunes.Dialogs.TagEditor.ContextMenu.Default>默认</DepsCian.RimTunes.Dialogs.TagEditor.ContextMenu.Default>
-  <DepsCian.RimTunes.Dialogs.TagEditor.ContextMenu.Delete>删除</DepsCian.RimTunes.Dialogs.TagEditor.ContextMenu.Delete>
   <DepsCian.RimTunes.Dialogs.TagEditor.ContextMenu.Forbid>禁止</DepsCian.RimTunes.Dialogs.TagEditor.ContextMenu.Forbid>
   <DepsCian.RimTunes.Dialogs.TagEditor.ContextMenu.Require>要求</DepsCian.RimTunes.Dialogs.TagEditor.ContextMenu.Require>
+  <DepsCian.RimTunes.Dialogs.TagEditor.Filter.All>全部</DepsCian.RimTunes.Dialogs.TagEditor.Filter.All>
+  <DepsCian.RimTunes.Dialogs.TagEditor.Filter.Forbidden>禁止</DepsCian.RimTunes.Dialogs.TagEditor.Filter.Forbidden>
+  <DepsCian.RimTunes.Dialogs.TagEditor.Filter.Required>必需</DepsCian.RimTunes.Dialogs.TagEditor.Filter.Required>
+  <DepsCian.RimTunes.Dialogs.TagEditor.MatchCount>匹配：{count}</DepsCian.RimTunes.Dialogs.TagEditor.MatchCount>
   <DepsCian.RimTunes.Dialogs.TagEditor.NoTagsMatch>没有匹配搜索的标签</DepsCian.RimTunes.Dialogs.TagEditor.NoTagsMatch>
-  <DepsCian.RimTunes.Dialogs.TagEditor.RightClickForOptions>右键点击以获取选项</DepsCian.RimTunes.Dialogs.TagEditor.RightClickForOptions>
+  <DepsCian.RimTunes.Dialogs.TagEditor.NoTimeTags>还没有时间标签。请使用下方的范围滑块创建。</DepsCian.RimTunes.Dialogs.TagEditor.NoTimeTags>
+  <DepsCian.RimTunes.Dialogs.TagEditor.NothingSetYet>尚未设置必需或禁止的标签。选择一个类别来添加条件。</DepsCian.RimTunes.Dialogs.TagEditor.NothingSetYet>
+  <DepsCian.RimTunes.Dialogs.TagEditor.Presets>预设</DepsCian.RimTunes.Dialogs.TagEditor.Presets>
+  <DepsCian.RimTunes.Dialogs.TagEditor.Presets.DeleteEntry>删除预设…</DepsCian.RimTunes.Dialogs.TagEditor.Presets.DeleteEntry>
+  <DepsCian.RimTunes.Dialogs.TagEditor.Presets.Deleted>已删除预设 {name}</DepsCian.RimTunes.Dialogs.TagEditor.Presets.Deleted>
+  <DepsCian.RimTunes.Dialogs.TagEditor.Presets.NameInvalid>请输入有效的预设名称</DepsCian.RimTunes.Dialogs.TagEditor.Presets.NameInvalid>
+  <DepsCian.RimTunes.Dialogs.TagEditor.Presets.NameTaken>名为 {name} 的预设已存在</DepsCian.RimTunes.Dialogs.TagEditor.Presets.NameTaken>
+  <DepsCian.RimTunes.Dialogs.TagEditor.Presets.SaveEntry>将当前设置保存为预设…</DepsCian.RimTunes.Dialogs.TagEditor.Presets.SaveEntry>
+  <DepsCian.RimTunes.Dialogs.TagEditor.Presets.SavePrompt>为这组标签规则命名</DepsCian.RimTunes.Dialogs.TagEditor.Presets.SavePrompt>
+  <DepsCian.RimTunes.Dialogs.TagEditor.Presets.SaveTitle>保存预设</DepsCian.RimTunes.Dialogs.TagEditor.Presets.SaveTitle>
+  <DepsCian.RimTunes.Dialogs.TagEditor.Presets.Saved>已保存预设 {name}</DepsCian.RimTunes.Dialogs.TagEditor.Presets.Saved>
+  <DepsCian.RimTunes.Dialogs.TagEditor.Presets.UpdateFailed>无法更新已保存的预设</DepsCian.RimTunes.Dialogs.TagEditor.Presets.UpdateFailed>
+  <DepsCian.RimTunes.Dialogs.TagEditor.ResetAll>全部重置</DepsCian.RimTunes.Dialogs.TagEditor.ResetAll>
   <DepsCian.RimTunes.Dialogs.TagEditor.SearchPlaceholder>搜索...</DepsCian.RimTunes.Dialogs.TagEditor.SearchPlaceholder>
   <DepsCian.RimTunes.Dialogs.TagEditor.TimeTagDescription>在 {range} 之间播放</DepsCian.RimTunes.Dialogs.TagEditor.TimeTagDescription>
   <DepsCian.RimTunes.Dialogs.TagEditor.Title>编辑标签</DepsCian.RimTunes.Dialogs.TagEditor.Title>
-  <DepsCian.RimTunes.Dialogs.TagEditor.Tooltip>{label}
-
-{description}</DepsCian.RimTunes.Dialogs.TagEditor.Tooltip>
-  <DepsCian.RimTunes.MusicBrowser.AddSongs>添加 {count} {count:歌曲}</DepsCian.RimTunes.MusicBrowser.AddSongs>
+  <DepsCian.RimTunes.Dialogs.TagEditor.UnavailableCategory>不可用</DepsCian.RimTunes.Dialogs.TagEditor.UnavailableCategory>
+  <DepsCian.RimTunes.Dialogs.TagEditor.UnavailableDescription>不可用：此标签来自未加载的内容。已保存的规则会保留。</DepsCian.RimTunes.Dialogs.TagEditor.UnavailableDescription>
+  <DepsCian.RimTunes.MusicBrowser.AddSongs>添加 {count} {count:首歌曲}</DepsCian.RimTunes.MusicBrowser.AddSongs>
   <DepsCian.RimTunes.MusicBrowser.Clear>清除</DepsCian.RimTunes.MusicBrowser.Clear>
   <DepsCian.RimTunes.MusicBrowser.Footer.Empty>从任意来源选择歌曲以添加</DepsCian.RimTunes.MusicBrowser.Footer.Empty>
   <DepsCian.RimTunes.MusicBrowser.Footer.Files>磁盘中的 {count} 首</DepsCian.RimTunes.MusicBrowser.Footer.Files>
   <DepsCian.RimTunes.MusicBrowser.Footer.LibrarySongs>音乐库中的 {count} 首</DepsCian.RimTunes.MusicBrowser.Footer.LibrarySongs>
-  <DepsCian.RimTunes.MusicBrowser.Footer.Links>{count} {count:链接}</DepsCian.RimTunes.MusicBrowser.Footer.Links>
+  <DepsCian.RimTunes.MusicBrowser.Footer.Links>{count} {count:个链接}</DepsCian.RimTunes.MusicBrowser.Footer.Links>
   <DepsCian.RimTunes.MusicBrowser.Footer.Remove>移除</DepsCian.RimTunes.MusicBrowser.Footer.Remove>
   <DepsCian.RimTunes.MusicBrowser.Footer.ReviewTitle>已选歌曲</DepsCian.RimTunes.MusicBrowser.Footer.ReviewTitle>
   <DepsCian.RimTunes.MusicBrowser.Library.AlreadyInPlaylist>已在播放列表中</DepsCian.RimTunes.MusicBrowser.Library.AlreadyInPlaylist>
@@ -52,10 +92,10 @@
   <DepsCian.RimTunes.MusicBrowser.Library.NoSearchMatch.Description>没有歌曲匹配“{query}”</DepsCian.RimTunes.MusicBrowser.Library.NoSearchMatch.Description>
   <DepsCian.RimTunes.MusicBrowser.Library.NoSongs>没有可用歌曲</DepsCian.RimTunes.MusicBrowser.Library.NoSongs>
   <DepsCian.RimTunes.MusicBrowser.Library.SearchPlaceholder>搜索...</DepsCian.RimTunes.MusicBrowser.Library.SearchPlaceholder>
-  <DepsCian.RimTunes.MusicBrowser.Library.SelectSongs>从曲库中选择要添加的歌曲</DepsCian.RimTunes.MusicBrowser.Library.SelectSongs>
+  <DepsCian.RimTunes.MusicBrowser.Library.SelectSongs>从音乐库中选择要添加的歌曲</DepsCian.RimTunes.MusicBrowser.Library.SelectSongs>
   <DepsCian.RimTunes.MusicBrowser.Local.AlreadyImported>已在你的音乐库中</DepsCian.RimTunes.MusicBrowser.Local.AlreadyImported>
   <DepsCian.RimTunes.MusicBrowser.Local.ChooseFiles>浏览…</DepsCian.RimTunes.MusicBrowser.Local.ChooseFiles>
-  <DepsCian.RimTunes.MusicBrowser.Local.Description>使用系统文件选择器选择音频文件 — 它们将被复制到你的 RimTunes 库中</DepsCian.RimTunes.MusicBrowser.Local.Description>
+  <DepsCian.RimTunes.MusicBrowser.Local.Description>使用系统文件选择器选择音频文件，它们将被复制到你的 RimTunes 音乐库中</DepsCian.RimTunes.MusicBrowser.Local.Description>
   <DepsCian.RimTunes.MusicBrowser.Local.NoFilesStaged>尚未选择文件</DepsCian.RimTunes.MusicBrowser.Local.NoFilesStaged>
   <DepsCian.RimTunes.MusicBrowser.Local.NoFilesStaged.Description>使用浏览按钮从计算机中选择音频文件</DepsCian.RimTunes.MusicBrowser.Local.NoFilesStaged.Description>
   <DepsCian.RimTunes.MusicBrowser.Local.Picker.AllFiles>所有文件</DepsCian.RimTunes.MusicBrowser.Local.Picker.AllFiles>
@@ -69,17 +109,17 @@
   <DepsCian.RimTunes.MusicBrowser.Local.Title>从磁盘添加音乐</DepsCian.RimTunes.MusicBrowser.Local.Title>
   <DepsCian.RimTunes.MusicBrowser.Local.WillBeAdded>将被添加</DepsCian.RimTunes.MusicBrowser.Local.WillBeAdded>
   <DepsCian.RimTunes.MusicBrowser.Online.AlreadyStaged>此链接已被选中</DepsCian.RimTunes.MusicBrowser.Online.AlreadyStaged>
-  <DepsCian.RimTunes.MusicBrowser.Online.Description>粘贴音频文件的直链——它会被下载到你的 RimTunes 音乐库中</DepsCian.RimTunes.MusicBrowser.Online.Description>
+  <DepsCian.RimTunes.MusicBrowser.Online.Description>粘贴音频文件的直链，它会被下载到你的 RimTunes 音乐库中</DepsCian.RimTunes.MusicBrowser.Online.Description>
   <DepsCian.RimTunes.MusicBrowser.Online.EmptyUrl>空链接</DepsCian.RimTunes.MusicBrowser.Online.EmptyUrl>
-  <DepsCian.RimTunes.MusicBrowser.Online.FileRequirements>支持的格式：MP3, WAV, OGG</DepsCian.RimTunes.MusicBrowser.Online.FileRequirements>
+  <DepsCian.RimTunes.MusicBrowser.Online.FileRequirements>支持的格式：MP3、WAV、OGG</DepsCian.RimTunes.MusicBrowser.Online.FileRequirements>
   <DepsCian.RimTunes.MusicBrowser.Online.InvalidUrl>无效链接</DepsCian.RimTunes.MusicBrowser.Online.InvalidUrl>
-  <DepsCian.RimTunes.MusicBrowser.Online.LinkRequirements.Description>仅支持音频文件的直接链接 — 不支持流媒体或分享页面</DepsCian.RimTunes.MusicBrowser.Online.LinkRequirements.Description>
+  <DepsCian.RimTunes.MusicBrowser.Online.LinkRequirements.Description>仅支持音频文件的直接链接（不支持流媒体或分享页面）</DepsCian.RimTunes.MusicBrowser.Online.LinkRequirements.Description>
   <DepsCian.RimTunes.MusicBrowser.Online.NoLinksStaged>尚未添加任何链接</DepsCian.RimTunes.MusicBrowser.Online.NoLinksStaged>
   <DepsCian.RimTunes.MusicBrowser.Online.NoLinksStaged.Description>在上方粘贴音频直链即可添加</DepsCian.RimTunes.MusicBrowser.Online.NoLinksStaged.Description>
   <DepsCian.RimTunes.MusicBrowser.Online.Section.Paste>添加链接</DepsCian.RimTunes.MusicBrowser.Online.Section.Paste>
   <DepsCian.RimTunes.MusicBrowser.Online.Section.Staged>待添加</DepsCian.RimTunes.MusicBrowser.Online.Section.Staged>
   <DepsCian.RimTunes.MusicBrowser.Online.Title>通过链接添加音乐</DepsCian.RimTunes.MusicBrowser.Online.Title>
-  <DepsCian.RimTunes.MusicBrowser.Online.UrlPlaceholder>输入URL...</DepsCian.RimTunes.MusicBrowser.Online.UrlPlaceholder>
+  <DepsCian.RimTunes.MusicBrowser.Online.UrlPlaceholder>输入 URL...</DepsCian.RimTunes.MusicBrowser.Online.UrlPlaceholder>
   <DepsCian.RimTunes.MusicBrowser.SelectedCount>已选择 {count} 项</DepsCian.RimTunes.MusicBrowser.SelectedCount>
   <DepsCian.RimTunes.MusicBrowser.Sources.BaseGame>基础游戏</DepsCian.RimTunes.MusicBrowser.Sources.BaseGame>
   <DepsCian.RimTunes.MusicBrowser.Tabs.Library>从音乐库</DepsCian.RimTunes.MusicBrowser.Tabs.Library>
@@ -97,12 +137,12 @@
   <DepsCian.RimTunes.MusicOverlay.SilenceSkip>跳过静音并播放下一首</DepsCian.RimTunes.MusicOverlay.SilenceSkip>
   <DepsCian.RimTunes.Onboarding.Features.Back>返回</DepsCian.RimTunes.Onboarding.Features.Back>
   <DepsCian.RimTunes.Onboarding.Features.ChangeAnytime>你可以随时在设置中更改模式</DepsCian.RimTunes.Onboarding.Features.ChangeAnytime>
-  <DepsCian.RimTunes.Onboarding.Features.CustomMusic.Desc>从文件或URL导入自定义音乐</DepsCian.RimTunes.Onboarding.Features.CustomMusic.Desc>
+  <DepsCian.RimTunes.Onboarding.Features.CustomMusic.Desc>从文件或 URL 导入自定义音乐</DepsCian.RimTunes.Onboarding.Features.CustomMusic.Desc>
   <DepsCian.RimTunes.Onboarding.Features.CustomMusic.Title>自定义音乐</DepsCian.RimTunes.Onboarding.Features.CustomMusic.Title>
   <DepsCian.RimTunes.Onboarding.Features.Customize.Desc>颜色、缩放和布局，匹配你的风格</DepsCian.RimTunes.Onboarding.Features.Customize.Desc>
   <DepsCian.RimTunes.Onboarding.Features.Customize.Title>自定义</DepsCian.RimTunes.Onboarding.Features.Customize.Title>
   <DepsCian.RimTunes.Onboarding.Features.Done>开始播放</DepsCian.RimTunes.Onboarding.Features.Done>
-  <DepsCian.RimTunes.Onboarding.Features.Hotkeys.Desc>播放/暂停、下一首/上一首、切换叠加层</DepsCian.RimTunes.Onboarding.Features.Hotkeys.Desc>
+  <DepsCian.RimTunes.Onboarding.Features.Hotkeys.Desc>播放/暂停、下一首/上一首、切换悬浮窗</DepsCian.RimTunes.Onboarding.Features.Hotkeys.Desc>
   <DepsCian.RimTunes.Onboarding.Features.Hotkeys.Title>快捷键</DepsCian.RimTunes.Onboarding.Features.Hotkeys.Title>
   <DepsCian.RimTunes.Onboarding.Features.Mods.Desc>自动发现其他模组的音乐</DepsCian.RimTunes.Onboarding.Features.Mods.Desc>
   <DepsCian.RimTunes.Onboarding.Features.Mods.Title>模组集成</DepsCian.RimTunes.Onboarding.Features.Mods.Title>
@@ -131,13 +171,13 @@
   <DepsCian.RimTunes.Onboarding.ModeSelect.Manual.FeaturePlaylists>自定义播放列表</DepsCian.RimTunes.Onboarding.ModeSelect.Manual.FeaturePlaylists>
   <DepsCian.RimTunes.Onboarding.ModeSelect.Manual.FeaturePlaylistsDesc>创建和管理你自己的列表</DepsCian.RimTunes.Onboarding.ModeSelect.Manual.FeaturePlaylistsDesc>
   <DepsCian.RimTunes.Onboarding.ModeSelect.Manual.FeatureSort>排序和筛选</DepsCian.RimTunes.Onboarding.ModeSelect.Manual.FeatureSort>
-  <DepsCian.RimTunes.Onboarding.ModeSelect.Manual.FeatureSortDesc>按你的方式整理曲库</DepsCian.RimTunes.Onboarding.ModeSelect.Manual.FeatureSortDesc>
+  <DepsCian.RimTunes.Onboarding.ModeSelect.Manual.FeatureSortDesc>按你的方式整理音乐库</DepsCian.RimTunes.Onboarding.ModeSelect.Manual.FeatureSortDesc>
   <DepsCian.RimTunes.Onboarding.ModeSelect.Manual.FeatureVolume>音量标准化</DepsCian.RimTunes.Onboarding.ModeSelect.Manual.FeatureVolume>
   <DepsCian.RimTunes.Onboarding.ModeSelect.Manual.FeatureVolumeDesc>歌曲间音量一致</DepsCian.RimTunes.Onboarding.ModeSelect.Manual.FeatureVolumeDesc>
   <DepsCian.RimTunes.Onboarding.ModeSelect.Manual.Subtitle>由你决定播放什么以及何时播放</DepsCian.RimTunes.Onboarding.ModeSelect.Manual.Subtitle>
   <DepsCian.RimTunes.Onboarding.ModeSelect.Manual.Title>手动</DepsCian.RimTunes.Onboarding.ModeSelect.Manual.Title>
   <DepsCian.RimTunes.Onboarding.ModeSelect.Subtitle>你可以随时在设置中更改</DepsCian.RimTunes.Onboarding.ModeSelect.Subtitle>
-  <DepsCian.RimTunes.Onboarding.ModeSelect.Title>选择您的体验</DepsCian.RimTunes.Onboarding.ModeSelect.Title>
+  <DepsCian.RimTunes.Onboarding.ModeSelect.Title>选择你的体验</DepsCian.RimTunes.Onboarding.ModeSelect.Title>
   <DepsCian.RimTunes.Onboarding.Welcome.GetStarted>开始使用</DepsCian.RimTunes.Onboarding.Welcome.GetStarted>
   <DepsCian.RimTunes.Onboarding.Welcome.Subtitle>为 RimWorld 增强的音乐管理</DepsCian.RimTunes.Onboarding.Welcome.Subtitle>
   <DepsCian.RimTunes.Onboarding.Welcome.Title>欢迎使用 RimTunes</DepsCian.RimTunes.Onboarding.Welcome.Title>
@@ -152,28 +192,28 @@
   <DepsCian.RimTunes.Playlists.ContextMenu.RemoveFromPlaylist>从播放列表移除</DepsCian.RimTunes.Playlists.ContextMenu.RemoveFromPlaylist>
   <DepsCian.RimTunes.Playlists.ContextMenu.RemoveFromPlaylist.Complete>歌曲已从播放列表移除</DepsCian.RimTunes.Playlists.ContextMenu.RemoveFromPlaylist.Complete>
   <DepsCian.RimTunes.Playlists.Delete>删除播放列表</DepsCian.RimTunes.Playlists.Delete>
-  <DepsCian.RimTunes.Playlists.Delete.Confirm>确定要删除 "{name}" 吗？此操作无法撤销。</DepsCian.RimTunes.Playlists.Delete.Confirm>
   <DepsCian.RimTunes.Playlists.Dialogs.CreatePlaylist>新建播放列表</DepsCian.RimTunes.Playlists.Dialogs.CreatePlaylist>
-  <DepsCian.RimTunes.Playlists.Dialogs.CreateSubtitle>为你的播放列表命名并选择图标</DepsCian.RimTunes.Playlists.Dialogs.CreateSubtitle>
   <DepsCian.RimTunes.Playlists.Dialogs.NamePlaceholder>输入播放列表名称</DepsCian.RimTunes.Playlists.Dialogs.NamePlaceholder>
   <DepsCian.RimTunes.Playlists.Dialogs.RemoteSongs>我的歌曲</DepsCian.RimTunes.Playlists.Dialogs.RemoteSongs>
-  <DepsCian.RimTunes.Playlists.Dialogs.RenamePlaylist>重命名播放列表</DepsCian.RimTunes.Playlists.Dialogs.RenamePlaylist>
-  <DepsCian.RimTunes.Playlists.Dialogs.RenameSubtitle>更改名称或图标</DepsCian.RimTunes.Playlists.Dialogs.RenameSubtitle>
   <DepsCian.RimTunes.Playlists.Dialogs.SelectIcon>选择图标</DepsCian.RimTunes.Playlists.Dialogs.SelectIcon>
   <DepsCian.RimTunes.Playlists.Empty>还没有播放列表</DepsCian.RimTunes.Playlists.Empty>
   <DepsCian.RimTunes.Playlists.Library>音乐库</DepsCian.RimTunes.Playlists.Library>
   <DepsCian.RimTunes.Playlists.Merge>合并播放列表</DepsCian.RimTunes.Playlists.Merge>
-  <DepsCian.RimTunes.Playlists.Merge.Confirm>将 "{source}" 合并到 "{target}"？源播放列表将被删除。</DepsCian.RimTunes.Playlists.Merge.Confirm>
   <DepsCian.RimTunes.Playlists.MergeComplete>播放列表已合并</DepsCian.RimTunes.Playlists.MergeComplete>
-  <DepsCian.RimTunes.Playlists.ModsWithCount>模组 ({count})</DepsCian.RimTunes.Playlists.ModsWithCount>
+  <DepsCian.RimTunes.Playlists.Mods>模组</DepsCian.RimTunes.Playlists.Mods>
+  <DepsCian.RimTunes.Playlists.NameEmpty>请输入名称</DepsCian.RimTunes.Playlists.NameEmpty>
   <DepsCian.RimTunes.Playlists.PlaylistEmpty>播放列表为空</DepsCian.RimTunes.Playlists.PlaylistEmpty>
   <DepsCian.RimTunes.Playlists.PlaylistEmpty.Description>将歌曲拖到此处或使用添加音乐按钮</DepsCian.RimTunes.Playlists.PlaylistEmpty.Description>
   <DepsCian.RimTunes.Playlists.PlaylistExist>已存在同名播放列表</DepsCian.RimTunes.Playlists.PlaylistExist>
   <DepsCian.RimTunes.Playlists.Title>播放列表</DepsCian.RimTunes.Playlists.Title>
+  <DepsCian.RimTunes.Search.NoModsFound>未找到模组</DepsCian.RimTunes.Search.NoModsFound>
+  <DepsCian.RimTunes.Search.NoModsMatch>没有与“{query}”匹配的模组</DepsCian.RimTunes.Search.NoModsMatch>
+  <DepsCian.RimTunes.Search.NoPlaylistsFound>未找到播放列表</DepsCian.RimTunes.Search.NoPlaylistsFound>
+  <DepsCian.RimTunes.Search.NoPlaylistsMatch>没有与“{query}”匹配的播放列表</DepsCian.RimTunes.Search.NoPlaylistsMatch>
   <DepsCian.RimTunes.Search.NoSongsFound>未找到歌曲</DepsCian.RimTunes.Search.NoSongsFound>
   <DepsCian.RimTunes.Search.NoSongsMatch>没有与“{query}”匹配的歌曲</DepsCian.RimTunes.Search.NoSongsMatch>
   <DepsCian.RimTunes.Settings.About.CopyDiagnostics>复制诊断信息</DepsCian.RimTunes.Settings.About.CopyDiagnostics>
-  <DepsCian.RimTunes.Settings.About.CopyDiagnostics.Tip>将 RimTunes、RimWorld、Unity、平台和活动模组信息复制到剪贴板，以便提交支持请求。</DepsCian.RimTunes.Settings.About.CopyDiagnostics.Tip>
+  <DepsCian.RimTunes.Settings.About.CopyDiagnostics.Tip>将 RimTunes、RimWorld、Unity、平台和已启用模组的信息复制到剪贴板，以便提交支持请求。</DepsCian.RimTunes.Settings.About.CopyDiagnostics.Tip>
   <DepsCian.RimTunes.Settings.About.DebugLogging>启用调试日志</DepsCian.RimTunes.Settings.About.DebugLogging>
   <DepsCian.RimTunes.Settings.About.DebugLogging.Tip>将额外的 RimTunes 诊断信息写入日志。</DepsCian.RimTunes.Settings.About.DebugLogging.Tip>
   <DepsCian.RimTunes.Settings.About.Reset.Description>将 RimTunes 设置恢复为默认值。这还会清除记住的播放状态并恢复默认快捷键。</DepsCian.RimTunes.Settings.About.Reset.Description>
@@ -187,19 +227,26 @@
   <DepsCian.RimTunes.Settings.Cache.SizeMB>MB</DepsCian.RimTunes.Settings.Cache.SizeMB>
   <DepsCian.RimTunes.Settings.Cache.SizeTB>TB</DepsCian.RimTunes.Settings.Cache.SizeTB>
   <DepsCian.RimTunes.Settings.Cache.ZeroSize>0 B</DepsCian.RimTunes.Settings.Cache.ZeroSize>
+  <DepsCian.RimTunes.Settings.Controls.FestiveDecor>节日装饰</DepsCian.RimTunes.Settings.Controls.FestiveDecor>
+  <DepsCian.RimTunes.Settings.Controls.FestiveDecor.Always>始终</DepsCian.RimTunes.Settings.Controls.FestiveDecor.Always>
+  <DepsCian.RimTunes.Settings.Controls.FestiveDecor.Auto>自动(应季)</DepsCian.RimTunes.Settings.Controls.FestiveDecor.Auto>
+  <DepsCian.RimTunes.Settings.Controls.FestiveDecor.Off>关闭</DepsCian.RimTunes.Settings.Controls.FestiveDecor.Off>
+  <DepsCian.RimTunes.Settings.Controls.FestiveDecor.Tip>为 RimTunes 窗口添加圣诞装饰。“自动”会在 12 月 1 日至 1 月 6 日期间显示。</DepsCian.RimTunes.Settings.Controls.FestiveDecor.Tip>
+  <DepsCian.RimTunes.Settings.Controls.PauseGameWhenOpen>打开 RimTunes 时暂停游戏</DepsCian.RimTunes.Settings.Controls.PauseGameWhenOpen>
+  <DepsCian.RimTunes.Settings.Controls.PauseGameWhenOpen.Tip>RimTunes 窗口打开期间暂停游戏。关闭窗口后会恢复之前的游戏速度。</DepsCian.RimTunes.Settings.Controls.PauseGameWhenOpen.Tip>
   <DepsCian.RimTunes.Settings.Controls.WorkWithWindows>允许在窗口打开时使用快捷键</DepsCian.RimTunes.Settings.Controls.WorkWithWindows>
-  <DepsCian.RimTunes.Settings.Controls.WorkWithWindows.Tip>允许 RimTunes 快捷键在对话框或菜单打开时工作。在文本字段中输入时，快捷键仍不会触发。</DepsCian.RimTunes.Settings.Controls.WorkWithWindows.Tip>
+  <DepsCian.RimTunes.Settings.Controls.WorkWithWindows.Tip>允许 RimTunes 快捷键在对话框或菜单打开时工作。在文本框中输入时，快捷键仍不会触发。</DepsCian.RimTunes.Settings.Controls.WorkWithWindows.Tip>
   <DepsCian.RimTunes.Settings.DynamicMusic.Enable>使用动态音乐</DepsCian.RimTunes.Settings.DynamicMusic.Enable>
   <DepsCian.RimTunes.Settings.DynamicMusic.Enable.Tip>根据当前游戏内情况自动选择音乐。</DepsCian.RimTunes.Settings.DynamicMusic.Enable.Tip>
-  <DepsCian.RimTunes.Settings.DynamicMusic.Fallback>未找到匹配时使用完整曲库</DepsCian.RimTunes.Settings.DynamicMusic.Fallback>
+  <DepsCian.RimTunes.Settings.DynamicMusic.Fallback>未找到匹配时使用完整音乐库</DepsCian.RimTunes.Settings.DynamicMusic.Fallback>
   <DepsCian.RimTunes.Settings.DynamicMusic.Fallback.Tip>当所选来源中没有歌曲匹配当前情况时，允许动态音乐改为从你的完整音乐库中选择。禁用后，当前歌曲会继续播放。</DepsCian.RimTunes.Settings.DynamicMusic.Fallback.Tip>
   <DepsCian.RimTunes.Settings.DynamicMusic.GracePeriod>情境变化宽限期</DepsCian.RimTunes.Settings.DynamicMusic.GracePeriod>
   <DepsCian.RimTunes.Settings.DynamicMusic.GracePeriod.Tip>当游戏情况逐渐变化时，在动态音乐切换到不同曲目之前等待这段时间。</DepsCian.RimTunes.Settings.DynamicMusic.GracePeriod.Tip>
-  <DepsCian.RimTunes.Settings.DynamicMusic.PeaceGap>歌曲之间的间隔 — 和平情况</DepsCian.RimTunes.Settings.DynamicMusic.PeaceGap>
+  <DepsCian.RimTunes.Settings.DynamicMusic.PeaceGap>歌曲之间的间隔：和平情况</DepsCian.RimTunes.Settings.DynamicMusic.PeaceGap>
   <DepsCian.RimTunes.Settings.DynamicMusic.PeaceGap.Tip>设置游戏未处于紧张或战斗情况时歌曲之间的随机静音范围。</DepsCian.RimTunes.Settings.DynamicMusic.PeaceGap.Tip>
   <DepsCian.RimTunes.Settings.DynamicMusic.Source>歌曲来源</DepsCian.RimTunes.Settings.DynamicMusic.Source>
   <DepsCian.RimTunes.Settings.DynamicMusic.Source.Tip>选择动态音乐可以从哪个播放列表中选择歌曲。</DepsCian.RimTunes.Settings.DynamicMusic.Source.Tip>
-  <DepsCian.RimTunes.Settings.DynamicMusic.TenseGap>歌曲之间的间隔 — 紧张情况</DepsCian.RimTunes.Settings.DynamicMusic.TenseGap>
+  <DepsCian.RimTunes.Settings.DynamicMusic.TenseGap>歌曲之间的间隔：紧张情况</DepsCian.RimTunes.Settings.DynamicMusic.TenseGap>
   <DepsCian.RimTunes.Settings.DynamicMusic.TenseGap.Tip>设置游戏处于紧张或战斗情况时歌曲之间的随机静音范围。</DepsCian.RimTunes.Settings.DynamicMusic.TenseGap.Tip>
   <DepsCian.RimTunes.Settings.Groups.AboutSupport>关于与支持</DepsCian.RimTunes.Settings.Groups.AboutSupport>
   <DepsCian.RimTunes.Settings.Groups.Colors>颜色</DepsCian.RimTunes.Settings.Groups.Colors>
@@ -208,24 +255,24 @@
   <DepsCian.RimTunes.Settings.Groups.Hotkeys>快捷键</DepsCian.RimTunes.Settings.Groups.Hotkeys>
   <DepsCian.RimTunes.Settings.Groups.ImportedMusic>导入的音乐</DepsCian.RimTunes.Settings.Groups.ImportedMusic>
   <DepsCian.RimTunes.Settings.Groups.Inactivity>无操作时暂停</DepsCian.RimTunes.Settings.Groups.Inactivity>
+  <DepsCian.RimTunes.Settings.Groups.MainWindow>主窗口</DepsCian.RimTunes.Settings.Groups.MainWindow>
   <DepsCian.RimTunes.Settings.Groups.RemoveImported>移除导入的音乐</DepsCian.RimTunes.Settings.Groups.RemoveImported>
   <DepsCian.RimTunes.Settings.Groups.Reset>重置</DepsCian.RimTunes.Settings.Groups.Reset>
   <DepsCian.RimTunes.Settings.Groups.SizePosition>大小与位置</DepsCian.RimTunes.Settings.Groups.SizePosition>
   <DepsCian.RimTunes.Settings.Groups.SongTiming>歌曲时间设置</DepsCian.RimTunes.Settings.Groups.SongTiming>
   <DepsCian.RimTunes.Settings.Groups.StartingMusic>起始音乐</DepsCian.RimTunes.Settings.Groups.StartingMusic>
-  <DepsCian.RimTunes.Settings.Groups.TrackProgression>曲目进度</DepsCian.RimTunes.Settings.Groups.TrackProgression>
+  <DepsCian.RimTunes.Settings.Groups.TrackProgression>曲目切换</DepsCian.RimTunes.Settings.Groups.TrackProgression>
   <DepsCian.RimTunes.Settings.Groups.Transitions>过渡</DepsCian.RimTunes.Settings.Groups.Transitions>
   <DepsCian.RimTunes.Settings.Groups.VisibleControls>可见控件</DepsCian.RimTunes.Settings.Groups.VisibleControls>
   <DepsCian.RimTunes.Settings.Groups.Volume>音量</DepsCian.RimTunes.Settings.Groups.Volume>
   <DepsCian.RimTunes.Settings.Hotkeys.AltModifier>Alt + </DepsCian.RimTunes.Settings.Hotkeys.AltModifier>
   <DepsCian.RimTunes.Settings.Hotkeys.CmdModifier>Cmd + </DepsCian.RimTunes.Settings.Hotkeys.CmdModifier>
-  <DepsCian.RimTunes.Settings.Hotkeys.Conflict.Body>更改快捷键可能会用 RimTunes 的按键绑定覆盖 RimWorld 的默认绑定</DepsCian.RimTunes.Settings.Hotkeys.Conflict.Body>
-  <DepsCian.RimTunes.Settings.Hotkeys.Conflict.Title>注意</DepsCian.RimTunes.Settings.Hotkeys.Conflict.Title>
   <DepsCian.RimTunes.Settings.Hotkeys.ConflictWarning>RimTunes 不会检查此快捷键是否与 RimWorld 自身的按键绑定冲突</DepsCian.RimTunes.Settings.Hotkeys.ConflictWarning>
   <DepsCian.RimTunes.Settings.Hotkeys.CtrlModifier>Ctrl + </DepsCian.RimTunes.Settings.Hotkeys.CtrlModifier>
   <DepsCian.RimTunes.Settings.Hotkeys.Description>点击按键以重新绑定。Esc 取消，Backspace 清除。</DepsCian.RimTunes.Settings.Hotkeys.Description>
   <DepsCian.RimTunes.Settings.Hotkeys.HideOverlay>隐藏悬浮窗</DepsCian.RimTunes.Settings.Hotkeys.HideOverlay>
   <DepsCian.RimTunes.Settings.Hotkeys.Interface>界面</DepsCian.RimTunes.Settings.Hotkeys.Interface>
+  <DepsCian.RimTunes.Settings.Hotkeys.Mute>静音</DepsCian.RimTunes.Settings.Hotkeys.Mute>
   <DepsCian.RimTunes.Settings.Hotkeys.NextSong>下一首</DepsCian.RimTunes.Settings.Hotkeys.NextSong>
   <DepsCian.RimTunes.Settings.Hotkeys.NumPrefix>Num</DepsCian.RimTunes.Settings.Hotkeys.NumPrefix>
   <DepsCian.RimTunes.Settings.Hotkeys.OpenInterface>打开界面</DepsCian.RimTunes.Settings.Hotkeys.OpenInterface>
@@ -233,14 +280,17 @@
   <DepsCian.RimTunes.Settings.Hotkeys.Player>播放器</DepsCian.RimTunes.Settings.Hotkeys.Player>
   <DepsCian.RimTunes.Settings.Hotkeys.PressKeys>按任意键...</DepsCian.RimTunes.Settings.Hotkeys.PressKeys>
   <DepsCian.RimTunes.Settings.Hotkeys.PreviousSong>上一首</DepsCian.RimTunes.Settings.Hotkeys.PreviousSong>
+  <DepsCian.RimTunes.Settings.Hotkeys.Repeat>循环</DepsCian.RimTunes.Settings.Hotkeys.Repeat>
   <DepsCian.RimTunes.Settings.Hotkeys.ShiftModifier>Shift + </DepsCian.RimTunes.Settings.Hotkeys.ShiftModifier>
+  <DepsCian.RimTunes.Settings.Hotkeys.Shuffle>随机播放</DepsCian.RimTunes.Settings.Hotkeys.Shuffle>
   <DepsCian.RimTunes.Settings.Hotkeys.Title>快捷键</DepsCian.RimTunes.Settings.Hotkeys.Title>
+  <DepsCian.RimTunes.Settings.Hotkeys.VolumeDown>音量减小</DepsCian.RimTunes.Settings.Hotkeys.VolumeDown>
+  <DepsCian.RimTunes.Settings.Hotkeys.VolumeUp>音量增大</DepsCian.RimTunes.Settings.Hotkeys.VolumeUp>
   <DepsCian.RimTunes.Settings.Info.Author>作者：DepsCian</DepsCian.RimTunes.Settings.Info.Author>
   <DepsCian.RimTunes.Settings.Info.Copy>复制</DepsCian.RimTunes.Settings.Info.Copy>
   <DepsCian.RimTunes.Settings.Info.GitHub>GitHub</DepsCian.RimTunes.Settings.Info.GitHub>
   <DepsCian.RimTunes.Settings.Info.ReportIssue>报告问题</DepsCian.RimTunes.Settings.Info.ReportIssue>
   <DepsCian.RimTunes.Settings.Info.Reset.Complete>设置已重置为默认值</DepsCian.RimTunes.Settings.Info.Reset.Complete>
-  <DepsCian.RimTunes.Settings.Info.Reset.Confirm>您确定要将所有设置重置为默认值吗？</DepsCian.RimTunes.Settings.Info.Reset.Confirm>
   <DepsCian.RimTunes.Settings.Info.SuggestFeature>建议功能</DepsCian.RimTunes.Settings.Info.SuggestFeature>
   <DepsCian.RimTunes.Settings.Info.Support>支持</DepsCian.RimTunes.Settings.Info.Support>
   <DepsCian.RimTunes.Settings.Info.Tagline>为 RimWorld 增强音乐体验</DepsCian.RimTunes.Settings.Info.Tagline>
@@ -251,7 +301,6 @@
   <DepsCian.RimTunes.Settings.Library.OpenFolder>打开音乐文件夹</DepsCian.RimTunes.Settings.Library.OpenFolder>
   <DepsCian.RimTunes.Settings.Library.OpenFolder.Tip>打开 RimTunes 存储导入歌曲音频文件的文件夹。</DepsCian.RimTunes.Settings.Library.OpenFolder.Tip>
   <DepsCian.RimTunes.Settings.Library.RemoveAll>移除所有导入的歌曲</DepsCian.RimTunes.Settings.Library.RemoveAll>
-  <DepsCian.RimTunes.Settings.Library.RemoveConfirm>你确定要移除所有导入的歌曲吗？它们的音频文件和播放列表条目也会被删除。此操作无法撤销。</DepsCian.RimTunes.Settings.Library.RemoveConfirm>
   <DepsCian.RimTunes.Settings.Library.RemoveDescription>删除所有导入到 RimTunes 的歌曲，包括它们的音频文件和播放列表条目。此操作无法撤销。</DepsCian.RimTunes.Settings.Library.RemoveDescription>
   <DepsCian.RimTunes.Settings.Library.Removed>所有已导入的歌曲已移除</DepsCian.RimTunes.Settings.Library.Removed>
   <DepsCian.RimTunes.Settings.Library.Title>已导入的音乐</DepsCian.RimTunes.Settings.Library.Title>
@@ -264,7 +313,7 @@
   <DepsCian.RimTunes.Settings.Overlay.Colors.Text>文字颜色</DepsCian.RimTunes.Settings.Overlay.Colors.Text>
   <DepsCian.RimTunes.Settings.Overlay.Colors.Text.Tip>选择悬浮窗文本使用的颜色。</DepsCian.RimTunes.Settings.Overlay.Colors.Text.Tip>
   <DepsCian.RimTunes.Settings.Overlay.EditColor>编辑</DepsCian.RimTunes.Settings.Overlay.EditColor>
-  <DepsCian.RimTunes.Settings.Overlay.Lock>锁定叠加层位置</DepsCian.RimTunes.Settings.Overlay.Lock>
+  <DepsCian.RimTunes.Settings.Overlay.Lock>锁定悬浮窗位置</DepsCian.RimTunes.Settings.Overlay.Lock>
   <DepsCian.RimTunes.Settings.Overlay.Lock.Tip>防止在与其交互时意外移动悬浮窗。</DepsCian.RimTunes.Settings.Overlay.Lock.Tip>
   <DepsCian.RimTunes.Settings.Overlay.PersistentControls>始终显示播放控制</DepsCian.RimTunes.Settings.Overlay.PersistentControls>
   <DepsCian.RimTunes.Settings.Overlay.PersistentControls.Tip>无需将鼠标悬停在悬浮窗上即可保持播放按钮可见。</DepsCian.RimTunes.Settings.Overlay.PersistentControls.Tip>
@@ -282,9 +331,9 @@
   <DepsCian.RimTunes.Settings.Playback.NormalizeVolume>标准化歌曲音量</DepsCian.RimTunes.Settings.Playback.NormalizeVolume>
   <DepsCian.RimTunes.Settings.Playback.NormalizeVolume.Tip>减小歌曲之间的响度差异，使曲目以更一致的感知音量播放。这可能会影响性能。</DepsCian.RimTunes.Settings.Playback.NormalizeVolume.Tip>
   <DepsCian.RimTunes.Settings.Playback.PauseDuringInactivity>无操作时暂停音乐</DepsCian.RimTunes.Settings.Playback.PauseDuringInactivity>
-  <DepsCian.RimTunes.Settings.Playback.PauseDuringInactivity.Tip>游戏处于非活动状态达到配置的时间后暂停音乐。</DepsCian.RimTunes.Settings.Playback.PauseDuringInactivity.Tip>
-  <DepsCian.RimTunes.Settings.Playback.RememberLoopMode>记住重复模式</DepsCian.RimTunes.Settings.Playback.RememberLoopMode>
-  <DepsCian.RimTunes.Settings.Playback.RememberLoopMode.Tip>加载存档时，从上次会话恢复重复模式（关闭、单曲、全部歌曲），而不是重置它。</DepsCian.RimTunes.Settings.Playback.RememberLoopMode.Tip>
+  <DepsCian.RimTunes.Settings.Playback.PauseDuringInactivity.Tip>游戏无操作达到设定时间后暂停音乐。</DepsCian.RimTunes.Settings.Playback.PauseDuringInactivity.Tip>
+  <DepsCian.RimTunes.Settings.Playback.RememberLoopMode>记住循环模式</DepsCian.RimTunes.Settings.Playback.RememberLoopMode>
+  <DepsCian.RimTunes.Settings.Playback.RememberLoopMode.Tip>加载存档时，从上次会话恢复循环模式（关闭、单曲、全部歌曲），而不是重置它。</DepsCian.RimTunes.Settings.Playback.RememberLoopMode.Tip>
   <DepsCian.RimTunes.Settings.Playback.RememberShuffleMode>记住随机播放模式</DepsCian.RimTunes.Settings.Playback.RememberShuffleMode>
   <DepsCian.RimTunes.Settings.Playback.RememberShuffleMode.Tip>加载存档时，从上次会话恢复随机播放模式，而不是重置它。</DepsCian.RimTunes.Settings.Playback.RememberShuffleMode.Tip>
   <DepsCian.RimTunes.Settings.Playback.ResumeLastSong>继续播放上次的歌曲</DepsCian.RimTunes.Settings.Playback.ResumeLastSong>
@@ -295,16 +344,16 @@
   <DepsCian.RimTunes.Settings.Playback.StartMusicOnLoad.Tip>加载存档后，立即开始播放选定的歌曲。禁用时，RimTunes 会准备好歌曲，但保持暂停状态，直到你按下播放。</DepsCian.RimTunes.Settings.Playback.StartMusicOnLoad.Tip>
   <DepsCian.RimTunes.Settings.Playback.TargetLoudness>目标响度</DepsCian.RimTunes.Settings.Playback.TargetLoudness>
   <DepsCian.RimTunes.Settings.Playback.TargetLoudness.Tip>设置音量标准化所追求的目标响度级别。</DepsCian.RimTunes.Settings.Playback.TargetLoudness.Tip>
-  <DepsCian.RimTunes.Settings.Player.NormalizationWarning>此功能可能会影响性能——请谨慎使用</DepsCian.RimTunes.Settings.Player.NormalizationWarning>
   <DepsCian.RimTunes.Settings.Player.ShowPlaylistSongCount>显示播放列表歌曲数量</DepsCian.RimTunes.Settings.Player.ShowPlaylistSongCount>
   <DepsCian.RimTunes.Settings.Subtitle>配置 RimTunes</DepsCian.RimTunes.Settings.Subtitle>
   <DepsCian.RimTunes.Settings.Tab.AboutAdvanced>关于与高级</DepsCian.RimTunes.Settings.Tab.AboutAdvanced>
+  <DepsCian.RimTunes.Settings.Tab.Appearance>外观</DepsCian.RimTunes.Settings.Tab.Appearance>
   <DepsCian.RimTunes.Settings.Tab.Controls>控制</DepsCian.RimTunes.Settings.Tab.Controls>
   <DepsCian.RimTunes.Settings.Tab.DynamicMusic>动态音乐</DepsCian.RimTunes.Settings.Tab.DynamicMusic>
   <DepsCian.RimTunes.Settings.Tab.Library>音乐库</DepsCian.RimTunes.Settings.Tab.Library>
-  <DepsCian.RimTunes.Settings.Tab.Overlay>悬浮窗</DepsCian.RimTunes.Settings.Tab.Overlay>
   <DepsCian.RimTunes.Settings.Tab.Playback>播放</DepsCian.RimTunes.Settings.Tab.Playback>
-  <DepsCian.RimTunes.Songs.AddedToPlaylist>已将 {count} {count:歌曲} 添加到 {playlist}</DepsCian.RimTunes.Songs.AddedToPlaylist>
+  <DepsCian.RimTunes.Songs.AddedToPlaylist>已将 {count} {count:首歌曲} 添加到 {playlist}</DepsCian.RimTunes.Songs.AddedToPlaylist>
+  <DepsCian.RimTunes.Songs.ApplyPreset>应用预设</DepsCian.RimTunes.Songs.ApplyPreset>
   <DepsCian.RimTunes.Songs.CancelDownload>取消下载</DepsCian.RimTunes.Songs.CancelDownload>
   <DepsCian.RimTunes.Songs.Columns.Duration>时长</DepsCian.RimTunes.Songs.Columns.Duration>
   <DepsCian.RimTunes.Songs.Columns.Name>名称</DepsCian.RimTunes.Songs.Columns.Name>
@@ -315,9 +364,7 @@
   <DepsCian.RimTunes.Songs.CopyTags>复制标签</DepsCian.RimTunes.Songs.CopyTags>
   <DepsCian.RimTunes.Songs.Delete>删除歌曲</DepsCian.RimTunes.Songs.Delete>
   <DepsCian.RimTunes.Songs.Delete.Complete>歌曲已删除</DepsCian.RimTunes.Songs.Delete.Complete>
-  <DepsCian.RimTunes.Songs.Delete.Confirm>确定要删除这首歌曲吗？它将从所有播放列表中移除</DepsCian.RimTunes.Songs.Delete.Confirm>
-  <DepsCian.RimTunes.Songs.DeletePermanently>永久删除 {count} {count:歌曲}？</DepsCian.RimTunes.Songs.DeletePermanently>
-  <DepsCian.RimTunes.Songs.DeletedCount>已删除 {count} {count:歌曲}</DepsCian.RimTunes.Songs.DeletedCount>
+  <DepsCian.RimTunes.Songs.DeletedCount>已删除 {count} {count:首歌曲}</DepsCian.RimTunes.Songs.DeletedCount>
   <DepsCian.RimTunes.Songs.Deselect>取消选择</DepsCian.RimTunes.Songs.Deselect>
   <DepsCian.RimTunes.Songs.DownloadCancelled>下载已取消：{url}</DepsCian.RimTunes.Songs.DownloadCancelled>
   <DepsCian.RimTunes.Songs.DownloadFailed>下载失败：{url}</DepsCian.RimTunes.Songs.DownloadFailed>
@@ -326,31 +373,67 @@
   <DepsCian.RimTunes.Songs.GoToSourcePlaylist>转到来源播放列表</DepsCian.RimTunes.Songs.GoToSourcePlaylist>
   <DepsCian.RimTunes.Songs.PasteFromClipboard>粘贴已复制的歌曲</DepsCian.RimTunes.Songs.PasteFromClipboard>
   <DepsCian.RimTunes.Songs.PasteTags>粘贴标签</DepsCian.RimTunes.Songs.PasteTags>
-  <DepsCian.RimTunes.Songs.PastedCount>已粘贴 {count} {count:歌曲}</DepsCian.RimTunes.Songs.PastedCount>
-  <DepsCian.RimTunes.Songs.PastedToPlaylist>已将 {count} 首歌曲粘贴到 {playlist}</DepsCian.RimTunes.Songs.PastedToPlaylist>
-  <DepsCian.RimTunes.Songs.RemovedFromPlaylist>已从播放列表移除 {count} {count:歌曲}</DepsCian.RimTunes.Songs.RemovedFromPlaylist>
+  <DepsCian.RimTunes.Songs.PastedCount>已粘贴 {count} {count:首歌曲}</DepsCian.RimTunes.Songs.PastedCount>
+  <DepsCian.RimTunes.Songs.PastedToPlaylist>已将 {count} {count:首歌曲} 粘贴到 {playlist}</DepsCian.RimTunes.Songs.PastedToPlaylist>
+  <DepsCian.RimTunes.Songs.PresetApplied>已将预设 {preset} 应用到 {count} {count:首歌曲}</DepsCian.RimTunes.Songs.PresetApplied>
+  <DepsCian.RimTunes.Songs.RemovedFromPlaylist>已从播放列表移除 {count} {count:首歌曲}</DepsCian.RimTunes.Songs.RemovedFromPlaylist>
   <DepsCian.RimTunes.Songs.Rename>重命名歌曲</DepsCian.RimTunes.Songs.Rename>
   <DepsCian.RimTunes.Songs.Select>选择</DepsCian.RimTunes.Songs.Select>
-  <DepsCian.RimTunes.Songs.SongCount>{count} {count:歌曲}</DepsCian.RimTunes.Songs.SongCount>
+  <DepsCian.RimTunes.Songs.SongCount>{count} {count:首歌曲}</DepsCian.RimTunes.Songs.SongCount>
   <DepsCian.RimTunes.Songs.StillDownloading>仍在下载（{percent}%）</DepsCian.RimTunes.Songs.StillDownloading>
   <DepsCian.RimTunes.Songs.TagsCopied>标签已复制</DepsCian.RimTunes.Songs.TagsCopied>
-  <DepsCian.RimTunes.Songs.TagsPasted>已将标签粘贴到 {count} {count:歌曲}</DepsCian.RimTunes.Songs.TagsPasted>
+  <DepsCian.RimTunes.Songs.TagsPasted>已将标签粘贴到 {count} {count:首歌曲}</DepsCian.RimTunes.Songs.TagsPasted>
+  <DepsCian.RimTunes.Tags.Ambient>氛围</DepsCian.RimTunes.Tags.Ambient>
   <DepsCian.RimTunes.Tags.Ambient.Description>在平静的日常时刻播放</DepsCian.RimTunes.Tags.Ambient.Description>
+  <DepsCian.RimTunes.Tags.Anomaly.CorpseAttack>苏醒的尸体</DepsCian.RimTunes.Tags.Anomaly.CorpseAttack>
+  <DepsCian.RimTunes.Tags.Anomaly.CorpseAttack.Description>有苏醒的非自然尸体处于活动状态。无论危险等级如何都会播放。</DepsCian.RimTunes.Tags.Anomaly.CorpseAttack.Description>
+  <DepsCian.RimTunes.Tags.Anomaly.Dread>恐惧</DepsCian.RimTunes.Tags.Anomaly.Dread>
+  <DepsCian.RimTunes.Tags.Anomaly.Dread.Description>不自然的黑暗、死亡阴霾或血雨、地面生成器、灵能仪式或仇恨吟唱，或刚刚变化的巨石碑等级。短促而紧张的异象音乐。</DepsCian.RimTunes.Tags.Anomaly.Dread.Description>
+  <DepsCian.RimTunes.Tags.Anomaly.EntityThreat>实体威胁</DepsCian.RimTunes.Tags.Anomaly.EntityThreat>
+  <DepsCian.RimTunes.Tags.Anomaly.EntityThreat.Description>地图上有敌对的异象实体或亚人，或正在进行灵能仪式或仇恨吟唱。异象战斗音乐。</DepsCian.RimTunes.Tags.Anomaly.EntityThreat.Description>
+  <DepsCian.RimTunes.Tags.Anomaly.Unsettling>诡异氛围</DepsCian.RimTunes.Tags.Anomaly.Unsettling>
+  <DepsCian.RimTunes.Tags.Anomaly.Unsettling.Description>灰色阴霾、迷宫或幽洞口袋地图，或地图上有深坑之门、血肉之心、夜石。异象 DLC 中平静而阴森的音乐。</DepsCian.RimTunes.Tags.Anomaly.Unsettling.Description>
+  <DepsCian.RimTunes.Tags.Category.Anomaly>异象</DepsCian.RimTunes.Tags.Category.Anomaly>
   <DepsCian.RimTunes.Tags.Category.Biome>生物群系</DepsCian.RimTunes.Tags.Category.Biome>
+  <DepsCian.RimTunes.Tags.Category.EnemyKinds>敌人类型</DepsCian.RimTunes.Tags.Category.EnemyKinds>
   <DepsCian.RimTunes.Tags.Category.Events>事件</DepsCian.RimTunes.Tags.Category.Events>
   <DepsCian.RimTunes.Tags.Category.General>通用</DepsCian.RimTunes.Tags.Category.General>
   <DepsCian.RimTunes.Tags.Category.Royalty>皇权</DepsCian.RimTunes.Tags.Category.Royalty>
   <DepsCian.RimTunes.Tags.Category.Seasons>季节</DepsCian.RimTunes.Tags.Category.Seasons>
   <DepsCian.RimTunes.Tags.Category.Time>时间</DepsCian.RimTunes.Tags.Category.Time>
   <DepsCian.RimTunes.Tags.Category.Weather>天气</DepsCian.RimTunes.Tags.Category.Weather>
+  <DepsCian.RimTunes.Tags.Day>白天</DepsCian.RimTunes.Tags.Day>
   <DepsCian.RimTunes.Tags.Day.Description>在白天播放</DepsCian.RimTunes.Tags.Day.Description>
+  <DepsCian.RimTunes.Tags.Enemy.Boss>首领</DepsCian.RimTunes.Tags.Enemy.Boss>
+  <DepsCian.RimTunes.Tags.Enemy.Boss.Description>仅在首领威胁出现期间生效。优先于普通战斗音乐。要求此标签会使该歌曲成为战斗音乐。</DepsCian.RimTunes.Tags.Enemy.Boss.Description>
+  <DepsCian.RimTunes.Tags.Enemy.Faction.Description>匹配派系 {label} 的敌对角色，以其当前派系为准。所要求的敌人选择器（类型、组别、派系或模组）中任意一个生效即可；与“首领”组合时，选择器必须匹配首领本身。要求此标签会使该歌曲成为战斗音乐。来源：{source}。ID：{defName}</DepsCian.RimTunes.Tags.Enemy.Faction.Description>
+  <DepsCian.RimTunes.Tags.Enemy.Faction.Label>派系：{label}</DepsCian.RimTunes.Tags.Enemy.Faction.Label>
+  <DepsCian.RimTunes.Tags.Enemy.Group.Description>匹配 {group}，与派系无关。所要求的敌人选择器（类型、组别、派系或模组）中任意一个生效即可；与“首领”组合时，选择器必须匹配首领本身。要求此标签会使该歌曲成为战斗音乐。ID：{id}</DepsCian.RimTunes.Tags.Enemy.Group.Description>
+  <DepsCian.RimTunes.Tags.Enemy.Group.Insects>昆虫</DepsCian.RimTunes.Tags.Enemy.Group.Insects>
+  <DepsCian.RimTunes.Tags.Enemy.Group.Label>组别：{group}</DepsCian.RimTunes.Tags.Enemy.Group.Label>
+  <DepsCian.RimTunes.Tags.Enemy.Group.Mechanoids>机械体</DepsCian.RimTunes.Tags.Enemy.Group.Mechanoids>
+  <DepsCian.RimTunes.Tags.Enemy.Kind.Description>匹配 {kind}。所要求的敌人选择器（类型、组别、派系或模组）中任意一个生效即可；与“首领”组合时，选择器必须匹配首领本身。要求此标签会使该歌曲成为战斗音乐。来源：{source}。ID：{defName}</DepsCian.RimTunes.Tags.Enemy.Kind.Description>
+  <DepsCian.RimTunes.Tags.Enemy.Mod.Description>匹配其类型由模组 {name} 添加的敌人。所要求的敌人选择器（类型、组别、派系或模组）中任意一个生效即可；与“首领”组合时，选择器必须匹配首领本身。要求此标签会使该歌曲成为战斗音乐。包 ID：{packageId}</DepsCian.RimTunes.Tags.Enemy.Mod.Description>
+  <DepsCian.RimTunes.Tags.Enemy.Mod.Label>模组：{name}</DepsCian.RimTunes.Tags.Enemy.Mod.Label>
+  <DepsCian.RimTunes.Tags.Fall>秋季</DepsCian.RimTunes.Tags.Fall>
   <DepsCian.RimTunes.Tags.Fall.Description>在秋季播放</DepsCian.RimTunes.Tags.Fall.Description>
+  <DepsCian.RimTunes.Tags.Map>地图</DepsCian.RimTunes.Tags.Map>
   <DepsCian.RimTunes.Tags.Map.Description>在世界地图上播放</DepsCian.RimTunes.Tags.Map.Description>
+  <DepsCian.RimTunes.Tags.Night>夜晚</DepsCian.RimTunes.Tags.Night>
   <DepsCian.RimTunes.Tags.Night.Description>在夜间播放</DepsCian.RimTunes.Tags.Night.Description>
+  <DepsCian.RimTunes.Tags.Peaceful>和平</DepsCian.RimTunes.Tags.Peaceful>
   <DepsCian.RimTunes.Tags.Peaceful.Description>在和平时期播放</DepsCian.RimTunes.Tags.Peaceful.Description>
-  <DepsCian.RimTunes.Tags.Season.Description>在{season}播放</DepsCian.RimTunes.Tags.Season.Description>
+  <DepsCian.RimTunes.Tags.Presets.BossFight>首领战</DepsCian.RimTunes.Tags.Presets.BossFight>
+  <DepsCian.RimTunes.Tags.Presets.Calm>平静</DepsCian.RimTunes.Tags.Presets.Calm>
+  <DepsCian.RimTunes.Tags.Presets.CalmDay>平静白天</DepsCian.RimTunes.Tags.Presets.CalmDay>
+  <DepsCian.RimTunes.Tags.Presets.CalmNight>平静夜晚</DepsCian.RimTunes.Tags.Presets.CalmNight>
+  <DepsCian.RimTunes.Tags.Presets.Combat>战斗</DepsCian.RimTunes.Tags.Presets.Combat>
+  <DepsCian.RimTunes.Tags.Spring>春季</DepsCian.RimTunes.Tags.Spring>
   <DepsCian.RimTunes.Tags.Spring.Description>在春季播放</DepsCian.RimTunes.Tags.Spring.Description>
+  <DepsCian.RimTunes.Tags.Summer>夏季</DepsCian.RimTunes.Tags.Summer>
   <DepsCian.RimTunes.Tags.Summer.Description>在夏季播放</DepsCian.RimTunes.Tags.Summer.Description>
+  <DepsCian.RimTunes.Tags.Tense>紧张</DepsCian.RimTunes.Tags.Tense>
   <DepsCian.RimTunes.Tags.Tense.Description>在战斗等紧张情况下播放</DepsCian.RimTunes.Tags.Tense.Description>
+  <DepsCian.RimTunes.Tags.Winter>冬季</DepsCian.RimTunes.Tags.Winter>
   <DepsCian.RimTunes.Tags.Winter.Description>在冬季播放</DepsCian.RimTunes.Tags.Winter.Description>
 </LanguageData>

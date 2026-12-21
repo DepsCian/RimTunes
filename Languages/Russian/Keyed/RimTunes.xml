@@ -5,7 +5,6 @@
   <DepsCian.RimTunes.Common.Cancel>Отмена</DepsCian.RimTunes.Common.Cancel>
   <DepsCian.RimTunes.Common.Close>Закрыть</DepsCian.RimTunes.Common.Close>
   <DepsCian.RimTunes.Common.Confirm>Подтвердить</DepsCian.RimTunes.Common.Confirm>
-  <DepsCian.RimTunes.Common.Create>Создать</DepsCian.RimTunes.Common.Create>
   <DepsCian.RimTunes.Common.Delete>Удалить</DepsCian.RimTunes.Common.Delete>
   <DepsCian.RimTunes.Common.Error>Ошибка</DepsCian.RimTunes.Common.Error>
   <DepsCian.RimTunes.Common.Ok>ОК</DepsCian.RimTunes.Common.Ok>
@@ -14,30 +13,71 @@
   <DepsCian.RimTunes.Common.Rename>Переименовать</DepsCian.RimTunes.Common.Rename>
   <DepsCian.RimTunes.Common.Save>Сохранить</DepsCian.RimTunes.Common.Save>
   <DepsCian.RimTunes.Common.Search>Поиск</DepsCian.RimTunes.Common.Search>
+  <DepsCian.RimTunes.Common.SearchFestive>С Рождеством!</DepsCian.RimTunes.Common.SearchFestive>
   <DepsCian.RimTunes.Common.Settings>Настройки</DepsCian.RimTunes.Common.Settings>
   <DepsCian.RimTunes.Common.URL>Ссылка</DepsCian.RimTunes.Common.URL>
   <DepsCian.RimTunes.Common.Unknown>Неизвестно</DepsCian.RimTunes.Common.Unknown>
   <DepsCian.RimTunes.Common.VersionLabel>v{version}</DepsCian.RimTunes.Common.VersionLabel>
+  <DepsCian.RimTunes.Confirm.Apply>Применить</DepsCian.RimTunes.Confirm.Apply>
+  <DepsCian.RimTunes.Confirm.AssignAnyway>Всё равно назначить</DepsCian.RimTunes.Confirm.AssignAnyway>
+  <DepsCian.RimTunes.Confirm.CannotBeUndone>Это действие нельзя отменить.</DepsCian.RimTunes.Confirm.CannotBeUndone>
+  <DepsCian.RimTunes.Confirm.Enable>Включить</DepsCian.RimTunes.Confirm.Enable>
+  <DepsCian.RimTunes.Confirm.Hotkeys.AssignedNote>Уже назначено на действие «{action}». На одну клавишу может реагировать не более одного действия.</DepsCian.RimTunes.Confirm.Hotkeys.AssignedNote>
+  <DepsCian.RimTunes.Confirm.Hotkeys.ConflictTitle>Конфликт горячих клавиш</DepsCian.RimTunes.Confirm.Hotkeys.ConflictTitle>
+  <DepsCian.RimTunes.Confirm.Library.RemoveMessage>Их аудиофайлы и записи в плейлистах будут удалены.</DepsCian.RimTunes.Confirm.Library.RemoveMessage>
+  <DepsCian.RimTunes.Confirm.Merge>Объединить</DepsCian.RimTunes.Confirm.Merge>
+  <DepsCian.RimTunes.Confirm.Playback.NormalizationMessage>Эта функция может повлиять на производительность. Используйте с осторожностью.</DepsCian.RimTunes.Confirm.Playback.NormalizationMessage>
+  <DepsCian.RimTunes.Confirm.Playlists.DeleteMessage>Плейлист будет удалён. Его песни останутся в вашей библиотеке.</DepsCian.RimTunes.Confirm.Playlists.DeleteMessage>
+  <DepsCian.RimTunes.Confirm.Playlists.MergeMessage>Исходный плейлист будет удалён после добавления его песен в целевой.</DepsCian.RimTunes.Confirm.Playlists.MergeMessage>
+  <DepsCian.RimTunes.Confirm.Playlists.MergeSubject>{source} в {target}</DepsCian.RimTunes.Confirm.Playlists.MergeSubject>
+  <DepsCian.RimTunes.Confirm.RemoveAll>Удалить все</DepsCian.RimTunes.Confirm.RemoveAll>
+  <DepsCian.RimTunes.Confirm.Reset>Сбросить</DepsCian.RimTunes.Confirm.Reset>
+  <DepsCian.RimTunes.Confirm.Settings.ResetDetail>Ваши песни и плейлисты не затрагиваются.</DepsCian.RimTunes.Confirm.Settings.ResetDetail>
+  <DepsCian.RimTunes.Confirm.Settings.ResetMessage>Все настройки RimTunes вернутся к значениям по умолчанию.</DepsCian.RimTunes.Confirm.Settings.ResetMessage>
+  <DepsCian.RimTunes.Confirm.Songs.DeleteStoredDataMessage>Сохранённое аудио и записи в плейлистах будут удалены.</DepsCian.RimTunes.Confirm.Songs.DeleteStoredDataMessage>
+  <DepsCian.RimTunes.Confirm.Songs.DeleteTitle>Удалить {count} {count:песню|песни|песен}?</DepsCian.RimTunes.Confirm.Songs.DeleteTitle>
+  <DepsCian.RimTunes.Confirm.Tags.ApplyPresetDetail>Их текущие обязательные, запрещённые и временные теги будут заменены. Это действие нельзя отменить.</DepsCian.RimTunes.Confirm.Tags.ApplyPresetDetail>
+  <DepsCian.RimTunes.Confirm.Tags.ApplyPresetMessage>Применить пресет «{preset}» к этим песням?</DepsCian.RimTunes.Confirm.Tags.ApplyPresetMessage>
+  <DepsCian.RimTunes.Confirm.Tags.ApplyPresetTitle>Применить пресет тегов</DepsCian.RimTunes.Confirm.Tags.ApplyPresetTitle>
+  <DepsCian.RimTunes.Confirm.Tags.DeletePresetMessage>Сохранённый пресет будет удалён. Теги песен останутся.</DepsCian.RimTunes.Confirm.Tags.DeletePresetMessage>
+  <DepsCian.RimTunes.Confirm.Tags.DeletePresetTitle>Удалить пресет</DepsCian.RimTunes.Confirm.Tags.DeletePresetTitle>
+  <DepsCian.RimTunes.Confirm.Tags.DeleteTimeTagMessage>Правила этой песни, использующие этот временной тег, тоже будут удалены.</DepsCian.RimTunes.Confirm.Tags.DeleteTimeTagMessage>
+  <DepsCian.RimTunes.Confirm.Tags.DeleteTimeTagTitle>Удалить временной тег</DepsCian.RimTunes.Confirm.Tags.DeleteTimeTagTitle>
+  <DepsCian.RimTunes.Confirm.Tags.ResetMessage>Очистить все обязательные и запрещённые теги этой песни.</DepsCian.RimTunes.Confirm.Tags.ResetMessage>
+  <DepsCian.RimTunes.Confirm.Tags.ResetTitle>Сбросить все теги</DepsCian.RimTunes.Confirm.Tags.ResetTitle>
   <DepsCian.RimTunes.Dialogs.ColorPicker.Subtitle>Выберите цвет для этого элемента</DepsCian.RimTunes.Dialogs.ColorPicker.Subtitle>
   <DepsCian.RimTunes.Dialogs.ColorPicker.Title>Выбор цвета</DepsCian.RimTunes.Dialogs.ColorPicker.Title>
-  <DepsCian.RimTunes.Dialogs.CreateTimeTag.Subtitle>Воспроизводить только в этой части песни</DepsCian.RimTunes.Dialogs.CreateTimeTag.Subtitle>
-  <DepsCian.RimTunes.Dialogs.CreateTimeTag.TagExistsError>Тег времени для этого точного диапазона уже существует</DepsCian.RimTunes.Dialogs.CreateTimeTag.TagExistsError>
+  <DepsCian.RimTunes.Dialogs.CreateTimeTag.TagExistsError>Временной тег для этого точного диапазона уже существует</DepsCian.RimTunes.Dialogs.CreateTimeTag.TagExistsError>
   <DepsCian.RimTunes.Dialogs.CreateTimeTag.TimeRangeLabel>Диапазон времени: {min} - {max}</DepsCian.RimTunes.Dialogs.CreateTimeTag.TimeRangeLabel>
-  <DepsCian.RimTunes.Dialogs.IconPicker.Subtitle>Выберите иконку для этого плейлиста</DepsCian.RimTunes.Dialogs.IconPicker.Subtitle>
-  <DepsCian.RimTunes.Dialogs.IconPicker.Title>Выбор иконки</DepsCian.RimTunes.Dialogs.IconPicker.Title>
+  <DepsCian.RimTunes.Dialogs.TagEditor.ActiveCategory>Активные</DepsCian.RimTunes.Dialogs.TagEditor.ActiveCategory>
+  <DepsCian.RimTunes.Dialogs.TagEditor.CombatOverride>Условия с врагами делают эту песню боевой, поэтому тег Tense остаётся обязательным, а Peaceful и Ambient не могут быть обязательными.</DepsCian.RimTunes.Dialogs.TagEditor.CombatOverride>
   <DepsCian.RimTunes.Dialogs.TagEditor.ContextMenu.Default>По умолчанию</DepsCian.RimTunes.Dialogs.TagEditor.ContextMenu.Default>
-  <DepsCian.RimTunes.Dialogs.TagEditor.ContextMenu.Delete>Удалить</DepsCian.RimTunes.Dialogs.TagEditor.ContextMenu.Delete>
   <DepsCian.RimTunes.Dialogs.TagEditor.ContextMenu.Forbid>Запретить</DepsCian.RimTunes.Dialogs.TagEditor.ContextMenu.Forbid>
   <DepsCian.RimTunes.Dialogs.TagEditor.ContextMenu.Require>Требовать</DepsCian.RimTunes.Dialogs.TagEditor.ContextMenu.Require>
+  <DepsCian.RimTunes.Dialogs.TagEditor.Filter.All>Все</DepsCian.RimTunes.Dialogs.TagEditor.Filter.All>
+  <DepsCian.RimTunes.Dialogs.TagEditor.Filter.Forbidden>Запрещённые</DepsCian.RimTunes.Dialogs.TagEditor.Filter.Forbidden>
+  <DepsCian.RimTunes.Dialogs.TagEditor.Filter.Required>Обязательные</DepsCian.RimTunes.Dialogs.TagEditor.Filter.Required>
+  <DepsCian.RimTunes.Dialogs.TagEditor.MatchCount>Совпадений: {count}</DepsCian.RimTunes.Dialogs.TagEditor.MatchCount>
   <DepsCian.RimTunes.Dialogs.TagEditor.NoTagsMatch>Нет тегов, соответствующих поиску</DepsCian.RimTunes.Dialogs.TagEditor.NoTagsMatch>
-  <DepsCian.RimTunes.Dialogs.TagEditor.RightClickForOptions>Правый клик для параметров</DepsCian.RimTunes.Dialogs.TagEditor.RightClickForOptions>
+  <DepsCian.RimTunes.Dialogs.TagEditor.NoTimeTags>Временных тегов пока нет. Создайте тег с помощью ползунка диапазона ниже.</DepsCian.RimTunes.Dialogs.TagEditor.NoTimeTags>
+  <DepsCian.RimTunes.Dialogs.TagEditor.NothingSetYet>Пока нет обязательных или запрещённых тегов. Выберите категорию, чтобы добавить условия.</DepsCian.RimTunes.Dialogs.TagEditor.NothingSetYet>
+  <DepsCian.RimTunes.Dialogs.TagEditor.Presets>Пресеты</DepsCian.RimTunes.Dialogs.TagEditor.Presets>
+  <DepsCian.RimTunes.Dialogs.TagEditor.Presets.DeleteEntry>Удалить пресет...</DepsCian.RimTunes.Dialogs.TagEditor.Presets.DeleteEntry>
+  <DepsCian.RimTunes.Dialogs.TagEditor.Presets.Deleted>Пресет «{name}» удалён</DepsCian.RimTunes.Dialogs.TagEditor.Presets.Deleted>
+  <DepsCian.RimTunes.Dialogs.TagEditor.Presets.NameInvalid>Введите допустимое название пресета</DepsCian.RimTunes.Dialogs.TagEditor.Presets.NameInvalid>
+  <DepsCian.RimTunes.Dialogs.TagEditor.Presets.NameTaken>Пресет с названием «{name}» уже существует</DepsCian.RimTunes.Dialogs.TagEditor.Presets.NameTaken>
+  <DepsCian.RimTunes.Dialogs.TagEditor.Presets.SaveEntry>Сохранить текущие как пресет...</DepsCian.RimTunes.Dialogs.TagEditor.Presets.SaveEntry>
+  <DepsCian.RimTunes.Dialogs.TagEditor.Presets.SavePrompt>Назовите этот набор правил тегов</DepsCian.RimTunes.Dialogs.TagEditor.Presets.SavePrompt>
+  <DepsCian.RimTunes.Dialogs.TagEditor.Presets.SaveTitle>Сохранить пресет</DepsCian.RimTunes.Dialogs.TagEditor.Presets.SaveTitle>
+  <DepsCian.RimTunes.Dialogs.TagEditor.Presets.Saved>Пресет «{name}» сохранён</DepsCian.RimTunes.Dialogs.TagEditor.Presets.Saved>
+  <DepsCian.RimTunes.Dialogs.TagEditor.Presets.UpdateFailed>Не удалось обновить сохранённые пресеты</DepsCian.RimTunes.Dialogs.TagEditor.Presets.UpdateFailed>
+  <DepsCian.RimTunes.Dialogs.TagEditor.ResetAll>Сбросить все</DepsCian.RimTunes.Dialogs.TagEditor.ResetAll>
   <DepsCian.RimTunes.Dialogs.TagEditor.SearchPlaceholder>Поиск...</DepsCian.RimTunes.Dialogs.TagEditor.SearchPlaceholder>
-  <DepsCian.RimTunes.Dialogs.TagEditor.TimeTagDescription>Играет между {range}</DepsCian.RimTunes.Dialogs.TagEditor.TimeTagDescription>
+  <DepsCian.RimTunes.Dialogs.TagEditor.TimeTagDescription>Играет в период {range}</DepsCian.RimTunes.Dialogs.TagEditor.TimeTagDescription>
   <DepsCian.RimTunes.Dialogs.TagEditor.Title>Редактировать теги</DepsCian.RimTunes.Dialogs.TagEditor.Title>
-  <DepsCian.RimTunes.Dialogs.TagEditor.Tooltip>{label}
-
-{description}</DepsCian.RimTunes.Dialogs.TagEditor.Tooltip>
-  <DepsCian.RimTunes.MusicBrowser.AddSongs>Добавить {count} {count:песня|песни|песен}</DepsCian.RimTunes.MusicBrowser.AddSongs>
+  <DepsCian.RimTunes.Dialogs.TagEditor.UnavailableCategory>Недоступные</DepsCian.RimTunes.Dialogs.TagEditor.UnavailableCategory>
+  <DepsCian.RimTunes.Dialogs.TagEditor.UnavailableDescription>Недоступно: этот тег относится к контенту, который не загружен. Сохранённое правило остаётся.</DepsCian.RimTunes.Dialogs.TagEditor.UnavailableDescription>
+  <DepsCian.RimTunes.MusicBrowser.AddSongs>Добавить {count} {count:песню|песни|песен}</DepsCian.RimTunes.MusicBrowser.AddSongs>
   <DepsCian.RimTunes.MusicBrowser.Clear>Очистить</DepsCian.RimTunes.MusicBrowser.Clear>
   <DepsCian.RimTunes.MusicBrowser.Footer.Empty>Выберите песни из любого источника для добавления</DepsCian.RimTunes.MusicBrowser.Footer.Empty>
   <DepsCian.RimTunes.MusicBrowser.Footer.Files>{count} с диска</DepsCian.RimTunes.MusicBrowser.Footer.Files>
@@ -55,7 +95,7 @@
   <DepsCian.RimTunes.MusicBrowser.Library.SelectSongs>Выберите песни из библиотеки для добавления</DepsCian.RimTunes.MusicBrowser.Library.SelectSongs>
   <DepsCian.RimTunes.MusicBrowser.Local.AlreadyImported>Уже в вашей библиотеке</DepsCian.RimTunes.MusicBrowser.Local.AlreadyImported>
   <DepsCian.RimTunes.MusicBrowser.Local.ChooseFiles>Обзор…</DepsCian.RimTunes.MusicBrowser.Local.ChooseFiles>
-  <DepsCian.RimTunes.MusicBrowser.Local.Description>Выберите аудиофайлы с помощью системного выбора файлов — они будут скопированы в вашу библиотеку RimTunes</DepsCian.RimTunes.MusicBrowser.Local.Description>
+  <DepsCian.RimTunes.MusicBrowser.Local.Description>Выберите аудиофайлы с помощью системного выбора файлов; они будут скопированы в вашу библиотеку RimTunes</DepsCian.RimTunes.MusicBrowser.Local.Description>
   <DepsCian.RimTunes.MusicBrowser.Local.NoFilesStaged>Файлы ещё не выбраны</DepsCian.RimTunes.MusicBrowser.Local.NoFilesStaged>
   <DepsCian.RimTunes.MusicBrowser.Local.NoFilesStaged.Description>Используйте кнопку «Обзор», чтобы выбрать аудиофайлы на вашем компьютере</DepsCian.RimTunes.MusicBrowser.Local.NoFilesStaged.Description>
   <DepsCian.RimTunes.MusicBrowser.Local.Picker.AllFiles>Все файлы</DepsCian.RimTunes.MusicBrowser.Local.Picker.AllFiles>
@@ -69,11 +109,11 @@
   <DepsCian.RimTunes.MusicBrowser.Local.Title>Добавить музыку с диска</DepsCian.RimTunes.MusicBrowser.Local.Title>
   <DepsCian.RimTunes.MusicBrowser.Local.WillBeAdded>Будет добавлен</DepsCian.RimTunes.MusicBrowser.Local.WillBeAdded>
   <DepsCian.RimTunes.MusicBrowser.Online.AlreadyStaged>Эта ссылка уже выбрана</DepsCian.RimTunes.MusicBrowser.Online.AlreadyStaged>
-  <DepsCian.RimTunes.MusicBrowser.Online.Description>Вставьте прямую ссылку на аудиофайл — он загружается в вашу библиотеку RimTunes</DepsCian.RimTunes.MusicBrowser.Online.Description>
+  <DepsCian.RimTunes.MusicBrowser.Online.Description>Вставьте прямую ссылку на аудиофайл; он загружается в вашу библиотеку RimTunes</DepsCian.RimTunes.MusicBrowser.Online.Description>
   <DepsCian.RimTunes.MusicBrowser.Online.EmptyUrl>Пустая ссылка</DepsCian.RimTunes.MusicBrowser.Online.EmptyUrl>
   <DepsCian.RimTunes.MusicBrowser.Online.FileRequirements>Поддерживаемые форматы: MP3, WAV, OGG</DepsCian.RimTunes.MusicBrowser.Online.FileRequirements>
   <DepsCian.RimTunes.MusicBrowser.Online.InvalidUrl>Неверная ссылка</DepsCian.RimTunes.MusicBrowser.Online.InvalidUrl>
-  <DepsCian.RimTunes.MusicBrowser.Online.LinkRequirements.Description>Поддерживаются только прямые ссылки на аудиофайлы — без страниц стриминга или обмена</DepsCian.RimTunes.MusicBrowser.Online.LinkRequirements.Description>
+  <DepsCian.RimTunes.MusicBrowser.Online.LinkRequirements.Description>Поддерживаются только прямые ссылки на аудиофайлы (без страниц стриминга или обмена)</DepsCian.RimTunes.MusicBrowser.Online.LinkRequirements.Description>
   <DepsCian.RimTunes.MusicBrowser.Online.NoLinksStaged>Ссылки ещё не добавлены</DepsCian.RimTunes.MusicBrowser.Online.NoLinksStaged>
   <DepsCian.RimTunes.MusicBrowser.Online.NoLinksStaged.Description>Вставьте прямую ссылку на аудио выше, чтобы добавить её</DepsCian.RimTunes.MusicBrowser.Online.NoLinksStaged.Description>
   <DepsCian.RimTunes.MusicBrowser.Online.Section.Paste>Добавить ссылку</DepsCian.RimTunes.MusicBrowser.Online.Section.Paste>
@@ -89,8 +129,8 @@
   <DepsCian.RimTunes.MusicOverlay.DynamicMusicModeDms>DMS</DepsCian.RimTunes.MusicOverlay.DynamicMusicModeDms>
   <DepsCian.RimTunes.MusicOverlay.DynamicMusicModeManual>Ручной</DepsCian.RimTunes.MusicOverlay.DynamicMusicModeManual>
   <DepsCian.RimTunes.MusicOverlay.NextSong>Следующая: {songName}</DepsCian.RimTunes.MusicOverlay.NextSong>
-  <DepsCian.RimTunes.MusicOverlay.RepeatManagedByDms>Повтор управляется Dynamic Music</DepsCian.RimTunes.MusicOverlay.RepeatManagedByDms>
-  <DepsCian.RimTunes.MusicOverlay.ShuffleManagedByDms>Перемешивание управляется Dynamic Music</DepsCian.RimTunes.MusicOverlay.ShuffleManagedByDms>
+  <DepsCian.RimTunes.MusicOverlay.RepeatManagedByDms>Повтор управляется системой динамической музыки</DepsCian.RimTunes.MusicOverlay.RepeatManagedByDms>
+  <DepsCian.RimTunes.MusicOverlay.ShuffleManagedByDms>Перемешивание управляется системой динамической музыки</DepsCian.RimTunes.MusicOverlay.ShuffleManagedByDms>
   <DepsCian.RimTunes.MusicOverlay.SilenceCountdownSuffix> через {seconds}с...</DepsCian.RimTunes.MusicOverlay.SilenceCountdownSuffix>
   <DepsCian.RimTunes.MusicOverlay.SilencePause>Удерживать таймер паузы</DepsCian.RimTunes.MusicOverlay.SilencePause>
   <DepsCian.RimTunes.MusicOverlay.SilenceResume>Возобновить таймер паузы</DepsCian.RimTunes.MusicOverlay.SilenceResume>
@@ -106,7 +146,7 @@
   <DepsCian.RimTunes.Onboarding.Features.Hotkeys.Title>Горячие клавиши</DepsCian.RimTunes.Onboarding.Features.Hotkeys.Title>
   <DepsCian.RimTunes.Onboarding.Features.Mods.Desc>Автоматически находит музыку из других модов</DepsCian.RimTunes.Onboarding.Features.Mods.Desc>
   <DepsCian.RimTunes.Onboarding.Features.Mods.Title>Интеграция с модами</DepsCian.RimTunes.Onboarding.Features.Mods.Title>
-  <DepsCian.RimTunes.Onboarding.Features.Overlay.Desc>Мини-плеер с полосой перемотки, всегда доступен</DepsCian.RimTunes.Onboarding.Features.Overlay.Desc>
+  <DepsCian.RimTunes.Onboarding.Features.Overlay.Desc>Мини-плеер с полосой прогресса, всегда доступен</DepsCian.RimTunes.Onboarding.Features.Overlay.Desc>
   <DepsCian.RimTunes.Onboarding.Features.Overlay.Title>Мини-плеер</DepsCian.RimTunes.Onboarding.Features.Overlay.Title>
   <DepsCian.RimTunes.Onboarding.Features.Subtitle>Все функции доступны в обоих режимах</DepsCian.RimTunes.Onboarding.Features.Subtitle>
   <DepsCian.RimTunes.Onboarding.Features.Tags.Desc>Помечайте песни тегами настроения, времени суток и пользовательскими тегами</DepsCian.RimTunes.Onboarding.Features.Tags.Desc>
@@ -118,7 +158,7 @@
   <DepsCian.RimTunes.Onboarding.ModeSelect.DynamicMusic.FeatureContext>Реагирует на происходящее</DepsCian.RimTunes.Onboarding.ModeSelect.DynamicMusic.FeatureContext>
   <DepsCian.RimTunes.Onboarding.ModeSelect.DynamicMusic.FeatureContextDesc>Бой, погода, день/ночь</DepsCian.RimTunes.Onboarding.ModeSelect.DynamicMusic.FeatureContextDesc>
   <DepsCian.RimTunes.Onboarding.ModeSelect.DynamicMusic.FeatureCrossfade>Плавные переходы с кроссфейдом</DepsCian.RimTunes.Onboarding.ModeSelect.DynamicMusic.FeatureCrossfade>
-  <DepsCian.RimTunes.Onboarding.ModeSelect.DynamicMusic.FeatureCrossfadeDesc>Автоматическое затухание между треками</DepsCian.RimTunes.Onboarding.ModeSelect.DynamicMusic.FeatureCrossfadeDesc>
+  <DepsCian.RimTunes.Onboarding.ModeSelect.DynamicMusic.FeatureCrossfadeDesc>Автоматическое затухание между песнями</DepsCian.RimTunes.Onboarding.ModeSelect.DynamicMusic.FeatureCrossfadeDesc>
   <DepsCian.RimTunes.Onboarding.ModeSelect.DynamicMusic.FeatureIdle>Тишина в бездействии</DepsCian.RimTunes.Onboarding.ModeSelect.DynamicMusic.FeatureIdle>
   <DepsCian.RimTunes.Onboarding.ModeSelect.DynamicMusic.FeatureIdleDesc>Приостанавливается в тихие моменты</DepsCian.RimTunes.Onboarding.ModeSelect.DynamicMusic.FeatureIdleDesc>
   <DepsCian.RimTunes.Onboarding.ModeSelect.DynamicMusic.FeatureScoring>Выбирает лучшую песню для момента</DepsCian.RimTunes.Onboarding.ModeSelect.DynamicMusic.FeatureScoring>
@@ -152,30 +192,30 @@
   <DepsCian.RimTunes.Playlists.ContextMenu.RemoveFromPlaylist>Удалить из плейлиста</DepsCian.RimTunes.Playlists.ContextMenu.RemoveFromPlaylist>
   <DepsCian.RimTunes.Playlists.ContextMenu.RemoveFromPlaylist.Complete>Песня удалена из плейлиста</DepsCian.RimTunes.Playlists.ContextMenu.RemoveFromPlaylist.Complete>
   <DepsCian.RimTunes.Playlists.Delete>Удалить плейлист</DepsCian.RimTunes.Playlists.Delete>
-  <DepsCian.RimTunes.Playlists.Delete.Confirm>Вы уверены, что хотите удалить "{name}"? Это действие нельзя отменить.</DepsCian.RimTunes.Playlists.Delete.Confirm>
   <DepsCian.RimTunes.Playlists.Dialogs.CreatePlaylist>Новый плейлист</DepsCian.RimTunes.Playlists.Dialogs.CreatePlaylist>
-  <DepsCian.RimTunes.Playlists.Dialogs.CreateSubtitle>Дайте плейлисту имя и значок</DepsCian.RimTunes.Playlists.Dialogs.CreateSubtitle>
   <DepsCian.RimTunes.Playlists.Dialogs.NamePlaceholder>Введите название плейлиста</DepsCian.RimTunes.Playlists.Dialogs.NamePlaceholder>
   <DepsCian.RimTunes.Playlists.Dialogs.RemoteSongs>Мои песни</DepsCian.RimTunes.Playlists.Dialogs.RemoteSongs>
-  <DepsCian.RimTunes.Playlists.Dialogs.RenamePlaylist>Переименовать плейлист</DepsCian.RimTunes.Playlists.Dialogs.RenamePlaylist>
-  <DepsCian.RimTunes.Playlists.Dialogs.RenameSubtitle>Изменить название или значок</DepsCian.RimTunes.Playlists.Dialogs.RenameSubtitle>
   <DepsCian.RimTunes.Playlists.Dialogs.SelectIcon>Выбрать иконку</DepsCian.RimTunes.Playlists.Dialogs.SelectIcon>
   <DepsCian.RimTunes.Playlists.Empty>Плейлистов пока нет</DepsCian.RimTunes.Playlists.Empty>
   <DepsCian.RimTunes.Playlists.Library>Музыкальная библиотека</DepsCian.RimTunes.Playlists.Library>
   <DepsCian.RimTunes.Playlists.Merge>Объединить плейлисты</DepsCian.RimTunes.Playlists.Merge>
-  <DepsCian.RimTunes.Playlists.Merge.Confirm>Объединить "{source}" с "{target}"? Исходный плейлист будет удалён.</DepsCian.RimTunes.Playlists.Merge.Confirm>
   <DepsCian.RimTunes.Playlists.MergeComplete>Плейлисты объединены</DepsCian.RimTunes.Playlists.MergeComplete>
-  <DepsCian.RimTunes.Playlists.ModsWithCount>Моды ({count})</DepsCian.RimTunes.Playlists.ModsWithCount>
+  <DepsCian.RimTunes.Playlists.Mods>Моды</DepsCian.RimTunes.Playlists.Mods>
+  <DepsCian.RimTunes.Playlists.NameEmpty>Введите название</DepsCian.RimTunes.Playlists.NameEmpty>
   <DepsCian.RimTunes.Playlists.PlaylistEmpty>Плейлист пуст</DepsCian.RimTunes.Playlists.PlaylistEmpty>
   <DepsCian.RimTunes.Playlists.PlaylistEmpty.Description>Перетащите песни сюда или используйте кнопку «Добавить музыку»</DepsCian.RimTunes.Playlists.PlaylistEmpty.Description>
   <DepsCian.RimTunes.Playlists.PlaylistExist>Плейлист с таким именем уже существует</DepsCian.RimTunes.Playlists.PlaylistExist>
   <DepsCian.RimTunes.Playlists.Title>Плейлисты</DepsCian.RimTunes.Playlists.Title>
+  <DepsCian.RimTunes.Search.NoModsFound>Моды не найдены</DepsCian.RimTunes.Search.NoModsFound>
+  <DepsCian.RimTunes.Search.NoModsMatch>Нет модов, соответствующих '{query}'</DepsCian.RimTunes.Search.NoModsMatch>
+  <DepsCian.RimTunes.Search.NoPlaylistsFound>Плейлисты не найдены</DepsCian.RimTunes.Search.NoPlaylistsFound>
+  <DepsCian.RimTunes.Search.NoPlaylistsMatch>Нет плейлистов, соответствующих '{query}'</DepsCian.RimTunes.Search.NoPlaylistsMatch>
   <DepsCian.RimTunes.Search.NoSongsFound>Песни не найдены</DepsCian.RimTunes.Search.NoSongsFound>
   <DepsCian.RimTunes.Search.NoSongsMatch>Нет песен, соответствующих '{query}'</DepsCian.RimTunes.Search.NoSongsMatch>
   <DepsCian.RimTunes.Settings.About.CopyDiagnostics>Копировать диагностическую информацию</DepsCian.RimTunes.Settings.About.CopyDiagnostics>
   <DepsCian.RimTunes.Settings.About.CopyDiagnostics.Tip>Скопировать информацию о RimTunes, RimWorld, Unity, платформе и активных модах в буфер обмена для запросов в поддержку.</DepsCian.RimTunes.Settings.About.CopyDiagnostics.Tip>
   <DepsCian.RimTunes.Settings.About.DebugLogging>Включить ведение журнала отладки</DepsCian.RimTunes.Settings.About.DebugLogging>
-  <DepsCian.RimTunes.Settings.About.DebugLogging.Tip>Записывать дополнительную диагностическую информацию RimTunes в лог.</DepsCian.RimTunes.Settings.About.DebugLogging.Tip>
+  <DepsCian.RimTunes.Settings.About.DebugLogging.Tip>Записывать дополнительную диагностическую информацию RimTunes в журнал.</DepsCian.RimTunes.Settings.About.DebugLogging.Tip>
   <DepsCian.RimTunes.Settings.About.Reset.Description>Восстановить настройки RimTunes до значений по умолчанию. Это также очищает запомненное состояние воспроизведения и восстанавливает горячие клавиши по умолчанию.</DepsCian.RimTunes.Settings.About.Reset.Description>
   <DepsCian.RimTunes.Settings.About.ResetAll>Сбросить все настройки</DepsCian.RimTunes.Settings.About.ResetAll>
   <DepsCian.RimTunes.Settings.Cache.Calculating>Вычисление...</DepsCian.RimTunes.Settings.Cache.Calculating>
@@ -187,6 +227,13 @@
   <DepsCian.RimTunes.Settings.Cache.SizeMB>МБ</DepsCian.RimTunes.Settings.Cache.SizeMB>
   <DepsCian.RimTunes.Settings.Cache.SizeTB>ТБ</DepsCian.RimTunes.Settings.Cache.SizeTB>
   <DepsCian.RimTunes.Settings.Cache.ZeroSize>0 Б</DepsCian.RimTunes.Settings.Cache.ZeroSize>
+  <DepsCian.RimTunes.Settings.Controls.FestiveDecor>Праздничное оформление</DepsCian.RimTunes.Settings.Controls.FestiveDecor>
+  <DepsCian.RimTunes.Settings.Controls.FestiveDecor.Always>Всегда</DepsCian.RimTunes.Settings.Controls.FestiveDecor.Always>
+  <DepsCian.RimTunes.Settings.Controls.FestiveDecor.Auto>Авто (сезонно)</DepsCian.RimTunes.Settings.Controls.FestiveDecor.Auto>
+  <DepsCian.RimTunes.Settings.Controls.FestiveDecor.Off>Выкл.</DepsCian.RimTunes.Settings.Controls.FestiveDecor.Off>
+  <DepsCian.RimTunes.Settings.Controls.FestiveDecor.Tip>Добавляет новогоднее оформление в окно RimTunes. В режиме «Авто» оно показывается с 1 декабря по 6 января.</DepsCian.RimTunes.Settings.Controls.FestiveDecor.Tip>
+  <DepsCian.RimTunes.Settings.Controls.PauseGameWhenOpen>Ставить игру на паузу, пока открыт RimTunes</DepsCian.RimTunes.Settings.Controls.PauseGameWhenOpen>
+  <DepsCian.RimTunes.Settings.Controls.PauseGameWhenOpen.Tip>Ставить игру на паузу, пока открыто окно RimTunes. После закрытия окна возвращается прежняя скорость игры.</DepsCian.RimTunes.Settings.Controls.PauseGameWhenOpen.Tip>
   <DepsCian.RimTunes.Settings.Controls.WorkWithWindows>Разрешить горячие клавиши при открытых окнах</DepsCian.RimTunes.Settings.Controls.WorkWithWindows>
   <DepsCian.RimTunes.Settings.Controls.WorkWithWindows.Tip>Разрешить горячим клавишам RimTunes работать, пока открыт диалог или меню. Горячие клавиши всё ещё не срабатывают при вводе текста в текстовом поле.</DepsCian.RimTunes.Settings.Controls.WorkWithWindows.Tip>
   <DepsCian.RimTunes.Settings.DynamicMusic.Enable>Использовать динамическую музыку</DepsCian.RimTunes.Settings.DynamicMusic.Enable>
@@ -195,37 +242,37 @@
   <DepsCian.RimTunes.Settings.DynamicMusic.Fallback.Tip>Когда ни одна песня в выбранном источнике не соответствует текущей ситуации, разрешить динамической музыке выбирать из всей вашей библиотеки. Если отключено, текущая песня продолжает играть.</DepsCian.RimTunes.Settings.DynamicMusic.Fallback.Tip>
   <DepsCian.RimTunes.Settings.DynamicMusic.GracePeriod>Задержка смены контекста</DepsCian.RimTunes.Settings.DynamicMusic.GracePeriod>
   <DepsCian.RimTunes.Settings.DynamicMusic.GracePeriod.Tip>Когда игровая ситуация меняется постепенно, подождать столько времени, прежде чем динамическая музыка переключится на другой трек.</DepsCian.RimTunes.Settings.DynamicMusic.GracePeriod.Tip>
-  <DepsCian.RimTunes.Settings.DynamicMusic.PeaceGap>Пауза между песнями — мирные ситуации</DepsCian.RimTunes.Settings.DynamicMusic.PeaceGap>
+  <DepsCian.RimTunes.Settings.DynamicMusic.PeaceGap>Пауза между песнями: мирные ситуации</DepsCian.RimTunes.Settings.DynamicMusic.PeaceGap>
   <DepsCian.RimTunes.Settings.DynamicMusic.PeaceGap.Tip>Задать диапазон случайной тишины между песнями, когда игра не находится в напряжённой ситуации или бою.</DepsCian.RimTunes.Settings.DynamicMusic.PeaceGap.Tip>
   <DepsCian.RimTunes.Settings.DynamicMusic.Source>Источник песен</DepsCian.RimTunes.Settings.DynamicMusic.Source>
   <DepsCian.RimTunes.Settings.DynamicMusic.Source.Tip>Выбрать плейлист, из которого динамическая музыка может выбирать песни.</DepsCian.RimTunes.Settings.DynamicMusic.Source.Tip>
-  <DepsCian.RimTunes.Settings.DynamicMusic.TenseGap>Пауза между песнями — напряжённые ситуации</DepsCian.RimTunes.Settings.DynamicMusic.TenseGap>
+  <DepsCian.RimTunes.Settings.DynamicMusic.TenseGap>Пауза между песнями: напряжённые ситуации</DepsCian.RimTunes.Settings.DynamicMusic.TenseGap>
   <DepsCian.RimTunes.Settings.DynamicMusic.TenseGap.Tip>Задать диапазон случайной тишины между песнями, когда игра находится в напряжённой ситуации или бою.</DepsCian.RimTunes.Settings.DynamicMusic.TenseGap.Tip>
-  <DepsCian.RimTunes.Settings.Groups.AboutSupport>О программе и поддержка</DepsCian.RimTunes.Settings.Groups.AboutSupport>
+  <DepsCian.RimTunes.Settings.Groups.AboutSupport>О моде и поддержка</DepsCian.RimTunes.Settings.Groups.AboutSupport>
   <DepsCian.RimTunes.Settings.Groups.Colors>Цвета</DepsCian.RimTunes.Settings.Groups.Colors>
   <DepsCian.RimTunes.Settings.Groups.Diagnostics>Диагностика</DepsCian.RimTunes.Settings.Groups.Diagnostics>
   <DepsCian.RimTunes.Settings.Groups.DynamicMusic>Динамическая музыка</DepsCian.RimTunes.Settings.Groups.DynamicMusic>
   <DepsCian.RimTunes.Settings.Groups.Hotkeys>Горячие клавиши</DepsCian.RimTunes.Settings.Groups.Hotkeys>
   <DepsCian.RimTunes.Settings.Groups.ImportedMusic>Импортированная музыка</DepsCian.RimTunes.Settings.Groups.ImportedMusic>
   <DepsCian.RimTunes.Settings.Groups.Inactivity>Пауза при бездействии</DepsCian.RimTunes.Settings.Groups.Inactivity>
+  <DepsCian.RimTunes.Settings.Groups.MainWindow>Главное окно</DepsCian.RimTunes.Settings.Groups.MainWindow>
   <DepsCian.RimTunes.Settings.Groups.RemoveImported>Удаление импортированной музыки</DepsCian.RimTunes.Settings.Groups.RemoveImported>
   <DepsCian.RimTunes.Settings.Groups.Reset>Сброс</DepsCian.RimTunes.Settings.Groups.Reset>
   <DepsCian.RimTunes.Settings.Groups.SizePosition>Размер и положение</DepsCian.RimTunes.Settings.Groups.SizePosition>
   <DepsCian.RimTunes.Settings.Groups.SongTiming>Тайминги песен</DepsCian.RimTunes.Settings.Groups.SongTiming>
   <DepsCian.RimTunes.Settings.Groups.StartingMusic>Музыка при запуске</DepsCian.RimTunes.Settings.Groups.StartingMusic>
-  <DepsCian.RimTunes.Settings.Groups.TrackProgression>Прогресс трека</DepsCian.RimTunes.Settings.Groups.TrackProgression>
+  <DepsCian.RimTunes.Settings.Groups.TrackProgression>Смена песен</DepsCian.RimTunes.Settings.Groups.TrackProgression>
   <DepsCian.RimTunes.Settings.Groups.Transitions>Переходы</DepsCian.RimTunes.Settings.Groups.Transitions>
   <DepsCian.RimTunes.Settings.Groups.VisibleControls>Видимые элементы управления</DepsCian.RimTunes.Settings.Groups.VisibleControls>
   <DepsCian.RimTunes.Settings.Groups.Volume>Громкость</DepsCian.RimTunes.Settings.Groups.Volume>
   <DepsCian.RimTunes.Settings.Hotkeys.AltModifier>Alt + </DepsCian.RimTunes.Settings.Hotkeys.AltModifier>
   <DepsCian.RimTunes.Settings.Hotkeys.CmdModifier>Cmd + </DepsCian.RimTunes.Settings.Hotkeys.CmdModifier>
-  <DepsCian.RimTunes.Settings.Hotkeys.Conflict.Body>Изменение горячих клавиш может переопределить стандартные привязки RimWorld привязками RimTunes</DepsCian.RimTunes.Settings.Hotkeys.Conflict.Body>
-  <DepsCian.RimTunes.Settings.Hotkeys.Conflict.Title>Примечание</DepsCian.RimTunes.Settings.Hotkeys.Conflict.Title>
   <DepsCian.RimTunes.Settings.Hotkeys.ConflictWarning>RimTunes не будет проверять, конфликтует ли эта горячая клавиша с собственными привязками RimWorld</DepsCian.RimTunes.Settings.Hotkeys.ConflictWarning>
   <DepsCian.RimTunes.Settings.Hotkeys.CtrlModifier>Ctrl + </DepsCian.RimTunes.Settings.Hotkeys.CtrlModifier>
   <DepsCian.RimTunes.Settings.Hotkeys.Description>Нажмите клавишу, чтобы переназначить её. Esc отменяет, Backspace очищает.</DepsCian.RimTunes.Settings.Hotkeys.Description>
   <DepsCian.RimTunes.Settings.Hotkeys.HideOverlay>Скрыть оверлей</DepsCian.RimTunes.Settings.Hotkeys.HideOverlay>
   <DepsCian.RimTunes.Settings.Hotkeys.Interface>Интерфейс</DepsCian.RimTunes.Settings.Hotkeys.Interface>
+  <DepsCian.RimTunes.Settings.Hotkeys.Mute>Без звука</DepsCian.RimTunes.Settings.Hotkeys.Mute>
   <DepsCian.RimTunes.Settings.Hotkeys.NextSong>Следующая песня</DepsCian.RimTunes.Settings.Hotkeys.NextSong>
   <DepsCian.RimTunes.Settings.Hotkeys.NumPrefix>Num</DepsCian.RimTunes.Settings.Hotkeys.NumPrefix>
   <DepsCian.RimTunes.Settings.Hotkeys.OpenInterface>Открыть интерфейс</DepsCian.RimTunes.Settings.Hotkeys.OpenInterface>
@@ -233,14 +280,17 @@
   <DepsCian.RimTunes.Settings.Hotkeys.Player>Плеер</DepsCian.RimTunes.Settings.Hotkeys.Player>
   <DepsCian.RimTunes.Settings.Hotkeys.PressKeys>Нажмите любую клавишу...</DepsCian.RimTunes.Settings.Hotkeys.PressKeys>
   <DepsCian.RimTunes.Settings.Hotkeys.PreviousSong>Предыдущая песня</DepsCian.RimTunes.Settings.Hotkeys.PreviousSong>
+  <DepsCian.RimTunes.Settings.Hotkeys.Repeat>Повтор</DepsCian.RimTunes.Settings.Hotkeys.Repeat>
   <DepsCian.RimTunes.Settings.Hotkeys.ShiftModifier>Shift + </DepsCian.RimTunes.Settings.Hotkeys.ShiftModifier>
+  <DepsCian.RimTunes.Settings.Hotkeys.Shuffle>Перемешать</DepsCian.RimTunes.Settings.Hotkeys.Shuffle>
   <DepsCian.RimTunes.Settings.Hotkeys.Title>Горячие клавиши</DepsCian.RimTunes.Settings.Hotkeys.Title>
+  <DepsCian.RimTunes.Settings.Hotkeys.VolumeDown>Громкость -</DepsCian.RimTunes.Settings.Hotkeys.VolumeDown>
+  <DepsCian.RimTunes.Settings.Hotkeys.VolumeUp>Громкость +</DepsCian.RimTunes.Settings.Hotkeys.VolumeUp>
   <DepsCian.RimTunes.Settings.Info.Author>От DepsCian</DepsCian.RimTunes.Settings.Info.Author>
   <DepsCian.RimTunes.Settings.Info.Copy>Копировать</DepsCian.RimTunes.Settings.Info.Copy>
   <DepsCian.RimTunes.Settings.Info.GitHub>GitHub</DepsCian.RimTunes.Settings.Info.GitHub>
   <DepsCian.RimTunes.Settings.Info.ReportIssue>Сообщить о проблеме</DepsCian.RimTunes.Settings.Info.ReportIssue>
   <DepsCian.RimTunes.Settings.Info.Reset.Complete>Настройки сброшены по умолчанию</DepsCian.RimTunes.Settings.Info.Reset.Complete>
-  <DepsCian.RimTunes.Settings.Info.Reset.Confirm>Вы уверены, что хотите сбросить все настройки до значений по умолчанию?</DepsCian.RimTunes.Settings.Info.Reset.Confirm>
   <DepsCian.RimTunes.Settings.Info.SuggestFeature>Предложить функцию</DepsCian.RimTunes.Settings.Info.SuggestFeature>
   <DepsCian.RimTunes.Settings.Info.Support>Поддержка</DepsCian.RimTunes.Settings.Info.Support>
   <DepsCian.RimTunes.Settings.Info.Tagline>Улучшенная музыка для RimWorld</DepsCian.RimTunes.Settings.Info.Tagline>
@@ -251,15 +301,14 @@
   <DepsCian.RimTunes.Settings.Library.OpenFolder>Открыть папку с музыкой</DepsCian.RimTunes.Settings.Library.OpenFolder>
   <DepsCian.RimTunes.Settings.Library.OpenFolder.Tip>Открыть папку, в которой RimTunes хранит аудиофайлы импортированных песен.</DepsCian.RimTunes.Settings.Library.OpenFolder.Tip>
   <DepsCian.RimTunes.Settings.Library.RemoveAll>Удалить все импортированные песни</DepsCian.RimTunes.Settings.Library.RemoveAll>
-  <DepsCian.RimTunes.Settings.Library.RemoveConfirm>Вы уверены, что хотите удалить все импортированные песни? Их аудиофайлы и записи в плейлистах также будут удалены. Это нельзя отменить.</DepsCian.RimTunes.Settings.Library.RemoveConfirm>
   <DepsCian.RimTunes.Settings.Library.RemoveDescription>Удалить все песни, импортированные в RimTunes, включая их аудиофайлы и записи в плейлистах. Это нельзя отменить.</DepsCian.RimTunes.Settings.Library.RemoveDescription>
   <DepsCian.RimTunes.Settings.Library.Removed>Все импортированные песни удалены</DepsCian.RimTunes.Settings.Library.Removed>
   <DepsCian.RimTunes.Settings.Library.Title>Импортированная музыка</DepsCian.RimTunes.Settings.Library.Title>
   <DepsCian.RimTunes.Settings.Overlay.Colors.Background>Цвет фона</DepsCian.RimTunes.Settings.Overlay.Colors.Background>
-  <DepsCian.RimTunes.Settings.Overlay.Colors.Background.Tip>Выбрать цвет фона оверлея проигрывателя.</DepsCian.RimTunes.Settings.Overlay.Colors.Background.Tip>
+  <DepsCian.RimTunes.Settings.Overlay.Colors.Background.Tip>Выбрать цвет фона оверлея плеера.</DepsCian.RimTunes.Settings.Overlay.Colors.Background.Tip>
   <DepsCian.RimTunes.Settings.Overlay.Colors.Button>Цвет кнопки</DepsCian.RimTunes.Settings.Overlay.Colors.Button>
   <DepsCian.RimTunes.Settings.Overlay.Colors.Button.Tip>Выбрать цвет кнопок воспроизведения и оверлея.</DepsCian.RimTunes.Settings.Overlay.Colors.Button.Tip>
-  <DepsCian.RimTunes.Settings.Overlay.Colors.Seekbar>Цвет полосы перемотки</DepsCian.RimTunes.Settings.Overlay.Colors.Seekbar>
+  <DepsCian.RimTunes.Settings.Overlay.Colors.Seekbar>Цвет полосы прогресса</DepsCian.RimTunes.Settings.Overlay.Colors.Seekbar>
   <DepsCian.RimTunes.Settings.Overlay.Colors.Seekbar.Tip>Выбрать цвет полосы прогресса песни.</DepsCian.RimTunes.Settings.Overlay.Colors.Seekbar.Tip>
   <DepsCian.RimTunes.Settings.Overlay.Colors.Text>Цвет текста</DepsCian.RimTunes.Settings.Overlay.Colors.Text>
   <DepsCian.RimTunes.Settings.Overlay.Colors.Text.Tip>Выбрать цвет текста оверлея.</DepsCian.RimTunes.Settings.Overlay.Colors.Text.Tip>
@@ -268,19 +317,19 @@
   <DepsCian.RimTunes.Settings.Overlay.Lock.Tip>Не допускать случайного перемещения оверлея при взаимодействии с ним.</DepsCian.RimTunes.Settings.Overlay.Lock.Tip>
   <DepsCian.RimTunes.Settings.Overlay.PersistentControls>Всегда показывать элементы управления воспроизведением</DepsCian.RimTunes.Settings.Overlay.PersistentControls>
   <DepsCian.RimTunes.Settings.Overlay.PersistentControls.Tip>Держать кнопки воспроизведения видимыми без наведения курсора на оверлей.</DepsCian.RimTunes.Settings.Overlay.PersistentControls.Tip>
-  <DepsCian.RimTunes.Settings.Overlay.ShowPlaylistSongCount.Tip>Отображать количество песен в текущем плейлисте в проигрывателе.</DepsCian.RimTunes.Settings.Overlay.ShowPlaylistSongCount.Tip>
+  <DepsCian.RimTunes.Settings.Overlay.ShowPlaylistSongCount.Tip>Отображать количество песен в текущем плейлисте в плеере.</DepsCian.RimTunes.Settings.Overlay.ShowPlaylistSongCount.Tip>
   <DepsCian.RimTunes.Settings.Overlay.ShowProgressBar>Показывать полосу прогресса</DepsCian.RimTunes.Settings.Overlay.ShowProgressBar>
-  <DepsCian.RimTunes.Settings.Overlay.ShowProgressBar.Tip>Показывать полосу прогресса песни в оверлее проигрывателя.</DepsCian.RimTunes.Settings.Overlay.ShowProgressBar.Tip>
+  <DepsCian.RimTunes.Settings.Overlay.ShowProgressBar.Tip>Показывать полосу прогресса песни в оверлее плеера.</DepsCian.RimTunes.Settings.Overlay.ShowProgressBar.Tip>
   <DepsCian.RimTunes.Settings.Overlay.Size>Масштаб оверлея</DepsCian.RimTunes.Settings.Overlay.Size>
-  <DepsCian.RimTunes.Settings.Overlay.Size.Tip>Настроить размер оверлея проигрывателя RimTunes.</DepsCian.RimTunes.Settings.Overlay.Size.Tip>
+  <DepsCian.RimTunes.Settings.Overlay.Size.Tip>Настроить размер оверлея плеера RimTunes.</DepsCian.RimTunes.Settings.Overlay.Size.Tip>
   <DepsCian.RimTunes.Settings.Playback.ContinueAutomatically>Продолжать воспроизведение автоматически</DepsCian.RimTunes.Settings.Playback.ContinueAutomatically>
   <DepsCian.RimTunes.Settings.Playback.ContinueAutomatically.Tip>Когда песня заканчивается, автоматически переходить к следующей доступной песне. Если отключено, воспроизведение останавливается в конце текущей песни, пока вы не выберете другую песню.</DepsCian.RimTunes.Settings.Playback.ContinueAutomatically.Tip>
   <DepsCian.RimTunes.Settings.Playback.FadeOut>Затухание перед следующей песней</DepsCian.RimTunes.Settings.Playback.FadeOut>
-  <DepsCian.RimTunes.Settings.Playback.FadeOut.Tip>Постепенно затухать текущую песню перед началом следующей. Установите 0, чтобы отключить затухание.</DepsCian.RimTunes.Settings.Playback.FadeOut.Tip>
+  <DepsCian.RimTunes.Settings.Playback.FadeOut.Tip>Постепенно приглушать текущую песню перед началом следующей. Установите 0, чтобы отключить затухание.</DepsCian.RimTunes.Settings.Playback.FadeOut.Tip>
   <DepsCian.RimTunes.Settings.Playback.InactivityDelay>Бездействие перед паузой</DepsCian.RimTunes.Settings.Playback.InactivityDelay>
   <DepsCian.RimTunes.Settings.Playback.InactivityDelay.Tip>Как долго игра должна оставаться неактивной, прежде чем RimTunes приостановит музыку.</DepsCian.RimTunes.Settings.Playback.InactivityDelay.Tip>
   <DepsCian.RimTunes.Settings.Playback.NormalizeVolume>Нормализовать громкость песен</DepsCian.RimTunes.Settings.Playback.NormalizeVolume>
-  <DepsCian.RimTunes.Settings.Playback.NormalizeVolume.Tip>Уменьшить различия в громкости между песнями, чтобы треки воспроизводились с более стабильной воспринимаемой громкостью. Это может повлиять на производительность.</DepsCian.RimTunes.Settings.Playback.NormalizeVolume.Tip>
+  <DepsCian.RimTunes.Settings.Playback.NormalizeVolume.Tip>Уменьшить различия в громкости между песнями, чтобы песни воспроизводились с более стабильной воспринимаемой громкостью. Это может повлиять на производительность.</DepsCian.RimTunes.Settings.Playback.NormalizeVolume.Tip>
   <DepsCian.RimTunes.Settings.Playback.PauseDuringInactivity>Приостанавливать музыку при бездействии</DepsCian.RimTunes.Settings.Playback.PauseDuringInactivity>
   <DepsCian.RimTunes.Settings.Playback.PauseDuringInactivity.Tip>Приостанавливать музыку после того, как игра была неактивна в течение заданного времени.</DepsCian.RimTunes.Settings.Playback.PauseDuringInactivity.Tip>
   <DepsCian.RimTunes.Settings.Playback.RememberLoopMode>Запоминать режим повтора</DepsCian.RimTunes.Settings.Playback.RememberLoopMode>
@@ -295,16 +344,16 @@
   <DepsCian.RimTunes.Settings.Playback.StartMusicOnLoad.Tip>После загрузки сохранения немедленно запускать выбранную песню. Если отключено, RimTunes подготавливает песню, но оставляет воспроизведение на паузе, пока вы не нажмёте «Воспроизвести».</DepsCian.RimTunes.Settings.Playback.StartMusicOnLoad.Tip>
   <DepsCian.RimTunes.Settings.Playback.TargetLoudness>Целевая громкость</DepsCian.RimTunes.Settings.Playback.TargetLoudness>
   <DepsCian.RimTunes.Settings.Playback.TargetLoudness.Tip>Задать уровень громкости, к которому стремится нормализация громкости.</DepsCian.RimTunes.Settings.Playback.TargetLoudness.Tip>
-  <DepsCian.RimTunes.Settings.Player.NormalizationWarning>Эта функция может повлиять на производительность — используйте с осторожностью</DepsCian.RimTunes.Settings.Player.NormalizationWarning>
   <DepsCian.RimTunes.Settings.Player.ShowPlaylistSongCount>Показывать количество песен в плейлисте</DepsCian.RimTunes.Settings.Player.ShowPlaylistSongCount>
   <DepsCian.RimTunes.Settings.Subtitle>Настройка RimTunes</DepsCian.RimTunes.Settings.Subtitle>
-  <DepsCian.RimTunes.Settings.Tab.AboutAdvanced>О программе и дополнительно</DepsCian.RimTunes.Settings.Tab.AboutAdvanced>
+  <DepsCian.RimTunes.Settings.Tab.AboutAdvanced>О моде и дополнительно</DepsCian.RimTunes.Settings.Tab.AboutAdvanced>
+  <DepsCian.RimTunes.Settings.Tab.Appearance>Внешний вид</DepsCian.RimTunes.Settings.Tab.Appearance>
   <DepsCian.RimTunes.Settings.Tab.Controls>Управление</DepsCian.RimTunes.Settings.Tab.Controls>
   <DepsCian.RimTunes.Settings.Tab.DynamicMusic>Динамическая музыка</DepsCian.RimTunes.Settings.Tab.DynamicMusic>
   <DepsCian.RimTunes.Settings.Tab.Library>Библиотека</DepsCian.RimTunes.Settings.Tab.Library>
-  <DepsCian.RimTunes.Settings.Tab.Overlay>Оверлей</DepsCian.RimTunes.Settings.Tab.Overlay>
   <DepsCian.RimTunes.Settings.Tab.Playback>Воспроизведение</DepsCian.RimTunes.Settings.Tab.Playback>
-  <DepsCian.RimTunes.Songs.AddedToPlaylist>Добавлено {count} {count:песня|песни|песен} в {playlist}</DepsCian.RimTunes.Songs.AddedToPlaylist>
+  <DepsCian.RimTunes.Songs.AddedToPlaylist>Добавлено {count} {count:песню|песни|песен} в {playlist}</DepsCian.RimTunes.Songs.AddedToPlaylist>
+  <DepsCian.RimTunes.Songs.ApplyPreset>Применить пресет</DepsCian.RimTunes.Songs.ApplyPreset>
   <DepsCian.RimTunes.Songs.CancelDownload>Отменить загрузку</DepsCian.RimTunes.Songs.CancelDownload>
   <DepsCian.RimTunes.Songs.Columns.Duration>Длительность</DepsCian.RimTunes.Songs.Columns.Duration>
   <DepsCian.RimTunes.Songs.Columns.Name>Название</DepsCian.RimTunes.Songs.Columns.Name>
@@ -315,9 +364,7 @@
   <DepsCian.RimTunes.Songs.CopyTags>Копировать теги</DepsCian.RimTunes.Songs.CopyTags>
   <DepsCian.RimTunes.Songs.Delete>Удалить песню</DepsCian.RimTunes.Songs.Delete>
   <DepsCian.RimTunes.Songs.Delete.Complete>Песня удалена</DepsCian.RimTunes.Songs.Delete.Complete>
-  <DepsCian.RimTunes.Songs.Delete.Confirm>Вы уверены, что хотите удалить эту песню? Она будет удалена из всех плейлистов</DepsCian.RimTunes.Songs.Delete.Confirm>
-  <DepsCian.RimTunes.Songs.DeletePermanently>Удалить навсегда {count} {count:песню|песни|песен}?</DepsCian.RimTunes.Songs.DeletePermanently>
-  <DepsCian.RimTunes.Songs.DeletedCount>Удалено {count} {count:песня|песни|песен}</DepsCian.RimTunes.Songs.DeletedCount>
+  <DepsCian.RimTunes.Songs.DeletedCount>Удалено {count} {count:песню|песни|песен}</DepsCian.RimTunes.Songs.DeletedCount>
   <DepsCian.RimTunes.Songs.Deselect>Снять выделение</DepsCian.RimTunes.Songs.Deselect>
   <DepsCian.RimTunes.Songs.DownloadCancelled>Загрузка отменена: {url}</DepsCian.RimTunes.Songs.DownloadCancelled>
   <DepsCian.RimTunes.Songs.DownloadFailed>Загрузка не удалась: {url}</DepsCian.RimTunes.Songs.DownloadFailed>
@@ -326,31 +373,67 @@
   <DepsCian.RimTunes.Songs.GoToSourcePlaylist>Перейти к исходному плейлисту</DepsCian.RimTunes.Songs.GoToSourcePlaylist>
   <DepsCian.RimTunes.Songs.PasteFromClipboard>Вставить скопированные песни</DepsCian.RimTunes.Songs.PasteFromClipboard>
   <DepsCian.RimTunes.Songs.PasteTags>Вставить теги</DepsCian.RimTunes.Songs.PasteTags>
-  <DepsCian.RimTunes.Songs.PastedCount>Вставлено {count} {count:песня|песни|песен}</DepsCian.RimTunes.Songs.PastedCount>
-  <DepsCian.RimTunes.Songs.PastedToPlaylist>Вставлено {count} песен в {playlist}</DepsCian.RimTunes.Songs.PastedToPlaylist>
-  <DepsCian.RimTunes.Songs.RemovedFromPlaylist>Удалено {count} {count:песня|песни|песен} из плейлиста</DepsCian.RimTunes.Songs.RemovedFromPlaylist>
+  <DepsCian.RimTunes.Songs.PastedCount>Вставлено {count} {count:песню|песни|песен}</DepsCian.RimTunes.Songs.PastedCount>
+  <DepsCian.RimTunes.Songs.PastedToPlaylist>Вставлено {count} {count:песню|песни|песен} в {playlist}</DepsCian.RimTunes.Songs.PastedToPlaylist>
+  <DepsCian.RimTunes.Songs.PresetApplied>Пресет «{preset}» применён к {count} {count:песне|песням|песням}</DepsCian.RimTunes.Songs.PresetApplied>
+  <DepsCian.RimTunes.Songs.RemovedFromPlaylist>Удалено {count} {count:песню|песни|песен} из плейлиста</DepsCian.RimTunes.Songs.RemovedFromPlaylist>
   <DepsCian.RimTunes.Songs.Rename>Переименовать песню</DepsCian.RimTunes.Songs.Rename>
   <DepsCian.RimTunes.Songs.Select>Выбрать</DepsCian.RimTunes.Songs.Select>
   <DepsCian.RimTunes.Songs.SongCount>{count} {count:песня|песни|песен}</DepsCian.RimTunes.Songs.SongCount>
   <DepsCian.RimTunes.Songs.StillDownloading>Всё ещё загружается ({percent}%)</DepsCian.RimTunes.Songs.StillDownloading>
   <DepsCian.RimTunes.Songs.TagsCopied>Теги скопированы</DepsCian.RimTunes.Songs.TagsCopied>
-  <DepsCian.RimTunes.Songs.TagsPasted>Вставлены теги в {count} {count:песня|песни|песен}</DepsCian.RimTunes.Songs.TagsPasted>
+  <DepsCian.RimTunes.Songs.TagsPasted>Теги вставлены в {count} {count:песню|песни|песен}</DepsCian.RimTunes.Songs.TagsPasted>
+  <DepsCian.RimTunes.Tags.Ambient>Атмосферный</DepsCian.RimTunes.Tags.Ambient>
   <DepsCian.RimTunes.Tags.Ambient.Description>Играет в спокойные, повседневные моменты</DepsCian.RimTunes.Tags.Ambient.Description>
+  <DepsCian.RimTunes.Tags.Anomaly.CorpseAttack>Пробудившийся труп</DepsCian.RimTunes.Tags.Anomaly.CorpseAttack>
+  <DepsCian.RimTunes.Tags.Anomaly.CorpseAttack.Description>Активен пробудившийся неестественный труп. Играет независимо от уровня опасности.</DepsCian.RimTunes.Tags.Anomaly.CorpseAttack.Description>
+  <DepsCian.RimTunes.Tags.Anomaly.Dread>Страх</DepsCian.RimTunes.Tags.Anomaly.Dread>
+  <DepsCian.RimTunes.Tags.Anomaly.Dread.Description>Неестественная тьма, пелена смерти или кровавый дождь, наземный порождатель, психический ритуал или ненавистный хор, либо только что сменившийся уровень Монолита. Короткая напряжённая музыка Anomaly.</DepsCian.RimTunes.Tags.Anomaly.Dread.Description>
+  <DepsCian.RimTunes.Tags.Anomaly.EntityThreat>Угроза сущности</DepsCian.RimTunes.Tags.Anomaly.EntityThreat>
+  <DepsCian.RimTunes.Tags.Anomaly.EntityThreat.Description>На карте есть враждебная аномальная сущность или недочеловек, либо идёт психический ритуал или ненавистный хор. Боевая музыка Anomaly.</DepsCian.RimTunes.Tags.Anomaly.EntityThreat.Description>
+  <DepsCian.RimTunes.Tags.Anomaly.Unsettling>Жуткая атмосфера</DepsCian.RimTunes.Tags.Anomaly.Unsettling>
+  <DepsCian.RimTunes.Tags.Anomaly.Unsettling.Description>Серая пелена, карта-кармана «Лабиринт» или «Подпещера», либо Врата Ямы, сердце плоти или ноктолит на карте. Спокойная, зловещая музыка дополнения Anomaly.</DepsCian.RimTunes.Tags.Anomaly.Unsettling.Description>
+  <DepsCian.RimTunes.Tags.Category.Anomaly>Аномалия</DepsCian.RimTunes.Tags.Category.Anomaly>
   <DepsCian.RimTunes.Tags.Category.Biome>Биом</DepsCian.RimTunes.Tags.Category.Biome>
+  <DepsCian.RimTunes.Tags.Category.EnemyKinds>Типы врагов</DepsCian.RimTunes.Tags.Category.EnemyKinds>
   <DepsCian.RimTunes.Tags.Category.Events>События</DepsCian.RimTunes.Tags.Category.Events>
   <DepsCian.RimTunes.Tags.Category.General>Общее</DepsCian.RimTunes.Tags.Category.General>
-  <DepsCian.RimTunes.Tags.Category.Royalty>Королевская власть</DepsCian.RimTunes.Tags.Category.Royalty>
+  <DepsCian.RimTunes.Tags.Category.Royalty>Титул</DepsCian.RimTunes.Tags.Category.Royalty>
   <DepsCian.RimTunes.Tags.Category.Seasons>Времена года</DepsCian.RimTunes.Tags.Category.Seasons>
   <DepsCian.RimTunes.Tags.Category.Time>Время</DepsCian.RimTunes.Tags.Category.Time>
   <DepsCian.RimTunes.Tags.Category.Weather>Погода</DepsCian.RimTunes.Tags.Category.Weather>
+  <DepsCian.RimTunes.Tags.Day>День</DepsCian.RimTunes.Tags.Day>
   <DepsCian.RimTunes.Tags.Day.Description>Играет днём</DepsCian.RimTunes.Tags.Day.Description>
+  <DepsCian.RimTunes.Tags.Enemy.Boss>Босс</DepsCian.RimTunes.Tags.Enemy.Boss>
+  <DepsCian.RimTunes.Tags.Enemy.Boss.Description>Только во время активной угрозы от босса. Имеет приоритет над обычной боевой музыкой. Если требовать этот тег, песня станет боевой.</DepsCian.RimTunes.Tags.Enemy.Boss.Description>
+  <DepsCian.RimTunes.Tags.Enemy.Faction.Description>Подходит для враждебных пешек фракции {label} (учитывается их текущая фракция). Достаточно, чтобы был активен любой один из требуемых селекторов врагов (тип, группа, фракция или мод); вместе с тегом «Босс» селектор должен соответствовать самому боссу. Если требовать этот тег, песня станет боевой. Источник: {source}. ID: {defName}</DepsCian.RimTunes.Tags.Enemy.Faction.Description>
+  <DepsCian.RimTunes.Tags.Enemy.Faction.Label>Фракция: {label}</DepsCian.RimTunes.Tags.Enemy.Faction.Label>
+  <DepsCian.RimTunes.Tags.Enemy.Group.Description>Подходит для: {group}, независимо от фракции. Достаточно, чтобы был активен любой один из требуемых селекторов врагов (тип, группа, фракция или мод); вместе с тегом «Босс» селектор должен соответствовать самому боссу. Если требовать этот тег, песня станет боевой. ID: {id}</DepsCian.RimTunes.Tags.Enemy.Group.Description>
+  <DepsCian.RimTunes.Tags.Enemy.Group.Insects>Насекомые</DepsCian.RimTunes.Tags.Enemy.Group.Insects>
+  <DepsCian.RimTunes.Tags.Enemy.Group.Label>Группа: {group}</DepsCian.RimTunes.Tags.Enemy.Group.Label>
+  <DepsCian.RimTunes.Tags.Enemy.Group.Mechanoids>Механоиды</DepsCian.RimTunes.Tags.Enemy.Group.Mechanoids>
+  <DepsCian.RimTunes.Tags.Enemy.Kind.Description>Подходит для: {kind}. Достаточно, чтобы был активен любой один из требуемых селекторов врагов (тип, группа, фракция или мод); вместе с тегом «Босс» селектор должен соответствовать самому боссу. Если требовать этот тег, песня станет боевой. Источник: {source}. ID: {defName}</DepsCian.RimTunes.Tags.Enemy.Kind.Description>
+  <DepsCian.RimTunes.Tags.Enemy.Mod.Description>Подходит для врагов, тип которых добавлен модом {name}. Достаточно, чтобы был активен любой один из требуемых селекторов врагов (тип, группа, фракция или мод); вместе с тегом «Босс» селектор должен соответствовать самому боссу. Если требовать этот тег, песня станет боевой. ID пакета: {packageId}</DepsCian.RimTunes.Tags.Enemy.Mod.Description>
+  <DepsCian.RimTunes.Tags.Enemy.Mod.Label>Мод: {name}</DepsCian.RimTunes.Tags.Enemy.Mod.Label>
+  <DepsCian.RimTunes.Tags.Fall>Осень</DepsCian.RimTunes.Tags.Fall>
   <DepsCian.RimTunes.Tags.Fall.Description>Играет осенью</DepsCian.RimTunes.Tags.Fall.Description>
+  <DepsCian.RimTunes.Tags.Map>Карта</DepsCian.RimTunes.Tags.Map>
   <DepsCian.RimTunes.Tags.Map.Description>Играет на карте мира</DepsCian.RimTunes.Tags.Map.Description>
+  <DepsCian.RimTunes.Tags.Night>Ночь</DepsCian.RimTunes.Tags.Night>
   <DepsCian.RimTunes.Tags.Night.Description>Играет ночью</DepsCian.RimTunes.Tags.Night.Description>
+  <DepsCian.RimTunes.Tags.Peaceful>Мирный</DepsCian.RimTunes.Tags.Peaceful>
   <DepsCian.RimTunes.Tags.Peaceful.Description>Играет в мирное время</DepsCian.RimTunes.Tags.Peaceful.Description>
-  <DepsCian.RimTunes.Tags.Season.Description>Играет во время {season}</DepsCian.RimTunes.Tags.Season.Description>
+  <DepsCian.RimTunes.Tags.Presets.BossFight>Бой с боссом</DepsCian.RimTunes.Tags.Presets.BossFight>
+  <DepsCian.RimTunes.Tags.Presets.Calm>Спокойствие</DepsCian.RimTunes.Tags.Presets.Calm>
+  <DepsCian.RimTunes.Tags.Presets.CalmDay>Спокойный день</DepsCian.RimTunes.Tags.Presets.CalmDay>
+  <DepsCian.RimTunes.Tags.Presets.CalmNight>Спокойная ночь</DepsCian.RimTunes.Tags.Presets.CalmNight>
+  <DepsCian.RimTunes.Tags.Presets.Combat>Бой</DepsCian.RimTunes.Tags.Presets.Combat>
+  <DepsCian.RimTunes.Tags.Spring>Весна</DepsCian.RimTunes.Tags.Spring>
   <DepsCian.RimTunes.Tags.Spring.Description>Играет весной</DepsCian.RimTunes.Tags.Spring.Description>
+  <DepsCian.RimTunes.Tags.Summer>Лето</DepsCian.RimTunes.Tags.Summer>
   <DepsCian.RimTunes.Tags.Summer.Description>Играет летом</DepsCian.RimTunes.Tags.Summer.Description>
+  <DepsCian.RimTunes.Tags.Tense>Напряжённый</DepsCian.RimTunes.Tags.Tense>
   <DepsCian.RimTunes.Tags.Tense.Description>Играет в напряжённых ситуациях, например во время боя</DepsCian.RimTunes.Tags.Tense.Description>
+  <DepsCian.RimTunes.Tags.Winter>Зима</DepsCian.RimTunes.Tags.Winter>
   <DepsCian.RimTunes.Tags.Winter.Description>Играет зимой</DepsCian.RimTunes.Tags.Winter.Description>
 </LanguageData>

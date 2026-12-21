@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://github.com/DepsCian/RimTunes/releases">
-    <img src="https://img.shields.io/badge/Version-1.7.1-brightgreen.svg" alt="Version 1.7.1" />
+    <img src="https://img.shields.io/badge/Version-1.7.2-brightgreen.svg" alt="Version 1.7.2" />
   </a>
   <img src="https://img.shields.io/badge/RimWorld-1.5--1.7-purple.svg" alt="RimWorld 1.5 to 1.7" />
   <a href="LICENSE">
@@ -127,13 +127,15 @@ Each tag can be set separately for every song:
 
 ## Custom Hotkeys
 
-Five fully rebindable hotkeys:
+Rebindable hotkeys include:
 
 - Open or close the main music window
 - Show or hide the mini-player overlay
 - Pause or resume playback
 - Next song
 - Previous song
+- Volume up, volume down, and mute
+- Toggle shuffle and cycle repeat modes
 
 Supports **Ctrl**, **Alt**, **Shift**, and **Cmd** modifiers.
 
